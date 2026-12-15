@@ -63,3 +63,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - The current URL is http://localhost:8100/terrain-v4/. Start-BlueMap.cmd uses map-spawn as the renderer; map-viewer serves the fresh URL and older snapshots. Superseded render watchers were stopped. Identical Minecraft asset JARs and BlueMap resource extensions are hard-linked across staging folders to save about 49 MiB. Every render still has its own tiles and atlas.
 - inventory/processed-mappings.csv is the deduplicated list across the six ZIPs. The new builders are build_oil_pack.py, build_extra_trees_pack.py and build_wood_pack.py. Pillow is required for the oil and IC2 sprite frame extraction. Use inventory/trace_missing.py map-spawn/web/data to re-check the current visible backlog.
 - This closes the visible fallback backlog in the local render bounds. The full Tekkit 2 inventory still includes blocks and variants not encountered here. Production has received no changes.
+
+## BuildCraft machine yard
+
+- http://localhost:8100/machines-v1/ renders 39 explicit states using the BuildCraft machine pack. The verifier confirmed every placement, all four quarry fronts, and zero pink fallback. The yard is a BlueMap fixture. It has no live machine tile entities.
+- The pack covers the static quarry body and frame base plus builder, filler, architect, library, replacer, mining well, pump, tank, auto workbench, filtered buffer and chute. Animated quarry equipment and runtime machine connections remain.
+- inventory/remaining-namespaces.csv counts registry IDs without explicit pack mappings. It includes IDs BlueMap may already render from native assets. IDs with a mapping may still have uncovered variants.
+- ProjectE and Iron Chests were inspected, but no packs or fixtures for them were completed.

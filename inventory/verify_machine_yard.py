@@ -1,0 +1,52 @@
+"""Verify the rendered machine yard at every placement coordinate."""
+import csv
+import gzip
+import json
+import math
+from collections import defaultdict
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+data = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "map-machines/web/data"
+with (ROOT / "inventory/machine-yard.csv").open(encoding="utf-8", newline="") as handle:
+    placements = {tuple(int(row[axis]) for axis in "xyz"): row["mapping_key"]
+                  for row in csv.DictReader(handle)}
+settings = json.loads((data / "settings.json").read_text())["maps"]["machines"]["hires"]
+textures = json.loads((data / "textures.json").read_text())["textures"]
+size, translate = settings["tileSize"], settings["translate"]
+materials = defaultdict(set)
+fronts = defaultdict(set)
+
+for tile in data.glob("machines/hires/**/*.json.gz"):
+    match = re.fullmatch(r"x(-?\d+)/z(-?\d+)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
+    x, z = map(int, match.groups())
+    offset = (x * size["x"] + translate["x"], 0, z * size["z"] + translate["z"])
+    with gzip.open(tile, "rt") as handle:
+        mesh = json.load(handle)["data"]
+    positions = mesh["attributes"]["position"]["array"]
+    normals = mesh["attributes"]["normal"]["array"]
+    for group in mesh["groups"]:
+        texture = textures[group["materialIndex"]]["id"]
+        if texture == "assets/bluemap/textures/blocks/missing.png" and group["count"]:
+            raise SystemExit(f"Pink fallback in {tile}")
+        if texture == "assets/minecraft/textures/blocks/stone.png":
+            continue
+        for vertex in range(group["start"], group["start"] + group["count"], 3):
+            i = 3 * vertex
+            point = tuple(math.floor(offset[a] + (positions[i+a] + positions[i+3+a] + positions[i+6+a]) / 3
+                          - normals[i+a] / 100) for a in range(3))
+            if point in placements:
+                materials[point].add(texture)
+                if texture.endswith("/quarry/normal/front.png"):
+                    fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
+
+missing = set(placements) - materials.keys()
+if missing:
+    raise SystemExit(f"No machine geometry at {[(point, placements[point]) for point in sorted(missing)]}")
+for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
+    name = f"buildcraftbuilders:quarry:{meta}"
+    if name in placements.values() and fronts[name] != {expected}:
+        raise SystemExit(f"Quarry orientation incorrect for {name}: {fronts[name]}")
+print(f"Verified {len(placements)} rendered machine states, all four quarry fronts, and no pink material.")
