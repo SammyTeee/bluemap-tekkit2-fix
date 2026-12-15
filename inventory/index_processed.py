@@ -6,6 +6,7 @@ from zipfile import ZipFile
 
 OUT = Path(__file__).resolve().parent
 PACKS = {
+    "tekkit2-galacticraft-machines-1.2.6.zip": "static Galacticraft machine variants verified in yard",
     "tekkit2-industry-1.2.6.zip": "static Railcraft and Industrial Foregoing variants verified in yard",
     "tekkit2-slants-1.2.6.zip": "all 24 diagonal states verified in yard; frame textures only",
     "tekkit2-buildcraft-machines-1.2.6.zip": "verified in machine yard",

@@ -19,6 +19,7 @@ size, translate = settings["tileSize"], settings["translate"]
 materials = defaultdict(set)
 fronts = defaultdict(set)
 laser_fronts = defaultdict(set)
+refinery_fronts = defaultdict(set)
 slants = set()
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
@@ -43,6 +44,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 materials[point].add(texture)
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
+                if texture.endswith("/refinery_front.png"):
+                    refinery_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/laser_drill_front.png"):
                     laser_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/quarry/normal/front.png"):
@@ -57,7 +60,7 @@ for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
         raise SystemExit(f"Quarry orientation incorrect for {name}: {fronts[name]}")
 for point, key in placements.items():
     namespace = key.split(":", 1)[0]
-    if namespace in {"railcraft", "industrialforegoing"}:
+    if namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
         if not any(texture.startswith(f"assets/{namespace}/") for texture in materials[point]):
             raise SystemExit(f"No expected {namespace} material on {key} at {point}")
 
@@ -65,6 +68,11 @@ for meta, expected in enumerate(((0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (1
     name = f"industrialforegoing:laser_drill:{meta}"
     if name in placements.values() and laser_fronts[name] != {expected}:
         raise SystemExit(f"Laser drill orientation incorrect for {name}: {laser_fronts[name]}")
+
+for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
+    name = f"galacticraftcore:refinery:{meta}"
+    if name in placements.values() and refinery_fronts[name] != {expected}:
+        raise SystemExit(f"Refinery orientation incorrect for {name}: {refinery_fronts[name]}")
 
 expected_slants = {key for key in placements.values() if key.startswith("blockcraftery:editable_slant")}
 if expected_slants != slants:

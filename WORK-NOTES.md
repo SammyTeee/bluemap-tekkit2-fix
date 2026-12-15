@@ -89,3 +89,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Added 145 mappings: 22 Industrial Foregoing machine IDs (132 metadata inputs, including north aliases 0 and 1) and 13 Railcraft blocks. Railcraft coverage includes coke ovens, blast furnace, rock crusher, steam oven and tank components. Industrial Foregoing covers lasers, Black Hole storage, crop machines, fluid pumps and other common machines.
 - Railcraft uses standalone, statically textured components. Assembled multiblock panels, tank colors and contents, and live machine effects are outside this batch. The disabled Petrified Fuel Generator and Biofuel Generator are absent from the local registry and were excluded.
 - The v0.1.2 merged drop-in ZIP contains 652 mappings. It passed all 389 placements, namespace checks for the new models, laser drill facings, all four quarry fronts, and 24 slant checks. The updated yard is http://localhost:8100/machines-v4/.
+
+## Galacticraft machines and remaining block IDs
+
+- Added 38 Galacticraft machine states covering coal generators, ingot compressors, oxygen compressors and decompressors, basic and advanced solar bases, refinery, fuel loader, painter and oxygen detector. Uses static models; deployed solar panels and machine activity are omitted.
+- Compact workbench was excluded after the fixture showed that BlueMap produced no geometry for its JSON model. Electric compressors and furnaces, NASA workbenches and further Galacticraft machines remain.
+- The v0.1.3 combined ZIP passed 427 placements including refinery and laser drill facings, quarry fronts and slants. The updated yard is http://localhost:8100/machines-v5/.
+- inventory/remaining-blocks.md lists every registered block ID without an explicit mapping. inventory/build_backlog.py regenerates it and the namespace counts from the scan and mapping index. Variant-level gaps for partially mapped IDs still need separate checks.
