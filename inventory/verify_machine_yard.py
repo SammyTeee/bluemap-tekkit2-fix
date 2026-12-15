@@ -22,6 +22,7 @@ fronts = defaultdict(set)
 laser_fronts = defaultdict(set)
 refinery_fronts = defaultdict(set)
 ic2_faces = defaultdict(set)
+launch_faces = defaultdict(set)
 slants = set()
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
@@ -46,6 +47,10 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 materials[point].add(texture)
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
+                key = placements[point]
+                if key.startswith(("galacticraftcore:landing_pad", "zettaindustries:quarryfixer:")):
+                    normal = tuple(round(v) for v in normals[i:i + 3])
+                    launch_faces[key].add((texture.rsplit("/", 1)[-1], normal, positions[i+1]))
                 if texture.startswith("assets/tekkit2_ic2_machines/"):
                     ic2_faces[placements[point]].add((texture, tuple(round(v) for v in normals[i:i + 3])))
                 if texture.endswith("/refinery_front.png"):
@@ -90,6 +95,22 @@ expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block"
                         ("blockmachine", "blockgenerator", "blockcompactedgenerator"))}
 if set(ic2_faces) != expected_ic2:
     raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
+
+for key in placements.values():
+    if key.startswith("galacticraftcore:landing_pad"):
+        _, block, meta = key.split(":")
+        height = 65 + (4 if block.endswith("_full") else 3) / 16
+        texture = "landing_pad" if meta == "0" else "buggy_pad" + ("_full" if block.endswith("_full") else "")
+        if (texture + ".png", (0, 1, 0), height) not in launch_faces[key]:
+            raise SystemExit(f"Incorrect landing pad texture or height for {key}")
+    if key.startswith("zettaindustries:quarryfixer:"):
+        meta = int(key.rsplit(":", 1)[1])
+        top = "quarry_fixer_top_" + ("on" if meta & 1 else "off") + "_1.png"
+        normals = ((0, 0, -1), (1, 0, 0), (0, 0, 1), (-1, 0, 0))
+        expected_front = normals[(meta >> 1) & 3]
+        faces = {(texture, normal) for texture, normal, _ in launch_faces[key]}
+        if not {(top, (0, 1, 0)), ("quarry_fixer_front.png", expected_front)} <= faces:
+            raise SystemExit(f"Incorrect Quarry Fixer facing or power texture for {key}: {faces}")
 
 chisel = {point: key for point, key in placements.items() if key.startswith("chisel:")}
 if chisel:

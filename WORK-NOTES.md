@@ -110,3 +110,9 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - The merged v0.1.5 ZIP passed all 614 placements, including exact texture assignments for the 118 new states and prior machine and slant checks. The yard is http://localhost:8100/machines-v7/.
 - Updated the mesh verifiers for BlueMap's digit-split tile paths, used when the yard extends to tile coordinates of 10 or larger.
 - The backlog was regenerated. Chisel concrete, cobblestone, factory blocks and the other stone families remain. Dynamic connected textures are outside this static pack.
+
+## Quarry Fixer and launch equipment
+
+- The BuildCraft quarry body and its four facings were already supported. Added eight saved states for the Zetta Industries Quarry Fixer, using its metadata decoder to match the powered and unpowered top and the front facing.
+- Added 14 Galacticraft equipment states covering rocket and buggy pads in loose and assembled forms, cargo loaders and unloaders, the telemetry unit, and the dish base. Pads use the original model heights. Tier 1, 2 and 3 rockets are entities, so these static block mappings do not render parked or flying rockets. Moving quarry equipment, bike entities and the assembled pad's runtime display are outside this batch.
+- The merged v0.1.6 ZIP passed all 636 placements. Added checks for pad heights and textures and the Quarry Fixer's top and front faces. The latest yard is http://localhost:8100/machines-v8/. The backlog was regenerated.

@@ -1,6 +1,6 @@
 # Remaining Tekkit 2 block IDs
 
-1890 registered block IDs across 56 namespaces have no explicit mapping in the pack.
+1884 registered block IDs across 56 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
@@ -156,20 +156,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `logisticspipes:solid_block`
   - `logisticspipes:statistics_table`
   - `logisticspipes:sub_multiblock`
-- **zettaindustries** (13)
-  - `zettaindustries:batterycomputerport`
-  - `zettaindustries:batterycontroller`
-  - `zettaindustries:batteryelectrode`
-  - `zettaindustries:batteryglass`
-  - `zettaindustries:batterypowertap`
-  - `zettaindustries:batterywall`
-  - `zettaindustries:blockgraphite`
-  - `zettaindustries:charcoalblock`
-  - `zettaindustries:quarryfixer`
-  - `zettaindustries:rfmeterblock`
-  - `zettaindustries:sulfurblock`
-  - `zettaindustries:sulfurousacid`
-  - `zettaindustries:variableredstoneemitter`
 - **netherendingores** (10)
   - `netherendingores:block_end_endermite`
   - `netherendingores:block_nether_netherfish`
@@ -1755,7 +1741,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `railcraft:worldlogic`
   - `railcraft:worldspike`
   - `railcraft:worldspike_point`
-- **galacticraftcore** (61)
+- **galacticraftcore** (56)
   - `galacticraftcore:air_lock_frame`
   - `galacticraftcore:air_lock_seal`
   - `galacticraftcore:aluminum_wire`
@@ -1766,7 +1752,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftcore:breatheable_air`
   - `galacticraftcore:bright_air`
   - `galacticraftcore:bright_breathable_air`
-  - `galacticraftcore:cargo`
   - `galacticraftcore:cheese`
   - `galacticraftcore:collector`
   - `galacticraftcore:compact_workbench`
@@ -1775,7 +1760,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftcore:concealed_repeater`
   - `galacticraftcore:concealed_repeater_pow`
   - `galacticraftcore:crude_oil_still`
-  - `galacticraftcore:dishbase`
   - `galacticraftcore:distributor`
   - `galacticraftcore:emergency_box`
   - `galacticraftcore:enclosed`
@@ -1786,8 +1770,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftcore:fuel`
   - `galacticraftcore:glowstone_torch`
   - `galacticraftcore:grating`
-  - `galacticraftcore:landing_pad`
-  - `galacticraftcore:landing_pad_full`
   - `galacticraftcore:machine2`
   - `galacticraftcore:machine4`
   - `galacticraftcore:machine_tiered`
@@ -1809,7 +1791,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftcore:space_glass_vanilla_tin`
   - `galacticraftcore:space_station_base`
   - `galacticraftcore:spin_thruster`
-  - `galacticraftcore:telemetry`
   - `galacticraftcore:tin_stairs_1`
   - `galacticraftcore:tin_stairs_2`
   - `galacticraftcore:treasure_chest`
@@ -1943,6 +1924,19 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
   - `ic2:chargepad`
+- **zettaindustries** (12)
+  - `zettaindustries:batterycomputerport`
+  - `zettaindustries:batterycontroller`
+  - `zettaindustries:batteryelectrode`
+  - `zettaindustries:batteryglass`
+  - `zettaindustries:batterypowertap`
+  - `zettaindustries:batterywall`
+  - `zettaindustries:blockgraphite`
+  - `zettaindustries:charcoalblock`
+  - `zettaindustries:rfmeterblock`
+  - `zettaindustries:sulfurblock`
+  - `zettaindustries:sulfurousacid`
+  - `zettaindustries:variableredstoneemitter`
 - **buildcraftfactory** (5)
   - `buildcraftfactory:distiller`
   - `buildcraftfactory:flood_gate`
