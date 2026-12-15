@@ -1,4 +1,4 @@
-"""Convert the first four Chisel stone families into static block models."""
+"""Convert Chisel building blocks into static block models."""
 from io import BytesIO
 from zipfile import ZIP_DEFLATED, ZipFile
 
@@ -27,13 +27,33 @@ PILLARS = (
 )
 
 
+# Features$18, $22 and $31 register these in a different order.
+COBBLESTONE = STONE[:-1] + ("emboss", "indent", "marker")
+CONCRETE = STONE[:24] + STONE[32:-1] + ("bricks-chaotic", "cuts")
+FACTORY = (
+    "dots", "rust2", "rust", "platex", "wireframewhite", "wireframe",
+    "hazard", "hazardorange", "circuit", "metalbox", "goldplate", "goldplating",
+    "grinder", "plating", "rustplates", "column", "frameblue", "iceiceice",
+    "tilemosaic", "vent", "wireframeblue",
+)
+COLORS = (
+    "black", "blue", "brown", "cyan", "gray", "green", "lightblue", "lightgray",
+    "lime", "magenta", "orange", "pink", "purple", "red", "white", "yellow",
+)
+FAMILIES = (
+    ("marble", STONE), ("limestone", STONE), ("basalt", STONE), ("marblepillar", PILLARS),
+    ("cobblestone", COBBLESTONE), ("factory", FACTORY),
+    *((f"concrete_{color}", CONCRETE) for color in COLORS),
+)
+
+
 def main():
     mappings = {}
     with ZipFile(MODS / "Chisel-MC1.12.2-1.0.2.45.jar") as jar, ZipFile(PACK, "w", ZIP_DEFLATED) as pack:
         write_json(pack, "pack.mcmeta", {
             "pack": {"pack_format": 3, "description": "Static Chisel stone variants"},
         })
-        for family, order in (("marble", STONE), ("limestone", STONE), ("basalt", STONE), ("marblepillar", PILLARS)):
+        for family, order in FAMILIES:
             data = read_json(jar, f"chisel:{family}", "blockstates")
             for index, pattern in enumerate(order):
                 if not pattern:
@@ -46,7 +66,7 @@ def main():
                 if shape == "chisel:cube_ctm":
                     shape = "cube_all"
                     textures = {"all": textures["all"]}
-                if family == "marblepillar" and shape == "cube_all":
+                if shape == "cube_all" and (family == "marblepillar" or (family, pattern) == ("factory", "column")):
                     shape = "cube_column"
                     sheet = f"assets/chisel/textures/blocks/{family}/{pattern}-ctmv.png"
                     path = f"blocks/{family}/{pattern}_static_side"

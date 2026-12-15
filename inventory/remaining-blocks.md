@@ -1,6 +1,6 @@
 # Remaining Tekkit 2 block IDs
 
-1884 registered block IDs across 56 namespaces have no explicit mapping in the pack.
+1831 registered block IDs across 56 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
@@ -1380,7 +1380,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:wood_pile`
   - `forestry:wood_pile_decorative`
   - `forestry:worktable`
-- **chisel** (239)
+- **chisel** (186)
   - `chisel:andesite`
   - `chisel:andesite1`
   - `chisel:andesite2`
@@ -1437,60 +1437,9 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:carpet_white`
   - `chisel:carpet_yellow`
   - `chisel:cloud`
-  - `chisel:cobblestone`
-  - `chisel:cobblestone1`
-  - `chisel:cobblestone2`
   - `chisel:cobblestonemossy`
   - `chisel:cobblestonemossy1`
   - `chisel:cobblestonemossy2`
-  - `chisel:concrete_black`
-  - `chisel:concrete_black1`
-  - `chisel:concrete_black2`
-  - `chisel:concrete_blue`
-  - `chisel:concrete_blue1`
-  - `chisel:concrete_blue2`
-  - `chisel:concrete_brown`
-  - `chisel:concrete_brown1`
-  - `chisel:concrete_brown2`
-  - `chisel:concrete_cyan`
-  - `chisel:concrete_cyan1`
-  - `chisel:concrete_cyan2`
-  - `chisel:concrete_gray`
-  - `chisel:concrete_gray1`
-  - `chisel:concrete_gray2`
-  - `chisel:concrete_green`
-  - `chisel:concrete_green1`
-  - `chisel:concrete_green2`
-  - `chisel:concrete_lightblue`
-  - `chisel:concrete_lightblue1`
-  - `chisel:concrete_lightblue2`
-  - `chisel:concrete_lightgray`
-  - `chisel:concrete_lightgray1`
-  - `chisel:concrete_lightgray2`
-  - `chisel:concrete_lime`
-  - `chisel:concrete_lime1`
-  - `chisel:concrete_lime2`
-  - `chisel:concrete_magenta`
-  - `chisel:concrete_magenta1`
-  - `chisel:concrete_magenta2`
-  - `chisel:concrete_orange`
-  - `chisel:concrete_orange1`
-  - `chisel:concrete_orange2`
-  - `chisel:concrete_pink`
-  - `chisel:concrete_pink1`
-  - `chisel:concrete_pink2`
-  - `chisel:concrete_purple`
-  - `chisel:concrete_purple1`
-  - `chisel:concrete_purple2`
-  - `chisel:concrete_red`
-  - `chisel:concrete_red1`
-  - `chisel:concrete_red2`
-  - `chisel:concrete_white`
-  - `chisel:concrete_white1`
-  - `chisel:concrete_white2`
-  - `chisel:concrete_yellow`
-  - `chisel:concrete_yellow1`
-  - `chisel:concrete_yellow2`
   - `chisel:diamond`
   - `chisel:diorite`
   - `chisel:diorite1`
@@ -1501,8 +1450,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:endstone1`
   - `chisel:endstone2`
   - `chisel:energizedvoidstone`
-  - `chisel:factory`
-  - `chisel:factory1`
   - `chisel:futura`
   - `chisel:glass`
   - `chisel:glass1`

@@ -76,16 +76,21 @@ def main():
             x, z = 2 + column * 3, 2 + row * 3
             chunks[x // 16, z // 16].append((x, z, registry[block], meta))
             placements.append((f"{block}:{meta}", x, 65, z))
-    header = bytearray(8192)
-    records = bytearray()
+    regions = defaultdict(list)
     for (cx, cz), blocks in sorted(chunks.items()):
-        record = create_chunk(cx, cz, blocks)
-        sectors = (len(record) + 4095) // 4096
-        offset = 2 + len(records) // 4096
-        struct.pack_into(">I", header, 4 * (cx + cz * 32), (offset << 8) | sectors)
-        records.extend(record.ljust(sectors * 4096, b"\0"))
+        regions[cx // 32, cz // 32].append((cx, cz, blocks))
     (args.yard / "region").mkdir(parents=True, exist_ok=True)
-    (args.yard / "region/r.0.0.mca").write_bytes(header + records)
+    for (rx, rz), region_chunks in regions.items():
+        header = bytearray(8192)
+        records = bytearray()
+        for cx, cz, blocks in region_chunks:
+            record = create_chunk(cx, cz, blocks)
+            sectors = (len(record) + 4095) // 4096
+            offset = 2 + len(records) // 4096
+            slot = cx % 32 + cz % 32 * 32
+            struct.pack_into(">I", header, 4 * slot, (offset << 8) | sectors)
+            records.extend(record.ljust(sectors * 4096, b"\0"))
+        (args.yard / "region" / f"r.{rx}.{rz}.mca").write_bytes(header + records)
     level["Data"]["SpawnX"] = Int(8)
     level["Data"]["SpawnY"] = Int(67)
     level["Data"]["SpawnZ"] = Int((len(rows) * 3) // 2)

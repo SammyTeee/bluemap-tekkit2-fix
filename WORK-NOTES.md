@@ -116,3 +116,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - The BuildCraft quarry body and its four facings were already supported. Added eight saved states for the Zetta Industries Quarry Fixer, using its metadata decoder to match the powered and unpowered top and the front facing.
 - Added 14 Galacticraft equipment states covering rocket and buggy pads in loose and assembled forms, cargo loaders and unloaders, the telemetry unit, and the dish base. Pads use the original model heights. Tier 1, 2 and 3 rockets are entities, so these static block mappings do not render parked or flying rockets. Moving quarry equipment, bike entities and the assembled pad's runtime display are outside this batch.
 - The merged v0.1.6 ZIP passed all 636 placements. Added checks for pad heights and textures and the Quarry Fixer's top and front faces. The latest yard is http://localhost:8100/machines-v8/. The backlog was regenerated.
+
+## Chisel concrete, cobblestone and factory blocks
+
+- Added 585 states across all 16 concrete colors, regular cobblestone, and factory blocks. The builder preserves their distinct installed registration order and reserved metadata slots. Connected patterns use static base textures, including an extracted static side tile for the factory column.
+- Tested the merged v0.1.7 ZIP with 1,484 mappings against 1,221 placements. The verifier matched the expected textures of all 703 Chisel placements and passed the existing equipment checks. The new yard is http://localhost:8100/machines-v9/.
+- The yard builder now writes chunk records grouped by Anvil region so later batches can extend across region boundaries. The current yard fits within its first region.
+- Updated the backlog. Mossy cobblestone has a separate layered model and remains open, along with other Chisel families.
