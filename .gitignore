@@ -1,0 +1,17 @@
+/map/
+/map-candidate/
+/map-caves/
+/map-terrain/
+/map-viewer/
+/runtime/
+/server/
+/*.zip
+/*.png
+/*.jpg
+/inventory/.deps/
+/inventory/.*.json
+/inventory/.*.txt
+/inventory/tekkit2-assets.json
+/inventory/*.zip
+/inventory/visible-missing*.csv
+__pycache__/
