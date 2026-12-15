@@ -19,3 +19,5 @@ __pycache__/
 /map-spawn/
 /map-machines/
 /map-machines-storage/
+/dist/
+/map-release/
