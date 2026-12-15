@@ -83,3 +83,9 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Added regular and reinforced slants for all 12 saved orientations each. The frame art is original and each model has a diagonal main face with stepped triangular edges. The models do not reproduce the camouflage material assigned in the tile entity.
 - The updated yard is http://localhost:8100/machines-v3/. Its verifier checks that each of the 24 slant states has a diagonal face, and checks all 244 placements for missing material.
 - v0.1.1 combines the tested packs into a single ZIP with 507 mappings.
+
+## Railcraft and Industrial Foregoing
+
+- Added 145 mappings: 22 Industrial Foregoing machine IDs (132 metadata inputs, including north aliases 0 and 1) and 13 Railcraft blocks. Railcraft coverage includes coke ovens, blast furnace, rock crusher, steam oven and tank components. Industrial Foregoing covers lasers, Black Hole storage, crop machines, fluid pumps and other common machines.
+- Railcraft uses standalone, statically textured components. Assembled multiblock panels, tank colors and contents, and live machine effects are outside this batch. The disabled Petrified Fuel Generator and Biofuel Generator are absent from the local registry and were excluded.
+- The v0.1.2 merged drop-in ZIP contains 652 mappings. It passed all 389 placements, namespace checks for the new models, laser drill facings, all four quarry fronts, and 24 slant checks. The updated yard is http://localhost:8100/machines-v4/.
