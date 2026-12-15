@@ -1,6 +1,6 @@
 # Remaining Tekkit 2 block IDs
 
-1906 registered block IDs across 56 namespaces have no explicit mapping in the pack.
+1900 registered block IDs across 56 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
@@ -1867,39 +1867,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `industrialforegoing:water_condensator`
   - `industrialforegoing:water_resources_collector`
   - `industrialforegoing:wither_builder`
-- **ic2** (32)
-  - `ic2:advcomparator`
-  - `ic2:blockbarrel`
-  - `ic2:blockcable`
-  - `ic2:blockchambers`
-  - `ic2:blockcompactedgenerator`
-  - `ic2:blockcrop`
-  - `ic2:blockdooralloy`
-  - `ic2:blockelectric`
-  - `ic2:blockexplosive`
-  - `ic2:blockfenceiron`
-  - `ic2:blockfoam`
-  - `ic2:blockgenerator`
-  - `ic2:blockharz`
-  - `ic2:blockironscaffold`
-  - `ic2:blockluminator`
-  - `ic2:blockluminatormultipart`
-  - `ic2:blockmachinehv`
-  - `ic2:blockmachinelv`
-  - `ic2:blockmachinelv2`
-  - `ic2:blockmachinemv`
-  - `ic2:blockminingpipe`
-  - `ic2:blocknouse`
-  - `ic2:blockpersonal`
-  - `ic2:blockpixelfoam`
-  - `ic2:blockrubber`
-  - `ic2:blockrubsapling`
-  - `ic2:blockscaffold`
-  - `ic2:blockutility`
-  - `ic2:blockwall`
-  - `ic2:blockwalltextured`
-  - `ic2:blockwool`
-  - `ic2:chargepad`
 - **buildcraftenergy** (29)
   - `buildcraftenergy:fluid_block_fuel_dense_heat_0`
   - `buildcraftenergy:fluid_block_fuel_dense_heat_1`
@@ -1959,6 +1926,33 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `blockcraftery:editable_trap_door_reinforced`
   - `blockcraftery:editable_wall`
   - `blockcraftery:editable_wall_reinforced`
+- **ic2** (26)
+  - `ic2:advcomparator`
+  - `ic2:blockbarrel`
+  - `ic2:blockcable`
+  - `ic2:blockchambers`
+  - `ic2:blockcrop`
+  - `ic2:blockdooralloy`
+  - `ic2:blockelectric`
+  - `ic2:blockexplosive`
+  - `ic2:blockfenceiron`
+  - `ic2:blockfoam`
+  - `ic2:blockharz`
+  - `ic2:blockironscaffold`
+  - `ic2:blockluminator`
+  - `ic2:blockluminatormultipart`
+  - `ic2:blockminingpipe`
+  - `ic2:blocknouse`
+  - `ic2:blockpersonal`
+  - `ic2:blockpixelfoam`
+  - `ic2:blockrubber`
+  - `ic2:blockrubsapling`
+  - `ic2:blockscaffold`
+  - `ic2:blockutility`
+  - `ic2:blockwall`
+  - `ic2:blockwalltextured`
+  - `ic2:blockwool`
+  - `ic2:chargepad`
 - **buildcraftfactory** (5)
   - `buildcraftfactory:distiller`
   - `buildcraftfactory:flood_gate`

@@ -20,6 +20,7 @@ materials = defaultdict(set)
 fronts = defaultdict(set)
 laser_fronts = defaultdict(set)
 refinery_fronts = defaultdict(set)
+ic2_faces = defaultdict(set)
 slants = set()
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
@@ -44,6 +45,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 materials[point].add(texture)
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
+                if texture.startswith("assets/tekkit2_ic2_machines/"):
+                    ic2_faces[placements[point]].add((texture, tuple(round(v) for v in normals[i:i + 3])))
                 if texture.endswith("/refinery_front.png"):
                     refinery_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/laser_drill_front.png"):
@@ -73,6 +76,19 @@ for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
     name = f"galacticraftcore:refinery:{meta}"
     if name in placements.values() and refinery_fronts[name] != {expected}:
         raise SystemExit(f"Refinery orientation incorrect for {name}: {refinery_fronts[name]}")
+
+for key, faces in ic2_faces.items():
+    _, block, meta = key.split(":")
+    path = f"assets/tekkit2_ic2_machines/textures/blocks/{block}_{meta}"
+    expected = {(f"{path}/north.png", (0, 0, -1)), (f"{path}/up.png", (0, 1, 0))}
+    if not expected <= faces:
+        raise SystemExit(f"Missing or misplaced IC2 textures for {key}: {expected - faces}")
+
+expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block")
+                and any(key.split(":")[1].startswith(group) for group in
+                        ("blockmachine", "blockgenerator", "blockcompactedgenerator"))}
+if set(ic2_faces) != expected_ic2:
+    raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
 
 expected_slants = {key for key in placements.values() if key.startswith("blockcraftery:editable_slant")}
 if expected_slants != slants:

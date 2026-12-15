@@ -96,3 +96,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Compact workbench was excluded after the fixture showed that BlueMap produced no geometry for its JSON model. Electric compressors and furnaces, NASA workbenches and further Galacticraft machines remain.
 - The v0.1.3 combined ZIP passed 427 placements including refinery and laser drill facings, quarry fronts and slants. The updated yard is http://localhost:8100/machines-v5/.
 - inventory/remaining-blocks.md lists every registered block ID without an explicit mapping. inventory/build_backlog.py regenerates it and the namespace counts from the scan and mapping index. Variant-level gaps for partially mapped IDs still need separate checks.
+
+## IC2 Classic generators and machines
+
+- Added 69 states across the six IC2 Classic block IDs for generators, compact generators, LV machines, LV machines 2, MV machines and HV machines. The builder extracts original sprites using BlockMultiID's inactive north-facing face offsets and the installed sheet widths.
+- Block metadata selects the machine type. Actual facing, active overlays and special machine geometry depend on client or tile-entity state, so the pack uses static inactive cube models.
+- The merged v0.1.4 ZIP passed 496 yard placements. The verifier checks each IC2 state's front and top texture and their face normals, plus the earlier quarry, laser, refinery and slant checks. The yard is http://localhost:8100/machines-v6/.
+- The backlog is regenerated. Chisel building variants are the next large batch. Other IC2 Classic blocks, including cables and storage, remain separate work.
