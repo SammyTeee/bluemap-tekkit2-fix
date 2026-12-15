@@ -70,3 +70,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - The pack covers the static quarry body and frame base plus builder, filler, architect, library, replacer, mining well, pump, tank, auto workbench, filtered buffer and chute. Animated quarry equipment and runtime machine connections remain.
 - inventory/remaining-namespaces.csv counts registry IDs without explicit pack mappings. It includes IDs BlueMap may already render from native assets. IDs with a mapping may still have uncovered variants.
 - ProjectE and Iron Chests were inspected, but no packs or fixtures for them were completed.
+
+## Static ProjectE and Iron Chests yard
+
+- http://localhost:8100/machines-v2/ adds 181 ProjectE and Iron Chests states to the 39 BuildCraft placements. The verifier confirmed geometry at all 220 coordinates, all four quarry fronts, and zero pink fallback geometry.
+- Includes ProjectE collectors, relays, matter furnaces, condensers, alchemical chests, pedestal, transmutation table, Nova blocks, and fuel and matter variants. Includes eight Iron Chest tiers and seven upgraded shulker tiers per registered color. Iron Chest and shulker orientation and contents can come from tile entities; these models use the static closed pose. ProjectE interdiction torches remain.
+- inventory/build_storage_pack.py builds the pack. The fixture builder accepts a separate --yard path and multiple ZIP names. It writes the latest fixture coordinates to inventory/machine-yard.csv.
+- Both machine packs are included in the processed index. Moving machinery is outside the current scope per the user. Production is unchanged.

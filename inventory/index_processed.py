@@ -6,6 +6,8 @@ from zipfile import ZipFile
 
 OUT = Path(__file__).resolve().parent
 PACKS = {
+    "tekkit2-buildcraft-machines-1.2.6.zip": "verified in machine yard",
+    "tekkit2-storage-1.2.6.zip": "verified in machine yard; static orientation and contents where applicable",
     "tekkit2-ores-1.2.6.zip": "all variants verified in fixture",
     "tekkit2-terrain-1.2.6.zip": "all variants verified in fixture",
     "tekkit2-caves-1.2.6.zip": "observed variants verified in live map",

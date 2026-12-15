@@ -1,4 +1,5 @@
 """Create a disposable flat machine yard using real Forge registry IDs."""
+import argparse
 import csv
 import io
 import json
@@ -53,11 +54,15 @@ def create_chunk(cx, cz, blocks):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--yard", type=Path, default=YARD)
+    parser.add_argument("packs", nargs="*", default=["tekkit2-buildcraft-machines-1.2.6.zip"])
+    args = parser.parse_args()
     level = nbtlib.load(SOURCE)
     registry = {str(item["K"]): int(item["V"])
                 for item in level["FML"]["Registries"]["minecraft:blocks"]["ids"]}
     rows = defaultdict(set)
-    for filename in sys.argv[1:] or ["tekkit2-buildcraft-machines-1.2.6.zip"]:
+    for filename in args.packs:
         with ZipFile(OUT / filename) as pack:
             for path in pack.namelist():
                 if path.endswith("/bluemap/blockIds.json"):
@@ -79,12 +84,12 @@ def main():
         offset = 2 + len(records) // 4096
         struct.pack_into(">I", header, 4 * (cx + cz * 32), (offset << 8) | sectors)
         records.extend(record.ljust(sectors * 4096, b"\0"))
-    (YARD / "region").mkdir(parents=True, exist_ok=True)
-    (YARD / "region/r.0.0.mca").write_bytes(header + records)
+    (args.yard / "region").mkdir(parents=True, exist_ok=True)
+    (args.yard / "region/r.0.0.mca").write_bytes(header + records)
     level["Data"]["SpawnX"] = Int(8)
     level["Data"]["SpawnY"] = Int(67)
     level["Data"]["SpawnZ"] = Int((len(rows) * 3) // 2)
-    level.save(YARD / "level.dat")
+    level.save(args.yard / "level.dat")
     with (OUT / "machine-yard.csv").open("w", encoding="utf-8", newline="") as output:
         writer = csv.writer(output, lineterminator="\n")
         writer.writerow(("mapping_key", "x", "y", "z"))
