@@ -77,3 +77,9 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Includes ProjectE collectors, relays, matter furnaces, condensers, alchemical chests, pedestal, transmutation table, Nova blocks, and fuel and matter variants. Includes eight Iron Chest tiers and seven upgraded shulker tiers per registered color. Iron Chest and shulker orientation and contents can come from tile entities; these models use the static closed pose. ProjectE interdiction torches remain.
 - inventory/build_storage_pack.py builds the pack. The fixture builder accepts a separate --yard path and multiple ZIP names. It writes the latest fixture coordinates to inventory/machine-yard.csv.
 - Both machine packs are included in the processed index. Moving machinery is outside the current scope per the user. Production is unchanged.
+
+## Blockcraftery slants
+
+- Added regular and reinforced slants for all 12 saved orientations each. The frame art is original and each model has a diagonal main face with stepped triangular edges. The models do not reproduce the camouflage material assigned in the tile entity.
+- The updated yard is http://localhost:8100/machines-v3/. Its verifier checks that each of the 24 slant states has a diagonal face, and checks all 244 placements for missing material.
+- v0.1.1 combines the tested packs into a single ZIP with 507 mappings.

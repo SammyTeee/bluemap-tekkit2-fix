@@ -21,3 +21,5 @@ __pycache__/
 /map-machines-storage/
 /dist/
 /map-release/
+/map-slants/
+/map-slant-release/

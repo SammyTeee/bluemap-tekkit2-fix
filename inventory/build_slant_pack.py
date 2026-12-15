@@ -1,0 +1,73 @@
+"""Build static slants for BlueMap's cuboid-based model renderer."""
+import math
+from zipfile import ZipFile, ZIP_DEFLATED
+
+from build_ore_pack import MODS, ROOT, write_json
+
+NS = "tekkit2_slants"
+BASE = f"assets/{NS}"
+PACK = ROOT / "inventory/tekkit2-slants-1.2.6.zip"
+
+
+def face():
+    return {"texture": "#frame"}
+
+
+def shape(kind):
+    # A rotated face covers the diagonal. Thin slices approximate the triangular edges.
+    run = 8 * math.sqrt(2)
+    if kind == 1:
+        plane = {"from": [8, 0, 8-run], "to": [8, 16, 8+run],
+                 "rotation": {"origin": [8, 8, 8], "axis": "y", "angle": -45},
+                 "faces": {"east": {**face(), "uv": [0, 0, 16, 16]}}}
+    else:
+        plane = {"from": [0, 8, 8-run], "to": [16, 8, 8+run],
+                 "rotation": {"origin": [8, 8, 8], "axis": "x", "angle": 45 if kind == 0 else -45},
+                 "faces": {"up" if kind == 0 else "down": {**face(), "uv": [0, 0, 16, 16]}}}
+    elements = [plane]
+    for z in range(16):
+        limit = 15 - z
+        if kind == 0:
+            bottom, top = [0, 0, z], [16, limit, z + 1]
+            sides = ["down", "west", "east"]
+        elif kind == 1:
+            bottom, top = [0, 0, z], [limit, 16, z + 1]
+            sides = ["down", "up", "west"]
+        else:
+            bottom, top = [0, z + 1, z], [16, 16, z + 1]
+            sides = ["up", "west", "east"]
+        if z == 0:
+            sides.append("north")
+        if limit:
+            elements.append({"from": bottom, "to": top, "faces": {side: face() for side in sides}})
+    return elements
+
+
+def main():
+    mappings = {}
+    with ZipFile(MODS / "blockcraftery-1.12.2-1.3.1.jar") as jar, ZipFile(PACK, "w", ZIP_DEFLATED) as pack:
+        write_json(pack, "pack.mcmeta", {"pack": {"pack_format": 3, "description": "Static Blockcraftery slants"}})
+        for suffix in ("", "_reinforced"):
+            texture = "editable_block" + suffix
+            path = f"textures/blocks/{texture}.png"
+            pack.writestr(f"{BASE}/{path}", jar.read(f"assets/blockcraftery/{path}"))
+            block = "editable_slant" + suffix
+            for kind in range(3):
+                model = f"{block}_{kind}"
+                write_json(pack, f"{BASE}/models/block/{model}.json", {
+                    "textures": {"frame": f"{NS}:blocks/{texture}", "particle": "#frame"},
+                    "elements": shape(kind),
+                })
+                rotations = (0, 90, 180, 270) if kind == 1 else (0, 180, 270, 90)
+                for direction, angle in enumerate(rotations):
+                    meta = kind * 4 + direction
+                    state = f"{block}_meta_{meta}"
+                    mappings[f"blockcraftery:{block}:{meta}"] = f"{NS}:{state}[render=static]"
+                    write_json(pack, f"{BASE}/blockstates/{state}.json", {
+                        "variants": {"render=static": {"model": f"{NS}:{model}", "y": angle}},
+                    })
+        write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
+
+
+if __name__ == "__main__":
+    main()

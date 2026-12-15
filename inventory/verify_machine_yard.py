@@ -18,6 +18,7 @@ textures = json.loads((data / "textures.json").read_text())["textures"]
 size, translate = settings["tileSize"], settings["translate"]
 materials = defaultdict(set)
 fronts = defaultdict(set)
+slants = set()
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
     match = re.fullmatch(r"x(-?\d+)/z(-?\d+)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
@@ -39,6 +40,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                           - normals[i+a] / 100) for a in range(3))
             if point in placements:
                 materials[point].add(texture)
+                if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
+                    slants.add(placements[point])
                 if texture.endswith("/quarry/normal/front.png"):
                     fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
 
@@ -49,4 +52,7 @@ for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
     name = f"buildcraftbuilders:quarry:{meta}"
     if name in placements.values() and fronts[name] != {expected}:
         raise SystemExit(f"Quarry orientation incorrect for {name}: {fronts[name]}")
-print(f"Verified {len(placements)} rendered machine states, all four quarry fronts, and no pink material.")
+expected_slants = {key for key in placements.values() if key.startswith("blockcraftery:editable_slant")}
+if expected_slants != slants:
+    raise SystemExit(f"Missing diagonal slant faces: {sorted(expected_slants - slants)}")
+print(f"Verified {len(placements)} placements, {len(slants)} diagonal slant states, four quarry fronts, and no pink material.")
