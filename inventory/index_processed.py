@@ -9,6 +9,9 @@ PACKS = {
     "tekkit2-ores-1.2.6.zip": "all variants verified in fixture",
     "tekkit2-terrain-1.2.6.zip": "all variants verified in fixture",
     "tekkit2-caves-1.2.6.zip": "observed variants verified in live map",
+    "tekkit2-oil-1.2.6.zip": "all six observed levels verified in live map; static surfaces",
+    "tekkit2-extra-trees-1.2.6.zip": "observed variants verified in live map; fruit overlay omitted",
+    "tekkit2-wood-1.2.6.zip": "observed variants verified in live map; static shrub and root geometry",
 }
 
 mappings = {}

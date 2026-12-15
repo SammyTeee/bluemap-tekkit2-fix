@@ -15,3 +15,5 @@
 /inventory/*.zip
 /inventory/visible-missing*.csv
 __pycache__/
+/map-oil-trees/
+/map-spawn/
