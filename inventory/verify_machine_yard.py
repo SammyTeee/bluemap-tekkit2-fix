@@ -7,6 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 import re
 import sys
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent
 data = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "map-machines/web/data"
@@ -24,8 +25,8 @@ ic2_faces = defaultdict(set)
 slants = set()
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
-    match = re.fullmatch(r"x(-?\d+)/z(-?\d+)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
-    x, z = map(int, match.groups())
+    match = re.fullmatch(r"x(-?\d(?:/\d)*)/z(-?\d(?:/\d)*)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
+    x, z = (int(part.replace("/", "")) for part in match.groups())
     offset = (x * size["x"] + translate["x"], 0, z * size["z"] + translate["z"])
     with gzip.open(tile, "rt") as handle:
         mesh = json.load(handle)["data"]
@@ -89,6 +90,21 @@ expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block"
                         ("blockmachine", "blockgenerator", "blockcompactedgenerator"))}
 if set(ic2_faces) != expected_ic2:
     raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
+
+chisel = {point: key for point, key in placements.items() if key.startswith("chisel:")}
+if chisel:
+    with ZipFile(ROOT / "inventory/tekkit2-chisel-1.2.6.zip") as pack:
+        base = "assets/tekkit2_chisel"
+        mappings = json.loads(pack.read(f"{base}/bluemap/blockIds.json"))
+        for point, key in chisel.items():
+            name = mappings[key].split(":", 1)[1].split("[", 1)[0]
+            model = json.loads(pack.read(f"{base}/models/block/{name}.json"))
+            expected_textures = {
+                f"assets/{namespace}/textures/{path}.png"
+                for namespace, path in (value.split(":", 1) for value in model["textures"].values())
+            }
+            if materials[point] != expected_textures:
+                raise SystemExit(f"Incorrect Chisel textures for {key}: {materials[point]}")
 
 expected_slants = {key for key in placements.values() if key.startswith("blockcraftery:editable_slant")}
 if expected_slants != slants:

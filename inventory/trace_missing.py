@@ -20,8 +20,8 @@ def missing_faces(root):
     size, origin = settings["tileSize"], settings["translate"]
     faces = Counter()
     for tile in (root / "world/hires").glob("**/*.gz"):
-        match = re.fullmatch(r"x(-?\d+)/z(-?\d+)\.json\.gz", tile.relative_to(root / "world/hires").as_posix())
-        tx, tz = map(int, match.groups())
+        match = re.fullmatch(r"x(-?\d(?:/\d)*)/z(-?\d(?:/\d)*)\.json\.gz", tile.relative_to(root / "world/hires").as_posix())
+        tx, tz = (int(part.replace("/", "")) for part in match.groups())
         offset = (tx * size["x"] + origin["x"], 0, tz * size["z"] + origin["z"])
         with gzip.open(tile, "rt") as compressed:
             data = json.load(compressed)["data"]

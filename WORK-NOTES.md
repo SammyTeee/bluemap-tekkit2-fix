@@ -103,3 +103,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Block metadata selects the machine type. Actual facing, active overlays and special machine geometry depend on client or tile-entity state, so the pack uses static inactive cube models.
 - The merged v0.1.4 ZIP passed 496 yard placements. The verifier checks each IC2 state's front and top texture and their face normals, plus the earlier quarry, laser, refinery and slant checks. The yard is http://localhost:8100/machines-v6/.
 - The backlog is regenerated. Chisel building variants are the next large batch. Other IC2 Classic blocks, including cables and storage, remain separate work.
+
+## Chisel stone families
+
+- Added 118 states across the marble, limestone, basalt and marble pillar families. Metadata follows Chisel's installed registration order and 16-variant grouping, including reserved blank slots. Connected patterns use a static base texture and vertical pillars use a static side tile with the original end texture.
+- The merged v0.1.5 ZIP passed all 614 placements, including exact texture assignments for the 118 new states and prior machine and slant checks. The yard is http://localhost:8100/machines-v7/.
+- Updated the mesh verifiers for BlueMap's digit-split tile paths, used when the yard extends to tile coordinates of 10 or larger.
+- The backlog was regenerated. Chisel concrete, cobblestone, factory blocks and the other stone families remain. Dynamic connected textures are outside this static pack.
