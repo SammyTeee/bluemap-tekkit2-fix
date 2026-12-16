@@ -345,9 +345,6 @@ buildcraftfactory:heat_exchange,2,"{connected_left=true, connected_right=true, c
 buildcraftfactory:heat_exchange,3,"{connected_left=true, connected_right=true, connected_y=true, facing=east, part=start}"
 buildcraftfactory:tube,0,{}
 buildcrafttransport:pipe_holder,0,{}
-cableflux:fec_1,0,{}
-cableflux:fec_2,0,{}
-cableflux:fec_3,0,{}
 charset:barrel,0,{}
 charset:compression_crafter,0,"{facing=down, offset_x=0, offset_y=0, offset_z=0}"
 charset:compression_crafter,1,"{facing=up, offset_x=0, offset_y=0, offset_z=0}"
@@ -453,9 +450,6 @@ extratrees:machine,15,{machine_type=15}
 extratrees:multifence,0,"{east=false, north=false, south=false, west=false}"
 extratrees:shrub_log,1,"{east=false, fireproof=true, north=false, south=false, west=false}"
 extratrees:stainedglass,0,{}
-fluxcables:cable_hv,0,{}
-fluxcables:cable_lv,0,{}
-fluxcables:cable_mv,0,{}
 forestry:analyzer,0,{facing=down}
 forestry:analyzer,1,{facing=up}
 forestry:analyzer,2,{facing=north}

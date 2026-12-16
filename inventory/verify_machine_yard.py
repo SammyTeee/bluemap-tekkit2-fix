@@ -34,6 +34,7 @@ forestry_fronts = defaultdict(set)
 detector_fronts = defaultdict(set)
 rail_slopes = set()
 caltrop_normals = set()
+cable_vertices = defaultdict(set)
 grid_faces = set()
 grid_texture = "assets/translocators/textures/blocks/crafting_grid.png"
 caltrop_texture = "assets/tekkit2_fixtures/textures/blocks/caltrop.png"
@@ -67,6 +68,11 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 key = placements[point]
                 if key == "reforged:caltrop:0" and texture == caltrop_texture:
                     caltrop_normals.add(tuple(round(n, 3) for n in normals[i:i+3]))
+                if key.startswith(("cableflux:", "fluxcables:")):
+                    for v in range(3):
+                        cable_vertices[key].add(tuple(round(
+                            16 * (positions[i + 3*v + axis] + offset[axis] - point[axis]), 3
+                        ) for axis in range(3)))
                 if key == "translocators:craftinggrid:0" and texture == grid_texture and normals[i+1] > 0.99:
                     grid_faces.add(round(positions[i+1] - point[1], 4))
                 if key.startswith("blockcraftery:editable_") and "/tekkit2_slants/" in texture:
@@ -114,6 +120,13 @@ if "translocators:craftinggrid:0" in placements.values() and grid_faces != {0.00
     raise SystemExit(f"Incorrect Translocators crafting grid faces: {sorted(grid_faces)}")
 
 for point, key in placements.items():
+    if key.startswith(("cableflux:", "fluxcables:")):
+        block = key.split(":")[1]
+        tier = {"lv": "1", "mv": "2", "hv": "3"}.get(block[-2:], block[-1])
+        texture = f"assets/cableflux/textures/blocks/fe.{tier}.png"
+        expected = {(x, y, z) for x in (5, 11) for y in (5, 11) for z in (5, 11)}
+        if materials[point] != {texture} or cable_vertices[key] != expected:
+            raise SystemExit(f"Incorrect cable geometry or texture for {key}: {materials[point]}, {cable_vertices[key]}")
     if not key.startswith("blockcraftery:editable_"):
         continue
     _, block, meta = key.split(":")

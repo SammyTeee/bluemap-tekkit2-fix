@@ -132,6 +132,22 @@ def main():
             }}],
         })
 
+        # Both registrations use CableFlux's BakedPipeModel. Connections come
+        # from neighbors, so use its disconnected center for the base state.
+        with ZipFile(MODS / "CableFlux-1.12.2-12.2.3-technic2.jar") as jar:
+            for tier, voltage in enumerate(("lv", "mv", "hv"), start=1):
+                texture = f"fe.{tier}"
+                sprite = jar.read(f"assets/cableflux/textures/pipes/{texture}.png")
+                pack.writestr(f"assets/cableflux/textures/blocks/{texture}.png", sprite)
+                model = {
+                    "textures": {"pipe": f"cableflux:blocks/{texture}"},
+                    "elements": [{"from": [5, 5, 5], "to": [11, 11, 11], "faces": {
+                        side: {"texture": "#pipe", "uv": [0, 0, 6, 6]} for side in FACES
+                    }}],
+                }
+                add(f"cableflux:fec_{tier}", (0,), f"cableflux_{tier}", model)
+                add(f"fluxcables:cable_{voltage}", (0,), f"fluxcables_{voltage}", model)
+
         with ZipFile(MODS / "logisticspipes-0.10.4.49.jar") as jar:
             elements = solid_elements(jar.read("logisticspipes/models/BlockModel_result.obj").decode())
             for block in (
