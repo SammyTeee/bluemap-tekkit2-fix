@@ -217,3 +217,7 @@ The baseline v0.1.20 downloaded-world mesh scan found 32 fallback positions. The
 
 Added the five registered diamond, emerald, gold, iron, and quartz bordered cobblestone states. The static cubes use the base textures specified by the installed item models. Connected borders are approximated by the isolated style. The fresh v0.1.22 yard passed 15,077 placements, including all five textures, 24 diagonal slant states and four quarry fronts. There are 220 IDs and 1,521 metadata states without explicit mappings. Classic Fabricators is a candidate for the next batch. Its installed JSON refers to mixed-case texture names, while the archive stores lowercase paths, and the saved states lack facing data.
 Verified yard: http://localhost:8100/machines-v22/.
+
+## v0.1.23 Classic Fabricators
+
+Added the lava and oil fabricators with the installed top, bottom, and side artwork. Their static models normalize the mixed-case texture references to the archive paths. Facing is absent from the saved block state. The fresh yard at http://localhost:8100/machines-v23/ passed 15,079 placements, including both fabricators, 24 diagonal slant states and four quarry fronts. There are 218 IDs and 1,519 metadata states without explicit mappings. The Advanced Solar Panels class reports metadata zero as the only valid item variant for each of its three installed panels. Each panel has a 16 by 192 pixel atlas and uses the IC2 Classic BlockMultiID face layout.

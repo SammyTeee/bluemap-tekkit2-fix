@@ -450,8 +450,6 @@ chiselsandbits:chiseled_snow,0,{full_block=false}
 chiselsandbits:chiseled_snow,1,{full_block=true}
 chiselsandbits:chiseled_wood,0,{full_block=false}
 chiselsandbits:chiseled_wood,1,{full_block=true}
-classicfabs:lavafab,0,{}
-classicfabs:oilfab,0,{}
 computronics:audio_cable,0,"{down=true, east=true, north=true, south=true, up=true, west=true}"
 computronics:colorful_lamp,0,"{brightness=0, bundled=true}"
 computronics:colorful_lamp,1,"{brightness=1, bundled=true}"

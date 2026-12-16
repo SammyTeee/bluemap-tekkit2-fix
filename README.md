@@ -8,9 +8,9 @@ This resource pack targets Tekkit 2 1.2.6 (Minecraft 1.12.2) and BlueMap 1.5.5. 
 
 ## Supported mods
 
-The pack contains 15,303 mappings. Coverage varies by mod and block state. The [mapping index](inventory/processed-mappings.csv) lists every packaged ID and metadata value.
+The pack contains 15,305 mappings. Coverage varies by mod and block state. The [mapping index](inventory/processed-mappings.csv) lists every packaged ID and metadata value.
 
-- BuildCraft, Additional Pipes, Zetta Industries, Railcraft, Industrial Foregoing, IC2 Classic, Energy Control, Modular Force Field System, Iron Chests, and Iron Tanks.
+- BuildCraft, Additional Pipes, Zetta Industries, Railcraft, Industrial Foregoing, IC2 Classic, Classic Fabricators, Energy Control, Modular Force Field System, Iron Chests, and Iron Tanks.
 - Forestry, Binnie Core, Botany, Extra Bees, Extra Trees, Genetics, Debark, Netherending Ores, Quark, Chisel, Chisels & Bits, Blockcraftery, HammerLib, and MCMultiPart.
 - Galacticraft Core and Planets, CC: Tweaked, Computronics, Plethora, Player Plates, ProjectE, ProjectRed Exploration, Steve’s Carts, and iChunUtil.
 
@@ -18,7 +18,7 @@ The live test quarry mined a 9×9 plot. BlueMap renders its body and the 92-bloc
 
 ## Pending
 
-- [220 block IDs without explicit mappings](inventory/remaining-blocks.md) and [1,521 unmapped metadata states reported by Forge](inventory/remaining-states.csv). The largest remaining groups are Forestry, Blockcraftery, IC2 Classic, Railcraft, and Extra Trees.
+- [218 block IDs without explicit mappings](inventory/remaining-blocks.md) and [1,519 unmapped metadata states reported by Forge](inventory/remaining-states.csv). The largest remaining groups are Forestry, Blockcraftery, IC2 Classic, Railcraft, and Extra Trees.
 - The quarry’s moving gantry and drill, parked and flying Galacticraft rockets, and other entity models require renderer support. BlueMap renders the assembled launch pads.
 - Some appearances depend on neighboring blocks, tile-entity data, or animation. Examples include Blockcraftery camouflage, Chisels & Bits designs, connected textures, machine activity, and tank contents.
 

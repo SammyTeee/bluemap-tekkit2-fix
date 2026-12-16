@@ -150,6 +150,11 @@ def block_variants(source, block, state, assets):
                  for material in ("diamond", "emerald", "gold", "iron", "quartz")}:
         return [{"model": "minecraft:cube_all",
                  "textures": {"all": block.replace(":", ":blocks/", 1)}}]
+    if block in {"classicfabs:lavafab", "classicfabs:oilfab"}:
+        model_path = resource(block, "models/block")
+        model = json.loads(assets[model_path].read(model_path))
+        return [{"model": block,
+                 "textures": {key: value.lower() for key, value in model["textures"].items()}}]
     if block == "quark:crystal_pane":
         source = resource(f"quark:{state['variant']}_pane", "blockstates")
     data = json.loads(assets[source].read(source))
