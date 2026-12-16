@@ -26,10 +26,16 @@ restart and rerender. in our 128× test, vanilla blocks picked up Sphax and many
 
 ## coverage
 
+v0.1.32 has **15,593 block and metadata mappings**. the test yard verified **15,367 placements**, including 24 diagonal slant states and all four quarry facings.
+
+- **machines and power** — BuildCraft quarries and engines, Railcraft boiler parts and tracks, IC2 Classic electrical storage, and disconnected CableFlux and Flux Cables models.
+- **storage and launch pads** — Iron Chests, Iron Tanks, assembled Galacticraft rocket and buggy pads, and a static NASA Workbench.
+- **building and terrain** — Blockcraftery slants, stairs and frames, Chisel variants, Forestry and Extra Trees wood, and ores from IC2 Classic, Galacticraft, and ProjectRed.
+
 ![BuildCraft quarry frame, engine, and mined bedrock floor](docs/images/quarry.webp)
 
-*BuildCraft quarry in the local test world.*
+*the local quarry test verified the machine body and all 92 frame blocks around the mined 9×9 plot.*
 
-[block mappings](inventory/processed-mappings.csv) · [remaining blocks](inventory/remaining-blocks.md) · [work notes](WORK-NOTES.md)
+the models are mostly static. quarry gantry motion, rocket entities, cable connections, and Blockcraftery camouflage still have gaps. the release backlog includes 141 block IDs without explicit mappings.
 
-connected textures, moving machine parts, and entities such as assembled rockets have limited coverage.
+[full mapping list](inventory/processed-mappings.csv) · [remaining blocks](inventory/remaining-blocks.md) · [work notes](WORK-NOTES.md)
