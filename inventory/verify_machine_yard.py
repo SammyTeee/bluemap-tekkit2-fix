@@ -24,6 +24,7 @@ refinery_fronts = defaultdict(set)
 ic2_faces = defaultdict(set)
 launch_faces = defaultdict(set)
 slants = set()
+corners = defaultdict(set)
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
     match = re.fullmatch(r"x(-?\d(?:/\d)*)/z(-?\d(?:/\d)*)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
@@ -46,6 +47,9 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if key.startswith(('blockcraftery:editable_outer_corner:', 'blockcraftery:editable_outer_corner_reinforced:')) and normals[i + 1] > 0.9:
+                    for v in range(3):
+                        corners[key].add(tuple(round(positions[i + 3*v + axis] + offset[axis] - point[axis], 5) for axis in range(3)))
                 if key.startswith(("galacticraftcore:landing_pad", "galacticraftcore:block_multi:", "zettaindustries:quarryfixer:")):
                     normal = tuple(round(v) for v in normals[i:i + 3])
                     launch_faces[key].add((texture.rsplit("/", 1)[-1], normal, positions[i+1]))
@@ -159,4 +163,14 @@ if chisel:
 expected_slants = {key for key in placements.values() if key.startswith("blockcraftery:editable_slant")}
 if expected_slants != slants:
     raise SystemExit(f"Missing diagonal slant faces: {sorted(expected_slants - slants)}")
+expected_corners = {key for key in placements.values() if key.startswith(('blockcraftery:editable_outer_corner:', 'blockcraftery:editable_outer_corner_reinforced:'))}
+if corners.keys() != expected_corners:
+    raise SystemExit(f'Missing outer-corner geometry: {sorted(expected_corners - corners.keys())}')
+for key, vertices in corners.items():
+    meta = int(key.rsplit(':', 1)[1]); high_x, high_z = ((0, 0), (1, 0), (1, 1), (0, 1))[meta % 4]
+    if meta < 4:
+        target_x, target_z = (0.0625 if high_x == 0 else 0.9375), (0.0625 if high_z == 0 else 0.9375)
+        near = [v[1] for v in vertices if abs(v[0]-target_x) <= .07 and abs(v[2]-target_z) <= .07]
+        if not near or max(near) < .99:
+            raise SystemExit(f'Incorrect outer-corner apex for {key}')
 print(f"Verified {len(placements)} placements, {len(slants)} diagonal slant states, four quarry fronts, and no pink material.")

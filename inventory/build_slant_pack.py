@@ -43,6 +43,29 @@ def shape(kind):
     return elements
 
 
+def outer_corner(direction, upside_down):
+    # The mod's outer-corner model has its high vertex at these X/Z corners
+    # in metadata order. Two-pixel steps approximate its triangular faces.
+    high_x, high_z = ((0, 0), (1, 0), (1, 1), (0, 1))[direction]
+    elements = []
+    for x in range(0, 16, 2):
+        for z in range(0, 16, 2):
+            hx = x + 2 if high_x else 16 - x
+            hz = z + 2 if high_z else 16 - z
+            height = min(hx, hz)
+            low, high = (16 - height, 16) if upside_down else (0, height)
+            uv = {
+                'up': [x, z, x + 2, z + 2], 'down': [x, z, x + 2, z + 2],
+                'north': [x, 16 - high, x + 2, 16 - low],
+                'south': [x, 16 - high, x + 2, 16 - low],
+                'west': [z, 16 - high, z + 2, 16 - low],
+                'east': [z, 16 - high, z + 2, 16 - low],
+            }
+            elements.append({'from': [x, low, z], 'to': [x + 2, high, z + 2],
+                             'faces': {side: {**face(), 'uv': uv[side]} for side in uv}})
+    return elements
+
+
 def main():
     mappings = {}
     with ZipFile(MODS / "blockcraftery-1.12.2-1.3.1.jar") as jar, ZipFile(PACK, "w", ZIP_DEFLATED) as pack:
@@ -66,6 +89,18 @@ def main():
                     write_json(pack, f"{BASE}/blockstates/{state}.json", {
                         "variants": {"render=static": {"model": f"{NS}:{model}", "y": angle}},
                     })
+            block = 'editable_outer_corner' + suffix
+            for meta in range(8):
+                name = f'{block}_meta_{meta}'
+                resource = f'{NS}:{name}'
+                mappings[f'blockcraftery:{block}:{meta}'] = resource + '[render=static]'
+                write_json(pack, f'{BASE}/models/block/{name}.json', {
+                    'textures': {'frame': f'{NS}:blocks/{texture}', 'particle': '#frame'},
+                    'elements': outer_corner(meta % 4, meta >= 4),
+                })
+                write_json(pack, f'{BASE}/blockstates/{name}.json', {
+                    'variants': {'render=static': {'model': resource}},
+                })
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
 
 

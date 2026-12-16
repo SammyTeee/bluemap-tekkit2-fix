@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-251 registered block IDs across 37 namespaces have no explicit mapping in the pack.
+249 registered block IDs across 37 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,822 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,806 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -136,7 +136,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:trade_station`
   - `forestry:tree_chest`
   - `forestry:worktable`
-- **blockcraftery** (28)
+- **blockcraftery** (26)
   - `blockcraftery:editable_block`
   - `blockcraftery:editable_block_reinforced`
   - `blockcraftery:editable_door`
@@ -147,8 +147,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `blockcraftery:editable_fence_reinforced`
   - `blockcraftery:editable_inner_corner`
   - `blockcraftery:editable_inner_corner_reinforced`
-  - `blockcraftery:editable_outer_corner`
-  - `blockcraftery:editable_outer_corner_reinforced`
   - `blockcraftery:editable_pressure_plate_all`
   - `blockcraftery:editable_pressure_plate_all_reinforced`
   - `blockcraftery:editable_pressure_plate_items`
