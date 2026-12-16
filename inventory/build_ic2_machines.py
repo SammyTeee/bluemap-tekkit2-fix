@@ -19,6 +19,7 @@ SHEETS = (
     ("blockmachinelv2", "block_machine_lv_2", 16, 8),
     ("blockmachinemv", "block_machine_mv", 16, 14),
     ("blockmachinehv", "block_machine_hv", 16, 7),
+    ("blockelectric", "block_electric", 16, 14),
 )
 
 
@@ -34,6 +35,8 @@ def main():
                 if atlas.size != (columns * 16, 12 * 16):
                     raise ValueError(f"Unexpected sprite layout for {sheet}: {atlas.size}")
                 for meta in range(count):
+                    if block == "blockelectric" and meta in (6, 7):
+                        continue  # No registered machine type uses these atlas columns.
                     name = f"{block}_{meta}"
                     faces = {}
                     for face, row in FACES.items():

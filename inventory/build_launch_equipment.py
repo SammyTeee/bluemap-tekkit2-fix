@@ -9,8 +9,30 @@ BASE = f"assets/{NS}"
 PACK = ROOT / "inventory/tekkit2-launch-equipment-1.2.6.zip"
 
 
+def workbench_model(jar):
+    """Approximate the installed OBJ's parts with BlueMap-compatible boxes."""
+    path = "assets/galacticraftcore/models/block/workbench.obj"
+    vertices = [tuple(float(value) * 16 for value in line.split()[1:])
+                for line in jar.read(path).decode().splitlines() if line.startswith("v ")]
+    if len(vertices) != 280:
+        raise ValueError("Unexpected NASA Workbench OBJ vertex layout")
+    elements = []
+    sides = ("down", "up", "north", "south", "west", "east")
+    for start in range(0, len(vertices), 8):
+        axes = list(zip(*vertices[start:start + 8]))
+        low = [round(min(axis), 3) for axis in axes]
+        high = [round(max(axis), 3) for axis in axes]
+        faces = {side: {"texture": "#arm"} for side in sides}
+        if start == 0:
+            faces = {side: {"texture": "#top" if side == "up" else "#side"} for side in sides}
+        elements.append({"from": low, "to": high, "faces": faces})
+    return {"textures": {name: f"galacticraftcore:blocks/workbench/{name}"
+                         for name in ("top", "side", "arm")}, "elements": elements}
+
+
 def main():
     mappings = {}
+    properties = {}
     with ZipFile(PACK, "w", ZIP_DEFLATED) as pack:
         write_json(pack, "pack.mcmeta", {
             "pack": {"pack_format": 3, "description": "Static launch equipment and Quarry Fixer models"},
@@ -59,6 +81,11 @@ def main():
             for meta, kind in ((2, "rocket"), (6, "buggy")):
                 model = read_json(jar, variants[f"type={kind}"]["model"], "models/block")
                 state(jar, "galacticraftcore:block_multi", meta, model, {})
+            state(jar, "galacticraftcore:rocket_workbench", 0, workbench_model(jar), {})
+            # The master model supplies all geometry. Its dummy blocks just
+            # reserve space and must not cover the model in fallback cubes.
+            state(jar, "galacticraftcore:block_multi", 3, {"textures": {}, "elements": []}, {})
+            properties[f"{NS}:galacticraftcore_block_multi_3"] = {"culling": False, "occluding": False}
 
         with ZipFile(MODS / "zettaindustries-1.3-1.12.2-166.jar") as jar:
             key = "zettaindustries:quarryfixer"
@@ -74,6 +101,7 @@ def main():
                       data["variants"]["front"][direction])
 
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
+        write_json(pack, f"{BASE}/bluemap/blockProperties.json", properties)
     print(f"{len(mappings)} launch and quarry equipment states")
 
 

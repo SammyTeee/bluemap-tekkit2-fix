@@ -62,7 +62,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if texture.endswith("/quarry/normal/front.png"):
                     fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
 
-missing = set(placements) - materials.keys()
+invisible = {point for point, key in placements.items() if key == "galacticraftcore:block_multi:3"}
+missing = set(placements) - materials.keys() - invisible
 if missing:
     raise SystemExit(f"No machine geometry at {[(point, placements[point]) for point in sorted(missing)]}")
 registry_states = {}
@@ -96,6 +97,8 @@ for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
 with ZipFile(ROOT / "inventory/tekkit2-terrain-1.2.6.zip") as pack:
     terrain_states = set(json.loads(pack.read("assets/tekkit2_terrain/bluemap/blockIds.json")))
 for point, key in placements.items():
+    if point in invisible:
+        continue
     namespace = key.split(":", 1)[0]
     if key not in registry_states and namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
         asset_namespace = "tekkit2_terrain" if key in terrain_states else namespace
@@ -121,7 +124,7 @@ for key, faces in ic2_faces.items():
 
 expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block")
                 and any(key.split(":")[1].startswith(group) for group in
-                        ("blockmachine", "blockgenerator", "blockcompactedgenerator"))}
+                        ("blockmachine", "blockgenerator", "blockcompactedgenerator", "blockelectric"))}
 if set(ic2_faces) != expected_ic2:
     raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
 

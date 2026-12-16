@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-229 registered block IDs across 34 namespaces have no explicit mapping in the pack.
+225 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,572 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,526 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -129,14 +129,13 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:trade_station`
   - `forestry:tree_chest`
   - `forestry:worktable`
-- **ic2** (26)
+- **ic2** (25)
   - `ic2:advcomparator`
   - `ic2:blockbarrel`
   - `ic2:blockcable`
   - `ic2:blockchambers`
   - `ic2:blockcrop`
   - `ic2:blockdooralloy`
-  - `ic2:blockelectric`
   - `ic2:blockexplosive`
   - `ic2:blockfenceiron`
   - `ic2:blockfoam`
@@ -156,31 +155,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
   - `ic2:chargepad`
-- **blockcraftery** (24)
-  - `blockcraftery:editable_block`
-  - `blockcraftery:editable_block_reinforced`
-  - `blockcraftery:editable_door`
-  - `blockcraftery:editable_door_reinforced`
-  - `blockcraftery:editable_double_slab`
-  - `blockcraftery:editable_double_slab_reinforced`
-  - `blockcraftery:editable_fence`
-  - `blockcraftery:editable_fence_reinforced`
-  - `blockcraftery:editable_pressure_plate_all`
-  - `blockcraftery:editable_pressure_plate_all_reinforced`
-  - `blockcraftery:editable_pressure_plate_items`
-  - `blockcraftery:editable_pressure_plate_items_reinforced`
-  - `blockcraftery:editable_pressure_plate_mobs`
-  - `blockcraftery:editable_pressure_plate_mobs_reinforced`
-  - `blockcraftery:editable_pressure_plate_player`
-  - `blockcraftery:editable_pressure_plate_player_reinforced`
-  - `blockcraftery:editable_slab`
-  - `blockcraftery:editable_slab_reinforced`
-  - `blockcraftery:editable_stairs`
-  - `blockcraftery:editable_stairs_reinforced`
-  - `blockcraftery:editable_trap_door`
-  - `blockcraftery:editable_trap_door_reinforced`
-  - `blockcraftery:editable_wall`
-  - `blockcraftery:editable_wall_reinforced`
 - **railcraft** (23)
   - `railcraft:actuator`
   - `railcraft:admin_steam_producer`
@@ -205,6 +179,29 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `railcraft:trade_station`
   - `railcraft:wire`
   - `railcraft:worldspike`
+- **blockcraftery** (22)
+  - `blockcraftery:editable_block`
+  - `blockcraftery:editable_block_reinforced`
+  - `blockcraftery:editable_door`
+  - `blockcraftery:editable_door_reinforced`
+  - `blockcraftery:editable_double_slab`
+  - `blockcraftery:editable_double_slab_reinforced`
+  - `blockcraftery:editable_fence`
+  - `blockcraftery:editable_fence_reinforced`
+  - `blockcraftery:editable_pressure_plate_all`
+  - `blockcraftery:editable_pressure_plate_all_reinforced`
+  - `blockcraftery:editable_pressure_plate_items`
+  - `blockcraftery:editable_pressure_plate_items_reinforced`
+  - `blockcraftery:editable_pressure_plate_mobs`
+  - `blockcraftery:editable_pressure_plate_mobs_reinforced`
+  - `blockcraftery:editable_pressure_plate_player`
+  - `blockcraftery:editable_pressure_plate_player_reinforced`
+  - `blockcraftery:editable_slab`
+  - `blockcraftery:editable_slab_reinforced`
+  - `blockcraftery:editable_stairs`
+  - `blockcraftery:editable_stairs_reinforced`
+  - `blockcraftery:editable_wall`
+  - `blockcraftery:editable_wall_reinforced`
 - **chiselsandbits** (14)
   - `chiselsandbits:chiseled_clay`
   - `chiselsandbits:chiseled_cloth`
@@ -220,11 +217,10 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `chiselsandbits:chiseled_sand`
   - `chiselsandbits:chiseled_snow`
   - `chiselsandbits:chiseled_wood`
-- **galacticraftcore** (10)
+- **galacticraftcore** (9)
   - `galacticraftcore:boss_spawner`
   - `galacticraftcore:compact_workbench`
   - `galacticraftcore:platform`
-  - `galacticraftcore:rocket_workbench`
   - `galacticraftcore:space_glass_clear`
   - `galacticraftcore:space_glass_clear_tin`
   - `galacticraftcore:space_glass_strong`

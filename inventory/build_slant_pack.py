@@ -101,6 +101,27 @@ def main():
                     write_json(pack, f'{BASE}/blockstates/{name}.json', {
                         'variants': {'render=static': {'model': resource}},
                     })
+            block = f"editable_trap_door{suffix}"
+            for meta in range(16):
+                if meta & 4:
+                    low, high = (
+                        ([0, 0, 13], [16, 16, 16]), ([0, 0, 0], [16, 16, 3]),
+                        ([13, 0, 0], [16, 16, 16]), ([0, 0, 0], [3, 16, 16]),
+                    )[meta & 3]
+                else:
+                    bottom = 13 if meta & 8 else 0
+                    low, high = [0, bottom, 0], [16, bottom + 3, 16]
+                name = f"{block}_meta_{meta}"
+                resource = f"{NS}:{name}"
+                mappings[f"blockcraftery:{block}:{meta}"] = resource + "[render=static]"
+                write_json(pack, f"{BASE}/models/block/{name}.json", {
+                    "textures": {"frame": f"{NS}:blocks/{texture}"},
+                    "elements": [{"from": low, "to": high, "faces": {
+                        side: face() for side in ("down", "up", "north", "south", "west", "east")}}],
+                })
+                write_json(pack, f"{BASE}/blockstates/{name}.json", {
+                    "variants": {"render=static": {"model": resource}},
+                })
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
 
 

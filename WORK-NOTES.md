@@ -206,3 +206,9 @@ Added the five saved Forestry candle facings using the original white, unlit can
 ## v0.1.20 Railcraft metal posts
 
 Added all 16 painted Railcraft metal post states using the installed full-column model and Railcraft dye colors. Side bars depend on adjacent blocks and are omitted. Verified the expected column width and texture at (-478, 98, 244) in http://localhost:8100/asdasd-detail-v9/. The previous renderer was replaced. The last full regression yard is http://localhost:8100/machines-v18/. The NASA Workbench remains open.
+
+## v0.1.21 downloaded world and regression yard
+
+Added a static NASA Workbench approximation using cuboid bounds based on the installed OBJ and Galacticraft artwork. Its dummy blocks intentionally emit no geometry. The reported workbench at (-540, 63, 178) has textured geometry and no missing material around its dummy blocks. The full OBJ shape, motion, and inventory display remain open. Added 32 Blockcraftery trapdoor states with saved open and half placement and frame artwork. Camouflage remains open. Added 12 IC2 electrical storage and transformer states from the installed atlas. Their live facing and charge remain open. IC2 electrical metadata 6, 7, 14, and 15 round trip but the installed BlockElectric registration assigns no machine to those slots.
+
+The baseline v0.1.20 downloaded-world mesh scan found 32 fallback positions. The current regression yard at http://localhost:8100/asdasd-detail-v10/#machines passed 15,072 placements including the intentionally invisible workbench dummy. The downloaded world is http://localhost:8100/asdasd-detail-v10/#world. One BlueMap renderer rendered both maps. The current downloaded save had no Galacticraft rocket entities. The older exhibit save had parked Tier 1 and Tier 2 rockets; rendering them needs an entity-to-snapshot model.
