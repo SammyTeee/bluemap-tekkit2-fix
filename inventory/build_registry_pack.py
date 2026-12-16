@@ -146,6 +146,10 @@ def matches_condition(condition, state):
 
 
 def block_variants(source, block, state, assets):
+    if block in {f"hammercore:{material}_bordered_cobblestone"
+                 for material in ("diamond", "emerald", "gold", "iron", "quartz")}:
+        return [{"model": "minecraft:cube_all",
+                 "textures": {"all": block.replace(":", ":blocks/", 1)}}]
     if block == "quark:crystal_pane":
         source = resource(f"quark:{state['variant']}_pane", "blockstates")
     data = json.loads(assets[source].read(source))

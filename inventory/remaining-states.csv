@@ -919,13 +919,8 @@ galacticraftplanets:telepad_fake,1,"{connectable=false, top=true}"
 galacticraftplanets:telepad_fake,2,"{connectable=true, top=false}"
 galacticraftplanets:telepad_fake,3,"{connectable=true, top=true}"
 galacticraftplanets:telepad_short,0,{}
-hammercore:diamond_bordered_cobblestone,0,{}
-hammercore:emerald_bordered_cobblestone,0,{}
-hammercore:gold_bordered_cobblestone,0,{}
-hammercore:iron_bordered_cobblestone,0,{}
 hammercore:lying_item,0,{}
 hammercore:multipart,0,{}
-hammercore:quartz_bordered_cobblestone,0,{}
 ic2:advcomparator,0,{}
 ic2:blockbarrel,0,"{facing=north, tabbed=false}"
 ic2:blockbarrel,1,"{facing=south, tabbed=true}"

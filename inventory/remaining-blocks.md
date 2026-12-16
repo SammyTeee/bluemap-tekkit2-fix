@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-225 registered block IDs across 34 namespaces have no explicit mapping in the pack.
+220 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,526 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,521 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -24,14 +24,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `logisticspipes:solid_block`
   - `logisticspipes:statistics_table`
   - `logisticspipes:sub_multiblock`
-- **hammercore** (7)
-  - `hammercore:diamond_bordered_cobblestone`
-  - `hammercore:emerald_bordered_cobblestone`
-  - `hammercore:gold_bordered_cobblestone`
-  - `hammercore:iron_bordered_cobblestone`
-  - `hammercore:lying_item`
-  - `hammercore:multipart`
-  - `hammercore:quartz_bordered_cobblestone`
 - **charset** (4)
   - `charset:barrel`
   - `charset:compression_crafter`
@@ -260,6 +252,9 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 - **computronics** (2)
   - `computronics:audio_cable`
   - `computronics:colorful_lamp`
+- **hammercore** (2)
+  - `hammercore:lying_item`
+  - `hammercore:multipart`
 - **buildcrafttransport** (1)
   - `buildcrafttransport:pipe_holder`
 - **chisel** (1)
