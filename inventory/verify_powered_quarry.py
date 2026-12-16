@@ -1,22 +1,24 @@
 """Verify the mined basin and rendered frame in the local Tekkit 2 test world."""
+import argparse
 import gzip
 import json
 import math
 import re
-import sys
 from collections import defaultdict
 from pathlib import Path
 
+from scan import SAVE, read_region
 from trace_missing import lookup_blocks
 
 FRAME = "assets/buildcraftbuilders/textures/blocks/frame/default.png"
+PAD = "assets/galacticraftcore/textures/blocks/landing_pad.png"
 POSITIONS = {(x, y, z) for x in range(10, 23) for y in range(94, 102) for z in range(-57, -43)}
 
 
-def rendered_frame(data):
+def rendered_material(data, texture_id, positions):
     settings = json.loads((data / "settings.json").read_text())["maps"]["world"]["hires"]
     textures = json.loads((data / "textures.json").read_text())["textures"]
-    material = next(i for i, texture in enumerate(textures) if texture["id"] == FRAME)
+    material = next(i for i, texture in enumerate(textures) if texture["id"] == texture_id)
     hires = data / "world/hires"
     found = defaultdict(set)
     for tile in hires.glob("**/*.json.gz"):
@@ -25,7 +27,7 @@ def rendered_frame(data):
         size, origin = settings["tileSize"], settings["translate"]
         offset = (x * size["x"] + origin["x"], 0, z * size["z"] + origin["z"])
         if not any(offset[0] <= x < offset[0] + size["x"] and offset[2] <= z < offset[2] + size["z"]
-                   for x, _, z in POSITIONS):
+                   for x, _, z in positions):
             continue
         with gzip.open(tile, "rt") as handle:
             mesh = json.load(handle)["data"]
@@ -53,7 +55,7 @@ def main(data):
     frame = {position for position, block in blocks.items() if block == "buildcraftbuilders:frame:0"}
     if len(frame) != 92:
         raise SystemExit(f"Expected 92 BuildCraft frame blocks, found {len(frame)}")
-    mesh = rendered_frame(data)
+    mesh = rendered_material(data, FRAME, POSITIONS)
     for position in sorted(frame):
         if position not in mesh:
             raise SystemExit(f"Missing frame geometry at {position}")
@@ -69,5 +71,34 @@ def main(data):
     print("Verified the excavated 9 by 9 basin, intact bedrock, and all 92 connected frame blocks.")
 
 
+def verify_launch_pads(data):
+    pads = {(35, 96, z) for z in (-50, -43, -36)}
+    placed = dict(lookup_blocks(pads))
+    if placed != dict.fromkeys(pads, "galacticraftcore:landing_pad_full:0"):
+        raise SystemExit("An assembled launch pad is missing from the test world")
+    rendered = rendered_material(data, PAD, pads)
+    if not pads <= rendered.keys():
+        raise SystemExit(f"Missing launch pad geometry at {sorted(pads - rendered.keys())}")
+    expected = {"galacticraftcore:rocket_t1": -50, "galacticraftplanets:rocket_t2": -43,
+                "galacticraftplanets:rocket_t3": -36}
+    parked = set()
+    for chunk in read_region(SAVE / "region/r.0.-1.mca"):
+        for entity in chunk.get("Entities", []):
+            name = str(entity["id"])
+            if name in expected and int(entity["launchPhase"]) == 1:
+                location = tuple(math.floor(float(coordinate)) for coordinate in entity["Pos"])
+                if location == (35, 96, expected[name]):
+                    parked.add(name)
+    if parked != expected.keys():
+        raise SystemExit(f"Missing parked rocket entities: {sorted(expected.keys() - parked)}")
+    print("Verified three assembled rocket pads in BlueMap and their parked rockets in the Minecraft save.")
+
+
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    parser = argparse.ArgumentParser()
+    parser.add_argument("data", type=Path)
+    parser.add_argument("--launch-pads", action="store_true")
+    args = parser.parse_args()
+    main(args.data)
+    if args.launch_pads:
+        verify_launch_pads(args.data)

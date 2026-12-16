@@ -61,16 +61,21 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
 missing = set(placements) - materials.keys()
 if missing:
     raise SystemExit(f"No machine geometry at {[(point, placements[point]) for point in sorted(missing)]}")
-registry_pack = ROOT / "inventory/tekkit2-registry-statics-1.2.6.zip"
 registry_states = {}
-if registry_pack.exists():
-    with ZipFile(registry_pack) as pack:
-        base = "assets/tekkit2_registry_statics"
-        registry_states = json.loads(pack.read(f"{base}/bluemap/blockIds.json"))
+for filename, namespace in (("tekkit2-registry-statics-1.2.6.zip", "tekkit2_registry_statics"),
+                            ("tekkit2-generated-assets-1.2.6.zip", "tekkit2_generated"),
+                            ("tekkit2-chisel-registry-1.2.6.zip", "tekkit2_chisel_registry")):
+    path = ROOT / "inventory" / filename
+    if not path.exists():
+        continue
+    with ZipFile(path) as pack:
+        base = f"assets/{namespace}"
+        unpacked = json.loads(pack.read(f"{base}/bluemap/blockIds.json"))
+        registry_states.update(unpacked)
         for point, key in placements.items():
-            if key not in registry_states:
+            if key not in unpacked:
                 continue
-            name = registry_states[key].split(":", 1)[1].split("[", 1)[0]
+            name = unpacked[key].split(":", 1)[1].split("[", 1)[0]
             model = json.loads(pack.read(f"{base}/models/block/{name}.json"))
             expected = {f"assets/{namespace}/textures/{path}.png"
                         for namespace, path in ((value if ":" in value else f"minecraft:{value}").split(":", 1)
@@ -126,7 +131,7 @@ for key in placements.values():
         if not {(top, (0, 1, 0)), ("quarry_fixer_front.png", expected_front)} <= faces:
             raise SystemExit(f"Incorrect Quarry Fixer facing or power texture for {key}: {faces}")
 
-chisel = {point: key for point, key in placements.items() if key.startswith("chisel:")}
+chisel = {point: key for point, key in placements.items() if key.startswith("chisel:") and key not in registry_states}
 if chisel:
     with ZipFile(ROOT / "inventory/tekkit2-chisel-1.2.6.zip") as pack:
         base = "assets/tekkit2_chisel"

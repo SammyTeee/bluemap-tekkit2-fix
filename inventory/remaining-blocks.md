@@ -1,49 +1,12 @@
 # Remaining Tekkit 2 block IDs
 
-1045 registered block IDs across 52 namespaces have no explicit mapping in the pack.
+726 registered block IDs across 51 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
 ## Namespaces without mappings
 
-- **debark** (36)
-  - `debark:debarked_log_extratrees_logs_0`
-  - `debark:debarked_log_extratrees_logs_1`
-  - `debark:debarked_log_extratrees_logs_2`
-  - `debark:debarked_log_extratrees_logs_3`
-  - `debark:debarked_log_extratrees_logs_4`
-  - `debark:debarked_log_extratrees_logs_5`
-  - `debark:debarked_log_extratrees_logs_6`
-  - `debark:debarked_log_extratrees_logs_7`
-  - `debark:debarked_log_extratrees_logs_8`
-  - `debark:debarked_log_extratrees_logs_9`
-  - `debark:debarked_log_extratrees_logs_fireproof_0`
-  - `debark:debarked_log_extratrees_logs_fireproof_1`
-  - `debark:debarked_log_extratrees_logs_fireproof_2`
-  - `debark:debarked_log_extratrees_logs_fireproof_3`
-  - `debark:debarked_log_extratrees_logs_fireproof_4`
-  - `debark:debarked_log_extratrees_logs_fireproof_5`
-  - `debark:debarked_log_extratrees_logs_fireproof_6`
-  - `debark:debarked_log_extratrees_logs_fireproof_7`
-  - `debark:debarked_log_extratrees_logs_fireproof_8`
-  - `debark:debarked_log_extratrees_logs_fireproof_9`
-  - `debark:debarked_log_forestry_logs_0`
-  - `debark:debarked_log_forestry_logs_1`
-  - `debark:debarked_log_forestry_logs_2`
-  - `debark:debarked_log_forestry_logs_3`
-  - `debark:debarked_log_forestry_logs_4`
-  - `debark:debarked_log_forestry_logs_5`
-  - `debark:debarked_log_forestry_logs_6`
-  - `debark:debarked_log_forestry_logs_fireproof_0`
-  - `debark:debarked_log_forestry_logs_fireproof_1`
-  - `debark:debarked_log_forestry_logs_fireproof_2`
-  - `debark:debarked_log_forestry_logs_fireproof_3`
-  - `debark:debarked_log_forestry_logs_fireproof_4`
-  - `debark:debarked_log_forestry_logs_fireproof_5`
-  - `debark:debarked_log_forestry_logs_fireproof_6`
-  - `debark:debarked_log_minecraft_log`
-  - `debark:debarked_log_minecraft_log2`
 - **computronics** (16)
   - `computronics:audio_cable`
   - `computronics:camera`
@@ -106,15 +69,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `modularforcefieldsystem:monazit_ore`
   - `modularforcefieldsystem:projector`
   - `modularforcefieldsystem:security_storage`
-- **genetics** (8)
-  - `genetics:adv_machine`
-  - `genetics:binnie.bacteria`
-  - `genetics:binnie.bacteria.poly`
-  - `genetics:binnie.bacteria.vector`
-  - `genetics:binnie.dna.raw`
-  - `genetics:binnie.growth.medium`
-  - `genetics:lab_machine`
-  - `genetics:machine`
 - **hammercore** (7)
   - `hammercore:diamond_bordered_cobblestone`
   - `hammercore:emerald_bordered_cobblestone`
@@ -189,342 +143,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
 
 ## Namespaces with partial mappings
 
-- **extratrees** (176)
-  - `extratrees:binnie.beer.ale`
-  - `extratrees:binnie.beer.corn`
-  - `extratrees:binnie.beer.lager`
-  - `extratrees:binnie.beer.rye`
-  - `extratrees:binnie.beer.stout`
-  - `extratrees:binnie.beer.wheat`
-  - `extratrees:binnie.brandy.apple`
-  - `extratrees:binnie.brandy.apricot`
-  - `extratrees:binnie.brandy.cherry`
-  - `extratrees:binnie.brandy.citrus`
-  - `extratrees:binnie.brandy.elderberry`
-  - `extratrees:binnie.brandy.fruit`
-  - `extratrees:binnie.brandy.grape`
-  - `extratrees:binnie.brandy.pear`
-  - `extratrees:binnie.brandy.plum`
-  - `extratrees:binnie.cider.apple`
-  - `extratrees:binnie.cider.peach`
-  - `extratrees:binnie.ciderpear`
-  - `extratrees:binnie.fermented.potatoes`
-  - `extratrees:binnie.juice`
-  - `extratrees:binnie.juice.apple`
-  - `extratrees:binnie.juice.apricot`
-  - `extratrees:binnie.juice.banana`
-  - `extratrees:binnie.juice.carrot`
-  - `extratrees:binnie.juice.cherry`
-  - `extratrees:binnie.juice.cranberry`
-  - `extratrees:binnie.juice.elderberry`
-  - `extratrees:binnie.juice.grapefruit`
-  - `extratrees:binnie.juice.lemon`
-  - `extratrees:binnie.juice.lime`
-  - `extratrees:binnie.juice.olive`
-  - `extratrees:binnie.juice.orange`
-  - `extratrees:binnie.juice.peach`
-  - `extratrees:binnie.juice.pear`
-  - `extratrees:binnie.juice.pineapple`
-  - `extratrees:binnie.juice.plum`
-  - `extratrees:binnie.juice.red.grape`
-  - `extratrees:binnie.juice.tomato`
-  - `extratrees:binnie.juice.white.grape`
-  - `extratrees:binnie.latex`
-  - `extratrees:binnie.liqueur.almond`
-  - `extratrees:binnie.liqueur.anise`
-  - `extratrees:binnie.liqueur.banana`
-  - `extratrees:binnie.liqueur.blackberry`
-  - `extratrees:binnie.liqueur.blackcurrant`
-  - `extratrees:binnie.liqueur.cherry`
-  - `extratrees:binnie.liqueur.chocolate`
-  - `extratrees:binnie.liqueur.cinnamon`
-  - `extratrees:binnie.liqueur.coffee`
-  - `extratrees:binnie.liqueur.hazelnut`
-  - `extratrees:binnie.liqueur.herbal`
-  - `extratrees:binnie.liqueur.lemon`
-  - `extratrees:binnie.liqueur.melon`
-  - `extratrees:binnie.liqueur.mint`
-  - `extratrees:binnie.liqueur.orange`
-  - `extratrees:binnie.liqueur.peach`
-  - `extratrees:binnie.liqueur.raspberry`
-  - `extratrees:binnie.liquor.apple`
-  - `extratrees:binnie.liquor.apricot`
-  - `extratrees:binnie.liquor.cherry`
-  - `extratrees:binnie.liquor.elderberry`
-  - `extratrees:binnie.liquor.fruit`
-  - `extratrees:binnie.liquor.pear`
-  - `extratrees:binnie.mash.corn`
-  - `extratrees:binnie.mash.grain`
-  - `extratrees:binnie.mash.rye`
-  - `extratrees:binnie.mash.wheat`
-  - `extratrees:binnie.resin`
-  - `extratrees:binnie.rum.dark`
-  - `extratrees:binnie.rum.white`
-  - `extratrees:binnie.sap`
-  - `extratrees:binnie.spirit.gin`
-  - `extratrees:binnie.spirit.neutral`
-  - `extratrees:binnie.spirit.sugarcane`
-  - `extratrees:binnie.tequila`
-  - `extratrees:binnie.turpentine`
-  - `extratrees:binnie.vodka`
-  - `extratrees:binnie.whiskey`
-  - `extratrees:binnie.whiskey.corn`
-  - `extratrees:binnie.whiskey.rye`
-  - `extratrees:binnie.whiskey.wheat`
-  - `extratrees:binnie.wine.agave`
-  - `extratrees:binnie.wine.apricot`
-  - `extratrees:binnie.wine.banana`
-  - `extratrees:binnie.wine.carrot`
-  - `extratrees:binnie.wine.cherry`
-  - `extratrees:binnie.wine.citrus`
-  - `extratrees:binnie.wine.cranberry`
-  - `extratrees:binnie.wine.elderberry`
-  - `extratrees:binnie.wine.fortified`
-  - `extratrees:binnie.wine.pineapple`
-  - `extratrees:binnie.wine.plum`
-  - `extratrees:binnie.wine.red`
-  - `extratrees:binnie.wine.sparkling`
-  - `extratrees:binnie.wine.tomato`
-  - `extratrees:binnie.wine.white`
-  - `extratrees:carpentry`
-  - `extratrees:carpentrypanel`
-  - `extratrees:doors.alder`
-  - `extratrees:doors.apple`
-  - `extratrees:doors.ash`
-  - `extratrees:doors.banana`
-  - `extratrees:doors.beech`
-  - `extratrees:doors.box`
-  - `extratrees:doors.brazilwood`
-  - `extratrees:doors.butternut`
-  - `extratrees:doors.cedar`
-  - `extratrees:doors.cypress`
-  - `extratrees:doors.elder`
-  - `extratrees:doors.elm`
-  - `extratrees:doors.eucalyptus`
-  - `extratrees:doors.fig`
-  - `extratrees:doors.fir`
-  - `extratrees:doors.gingko`
-  - `extratrees:doors.hawthorn`
-  - `extratrees:doors.hazel`
-  - `extratrees:doors.hemlock`
-  - `extratrees:doors.hickory`
-  - `extratrees:doors.holly`
-  - `extratrees:doors.hornbeam`
-  - `extratrees:doors.iroko`
-  - `extratrees:doors.locust`
-  - `extratrees:doors.logwood`
-  - `extratrees:doors.maclura`
-  - `extratrees:doors.olive`
-  - `extratrees:doors.pear`
-  - `extratrees:doors.pinkivory`
-  - `extratrees:doors.purpleheart`
-  - `extratrees:doors.rosewood`
-  - `extratrees:doors.rowan`
-  - `extratrees:doors.sweetgum`
-  - `extratrees:doors.syzgium`
-  - `extratrees:doors.whitebeam`
-  - `extratrees:doors.yew`
-  - `extratrees:leaves.decorative.0`
-  - `extratrees:leaves.decorative.1`
-  - `extratrees:leaves.decorative.2`
-  - `extratrees:leaves.decorative.3`
-  - `extratrees:leaves.decorative.4`
-  - `extratrees:leaves.decorative.5`
-  - `extratrees:leaves.decorative.6`
-  - `extratrees:leaves.default.0`
-  - `extratrees:leaves.default.1`
-  - `extratrees:leaves.default.10`
-  - `extratrees:leaves.default.11`
-  - `extratrees:leaves.default.12`
-  - `extratrees:leaves.default.13`
-  - `extratrees:leaves.default.14`
-  - `extratrees:leaves.default.15`
-  - `extratrees:leaves.default.16`
-  - `extratrees:leaves.default.17`
-  - `extratrees:leaves.default.18`
-  - `extratrees:leaves.default.22`
-  - `extratrees:leaves.default.23`
-  - `extratrees:leaves.default.24`
-  - `extratrees:leaves.default.3`
-  - `extratrees:leaves.default.4`
-  - `extratrees:leaves.default.5`
-  - `extratrees:leaves.default.6`
-  - `extratrees:leaves.default.7`
-  - `extratrees:leaves.default.8`
-  - `extratrees:leaves.default.9`
-  - `extratrees:leaves.default.fruit.0`
-  - `extratrees:leaves.default.fruit.1`
-  - `extratrees:leaves.default.fruit.13`
-  - `extratrees:leaves.default.fruit.14`
-  - `extratrees:leaves.default.fruit.3`
-  - `extratrees:leaves.default.fruit.4`
-  - `extratrees:leaves.default.fruit.5`
-  - `extratrees:leaves.default.fruit.6`
-  - `extratrees:leaves.default.fruit.7`
-  - `extratrees:leaves.default.fruit.8`
-  - `extratrees:leaves.default.fruit.9`
-  - `extratrees:machine`
-  - `extratrees:multifence`
-  - `extratrees:stainedglass`
-- **chisel** (158)
-  - `chisel:antiblock`
-  - `chisel:auto_chisel`
-  - `chisel:block_charcoal`
-  - `chisel:block_charcoal1`
-  - `chisel:block_charcoal2`
-  - `chisel:block_coal`
-  - `chisel:block_coal1`
-  - `chisel:block_coal2`
-  - `chisel:block_coal_coke`
-  - `chisel:block_coal_coke1`
-  - `chisel:block_coal_coke2`
-  - `chisel:blockaluminum`
-  - `chisel:blockbronze`
-  - `chisel:blockcobalt`
-  - `chisel:blockcopper`
-  - `chisel:blockelectrum`
-  - `chisel:blockgold`
-  - `chisel:blockinvar`
-  - `chisel:blockiron`
-  - `chisel:blocklead`
-  - `chisel:blocknickel`
-  - `chisel:blockplatinum`
-  - `chisel:blocksilver`
-  - `chisel:blocksteel`
-  - `chisel:blocktin`
-  - `chisel:blockuranium`
-  - `chisel:bookshelf_acacia`
-  - `chisel:bookshelf_birch`
-  - `chisel:bookshelf_darkoak`
-  - `chisel:bookshelf_jungle`
-  - `chisel:bookshelf_oak`
-  - `chisel:bookshelf_spruce`
-  - `chisel:bricks`
-  - `chisel:bricks1`
-  - `chisel:bricks2`
-  - `chisel:brownstone`
-  - `chisel:carpet_black`
-  - `chisel:carpet_blue`
-  - `chisel:carpet_brown`
-  - `chisel:carpet_cyan`
-  - `chisel:carpet_gray`
-  - `chisel:carpet_green`
-  - `chisel:carpet_lightblue`
-  - `chisel:carpet_lightgray`
-  - `chisel:carpet_lime`
-  - `chisel:carpet_magenta`
-  - `chisel:carpet_orange`
-  - `chisel:carpet_pink`
-  - `chisel:carpet_purple`
-  - `chisel:carpet_red`
-  - `chisel:carpet_white`
-  - `chisel:carpet_yellow`
-  - `chisel:cloud`
-  - `chisel:diamond`
-  - `chisel:dirt`
-  - `chisel:emerald`
-  - `chisel:energizedvoidstone`
-  - `chisel:futura`
-  - `chisel:glass`
-  - `chisel:glass1`
-  - `chisel:glassdyedblack`
-  - `chisel:glassdyedblue`
-  - `chisel:glassdyedbrown`
-  - `chisel:glassdyedcyan`
-  - `chisel:glassdyedgray`
-  - `chisel:glassdyedgreen`
-  - `chisel:glassdyedlightblue`
-  - `chisel:glassdyedlightgray`
-  - `chisel:glassdyedlime`
-  - `chisel:glassdyedmagenta`
-  - `chisel:glassdyedorange`
-  - `chisel:glassdyedpink`
-  - `chisel:glassdyedpurple`
-  - `chisel:glassdyedred`
-  - `chisel:glassdyedwhite`
-  - `chisel:glassdyedyellow`
-  - `chisel:glasspane`
-  - `chisel:glasspane1`
-  - `chisel:glasspanedyedblack`
-  - `chisel:glasspanedyedblue`
-  - `chisel:glasspanedyedbrown`
-  - `chisel:glasspanedyedcyan`
-  - `chisel:glasspanedyedgray`
-  - `chisel:glasspanedyedgreen`
-  - `chisel:glasspanedyedlightblue`
-  - `chisel:glasspanedyedlightgray`
-  - `chisel:glasspanedyedlime`
-  - `chisel:glasspanedyedmagenta`
-  - `chisel:glasspanedyedorange`
-  - `chisel:glasspanedyedpink`
-  - `chisel:glasspanedyedpurple`
-  - `chisel:glasspanedyedred`
-  - `chisel:glasspanedyedwhite`
-  - `chisel:glasspanedyedyellow`
-  - `chisel:glowstone`
-  - `chisel:glowstone1`
-  - `chisel:glowstone2`
-  - `chisel:gold`
-  - `chisel:hardenedclay`
-  - `chisel:hardenedclay1`
-  - `chisel:hardenedclay2`
-  - `chisel:ice`
-  - `chisel:ice1`
-  - `chisel:ice2`
-  - `chisel:icepillar`
-  - `chisel:iron`
-  - `chisel:ironpane`
-  - `chisel:laboratory`
-  - `chisel:lapis`
-  - `chisel:lavastone`
-  - `chisel:lavastone1`
-  - `chisel:lavastone2`
-  - `chisel:obsidian`
-  - `chisel:paper`
-  - `chisel:planks-acacia`
-  - `chisel:planks-birch`
-  - `chisel:planks-dark-oak`
-  - `chisel:planks-jungle`
-  - `chisel:planks-oak`
-  - `chisel:planks-spruce`
-  - `chisel:prismarine`
-  - `chisel:prismarine1`
-  - `chisel:prismarine2`
-  - `chisel:purpur`
-  - `chisel:purpur1`
-  - `chisel:purpur2`
-  - `chisel:redstone`
-  - `chisel:redstone1`
-  - `chisel:sandstone-scribbles`
-  - `chisel:sandstonered-scribbles`
-  - `chisel:technical`
-  - `chisel:technical1`
-  - `chisel:technicalnew`
-  - `chisel:temple`
-  - `chisel:templemossy`
-  - `chisel:tyrian`
-  - `chisel:valentines`
-  - `chisel:voidstone`
-  - `chisel:voidstonerunic`
-  - `chisel:waterstone`
-  - `chisel:waterstone1`
-  - `chisel:waterstone2`
-  - `chisel:wool_black`
-  - `chisel:wool_blue`
-  - `chisel:wool_brown`
-  - `chisel:wool_cyan`
-  - `chisel:wool_gray`
-  - `chisel:wool_green`
-  - `chisel:wool_lightblue`
-  - `chisel:wool_lightgray`
-  - `chisel:wool_lime`
-  - `chisel:wool_magenta`
-  - `chisel:wool_orange`
-  - `chisel:wool_pink`
-  - `chisel:wool_purple`
-  - `chisel:wool_red`
-  - `chisel:wool_white`
-  - `chisel:wool_yellow`
 - **quark** (156)
   - `quark:bark_acacia_slab`
   - `quark:bark_acacia_wall`
@@ -682,7 +300,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `quark:turf_slab`
   - `quark:variant_leaves`
   - `quark:variant_sapling`
-- **railcraft** (118)
+- **railcraft** (116)
   - `railcraft:abyssal`
   - `railcraft:abyssal_brick_stairs`
   - `railcraft:abyssal_double_slab`
@@ -721,7 +339,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `railcraft:charge_trap`
   - `railcraft:chest_metals`
   - `railcraft:chest_void`
-  - `railcraft:creosote`
   - `railcraft:creosote_block`
   - `railcraft:creosote_double_slab`
   - `railcraft:creosote_slab`
@@ -785,7 +402,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `railcraft:signal`
   - `railcraft:signal_box`
   - `railcraft:signal_dual`
-  - `railcraft:steam`
   - `railcraft:steam_turbine`
   - `railcraft:track_elevator`
   - `railcraft:track_flex_abandoned`
@@ -801,7 +417,88 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `railcraft:worldlogic`
   - `railcraft:worldspike`
   - `railcraft:worldspike_point`
-- **forestry** (84)
+- **extratrees** (80)
+  - `extratrees:carpentry`
+  - `extratrees:carpentrypanel`
+  - `extratrees:doors.alder`
+  - `extratrees:doors.apple`
+  - `extratrees:doors.ash`
+  - `extratrees:doors.banana`
+  - `extratrees:doors.beech`
+  - `extratrees:doors.box`
+  - `extratrees:doors.brazilwood`
+  - `extratrees:doors.butternut`
+  - `extratrees:doors.cedar`
+  - `extratrees:doors.cypress`
+  - `extratrees:doors.elder`
+  - `extratrees:doors.elm`
+  - `extratrees:doors.eucalyptus`
+  - `extratrees:doors.fig`
+  - `extratrees:doors.fir`
+  - `extratrees:doors.gingko`
+  - `extratrees:doors.hawthorn`
+  - `extratrees:doors.hazel`
+  - `extratrees:doors.hemlock`
+  - `extratrees:doors.hickory`
+  - `extratrees:doors.holly`
+  - `extratrees:doors.hornbeam`
+  - `extratrees:doors.iroko`
+  - `extratrees:doors.locust`
+  - `extratrees:doors.logwood`
+  - `extratrees:doors.maclura`
+  - `extratrees:doors.olive`
+  - `extratrees:doors.pear`
+  - `extratrees:doors.pinkivory`
+  - `extratrees:doors.purpleheart`
+  - `extratrees:doors.rosewood`
+  - `extratrees:doors.rowan`
+  - `extratrees:doors.sweetgum`
+  - `extratrees:doors.syzgium`
+  - `extratrees:doors.whitebeam`
+  - `extratrees:doors.yew`
+  - `extratrees:leaves.decorative.0`
+  - `extratrees:leaves.decorative.1`
+  - `extratrees:leaves.decorative.2`
+  - `extratrees:leaves.decorative.3`
+  - `extratrees:leaves.decorative.4`
+  - `extratrees:leaves.decorative.5`
+  - `extratrees:leaves.decorative.6`
+  - `extratrees:leaves.default.0`
+  - `extratrees:leaves.default.1`
+  - `extratrees:leaves.default.10`
+  - `extratrees:leaves.default.11`
+  - `extratrees:leaves.default.12`
+  - `extratrees:leaves.default.13`
+  - `extratrees:leaves.default.14`
+  - `extratrees:leaves.default.15`
+  - `extratrees:leaves.default.16`
+  - `extratrees:leaves.default.17`
+  - `extratrees:leaves.default.18`
+  - `extratrees:leaves.default.22`
+  - `extratrees:leaves.default.23`
+  - `extratrees:leaves.default.24`
+  - `extratrees:leaves.default.3`
+  - `extratrees:leaves.default.4`
+  - `extratrees:leaves.default.5`
+  - `extratrees:leaves.default.6`
+  - `extratrees:leaves.default.7`
+  - `extratrees:leaves.default.8`
+  - `extratrees:leaves.default.9`
+  - `extratrees:leaves.default.fruit.0`
+  - `extratrees:leaves.default.fruit.1`
+  - `extratrees:leaves.default.fruit.13`
+  - `extratrees:leaves.default.fruit.14`
+  - `extratrees:leaves.default.fruit.3`
+  - `extratrees:leaves.default.fruit.4`
+  - `extratrees:leaves.default.fruit.5`
+  - `extratrees:leaves.default.fruit.6`
+  - `extratrees:leaves.default.fruit.7`
+  - `extratrees:leaves.default.fruit.8`
+  - `extratrees:leaves.default.fruit.9`
+  - `extratrees:machine`
+  - `extratrees:multifence`
+  - `extratrees:stainedglass`
+- **forestry** (75)
   - `forestry:alveary.fan`
   - `forestry:alveary.heater`
   - `forestry:alveary.hygro`
@@ -842,15 +539,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:farm_nether`
   - `forestry:fermenter`
   - `forestry:ffarm`
-  - `forestry:fluid.bio.ethanol`
-  - `forestry:fluid.biomass`
-  - `forestry:fluid.for.honey`
-  - `forestry:fluid.glass`
-  - `forestry:fluid.ice`
-  - `forestry:fluid.juice`
-  - `forestry:fluid.milk`
-  - `forestry:fluid.seed.oil`
-  - `forestry:fluid.short.mead`
   - `forestry:genetic_filter`
   - `forestry:habitat_former`
   - `forestry:leaves`
@@ -886,13 +574,12 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:trade_station`
   - `forestry:tree_chest`
   - `forestry:worktable`
-- **industrialforegoing** (39)
+- **industrialforegoing** (30)
   - `industrialforegoing:animal_byproduct_recolector`
   - `industrialforegoing:animal_growth_increaser`
   - `industrialforegoing:animal_independence_selector`
   - `industrialforegoing:animal_resource_harvester`
   - `industrialforegoing:animal_stock_increaser`
-  - `industrialforegoing:biofuel`
   - `industrialforegoing:black_hole_controller`
   - `industrialforegoing:black_hole_label`
   - `industrialforegoing:conveyor`
@@ -903,24 +590,16 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `industrialforegoing:enchantment_invoker`
   - `industrialforegoing:enchantment_refiner`
   - `industrialforegoing:energy_field_provider`
-  - `industrialforegoing:essence`
   - `industrialforegoing:fluid_crafter`
   - `industrialforegoing:fluiddictionary_converter`
   - `industrialforegoing:froster`
   - `industrialforegoing:hydrator`
-  - `industrialforegoing:if.pink_slime`
-  - `industrialforegoing:if.protein`
   - `industrialforegoing:item_splitter`
-  - `industrialforegoing:latex`
-  - `industrialforegoing:meat`
-  - `industrialforegoing:milk`
   - `industrialforegoing:mob_detector`
   - `industrialforegoing:mob_relocator`
   - `industrialforegoing:oredictionary_converter`
   - `industrialforegoing:potion_enervator`
-  - `industrialforegoing:sewage`
   - `industrialforegoing:sewage_composter_solidifier`
-  - `industrialforegoing:sludge`
   - `industrialforegoing:spores_recreator`
   - `industrialforegoing:villager_trade_exchanger`
   - `industrialforegoing:water_condensator`
@@ -1012,7 +691,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
   - `ic2:chargepad`
-- **galacticraftcore** (25)
+- **galacticraftcore** (23)
   - `galacticraftcore:block_multi`
   - `galacticraftcore:boss_spawner`
   - `galacticraftcore:breatheable_air`
@@ -1023,8 +702,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftcore:concealed_redstone`
   - `galacticraftcore:concealed_repeater`
   - `galacticraftcore:concealed_repeater_pow`
-  - `galacticraftcore:crude_oil_still`
-  - `galacticraftcore:fuel`
   - `galacticraftcore:machine2`
   - `galacticraftcore:machine4`
   - `galacticraftcore:machine_tiered`
@@ -1053,7 +730,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chiselsandbits:chiseled_sand`
   - `chiselsandbits:chiseled_snow`
   - `chiselsandbits:chiseled_wood`
-- **zettaindustries** (12)
+- **zettaindustries** (11)
   - `zettaindustries:batterycomputerport`
   - `zettaindustries:batterycontroller`
   - `zettaindustries:batteryelectrode`
@@ -1064,16 +741,13 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `zettaindustries:charcoalblock`
   - `zettaindustries:rfmeterblock`
   - `zettaindustries:sulfurblock`
-  - `zettaindustries:sulfurousacid`
   - `zettaindustries:variableredstoneemitter`
-- **galacticraftplanets** (9)
+- **galacticraftplanets** (7)
   - `galacticraftplanets:beam_receiver`
   - `galacticraftplanets:beam_reflector`
   - `galacticraftplanets:boss_spawner_mars`
   - `galacticraftplanets:boss_spawner_venus`
   - `galacticraftplanets:miner_base_full`
-  - `galacticraftplanets:sludge`
-  - `galacticraftplanets:sulphuric_acid`
   - `galacticraftplanets:telepad_fake`
   - `galacticraftplanets:telepad_short`
 - **stevescarts** (6)
@@ -1098,11 +772,17 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `buildcraftcore:decorated`
   - `buildcraftcore:marker_path`
   - `buildcraftcore:marker_volume`
+- **genetics** (3)
+  - `genetics:adv_machine`
+  - `genetics:lab_machine`
+  - `genetics:machine`
 - **projectred-exploration** (2)
   - `projectred-exploration:barrel`
   - `projectred-exploration:stone_wall`
 - **buildcrafttransport** (1)
   - `buildcrafttransport:pipe_holder`
+- **chisel** (1)
+  - `chisel:auto_chisel`
 - **computercraft** (1)
   - `computercraft:cable`
 - **projecte** (1)
