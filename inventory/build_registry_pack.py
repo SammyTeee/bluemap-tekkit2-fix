@@ -6,6 +6,7 @@ from contextlib import ExitStack
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from build_ore_pack import MODS, ROOT, write_json
+from registry_wood import wood_variant
 
 OUT = ROOT / "inventory"
 PACK = OUT / "tekkit2-registry-statics-1.2.6.zip"
@@ -86,11 +87,12 @@ def main():
     installed = {row["registry_name"] for row in registry["blocks"]}
     with (OUT / "processed-mappings.csv").open(encoding="utf-8", newline="") as file:
         existing = [row for row in csv.DictReader(file) if row["pack"] != PACK.name]
-    uncovered = installed - {row["mapping_key"].rsplit(":", 1)[0] for row in existing}
+    existing_keys = {row["mapping_key"] for row in existing}
+    covered = {key.rsplit(":", 1)[0] for key in existing_keys}
     states = defaultdict(list)
     with (ROOT / "registry-scan/blockstates.tsv").open(encoding="utf-8", newline="") as file:
         for row in csv.DictReader(file, delimiter="\t"):
-            if row["block"] in uncovered and row["metadata"] == row["roundtrip"]:
+            if row["block"] in installed and row["metadata"] == row["roundtrip"]:
                 states[row["block"]].append(row)
     mappings = {}
     with ExitStack() as stack:
@@ -107,19 +109,31 @@ def main():
         write_json(pack, "pack.mcmeta", {"pack": {"pack_format": 3, "description": "Static registry models"}})
         for block, rows in sorted(states.items()):
             source = resource(block, "blockstates")
-            if source not in assets:
-                continue
             try:
-                data = json.loads(assets[source].read(source))
                 converted = []
                 dependencies = {}
                 for row in rows:
+                    if f"{block}:{row['metadata']}" in existing_keys:
+                        continue
                     pairs = row["state"][1:-1].split(", ") if row["state"] != "{}" else []
                     state = dict(pair.split("=", 1) for pair in pairs)
-                    variant = select_variant(data, state)
+                    wood = wood_variant(block, state)
+                    if wood is None:
+                        if block in covered:
+                            break
+                        data = json.loads(assets[source].read(source))
+                        variant = select_variant(data, state)
+                        textures = data.get("defaults", {}).get("textures", {}) | variant.get("textures", {})
+                    else:
+                        template, selector, textures = wood
+                        if selector is None:
+                            variant = {"model": template}
+                        else:
+                            path = resource(template, "blockstates")
+                            data = json.loads(assets[path].read(path))
+                            variant = select_variant(data, selector)
                     model = variant["model"]
                     model = model if ":" in model else f"minecraft:{model}"
-                    textures = data.get("defaults", {}).get("textures", {}) | variant.get("textures", {})
                     model, included = flatten_model(model, textures, assets)
                     dependencies.update(included)
                     converted.append((row["metadata"], model, variant))
