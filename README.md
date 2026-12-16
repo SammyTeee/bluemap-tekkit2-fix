@@ -4,7 +4,9 @@ a resource pack for Tekkit 2 **1.2.6**, Minecraft **1.12.2**, and BlueMap **1.5.
 
 [**download the drop-in ZIP**](https://github.com/SammyTeee/bluemap-tekkit2-fix/releases/download/v0.1.32/tekkit2-bluemap-1.2.6-v0.1.32.zip) · [all releases](https://github.com/SammyTeee/bluemap-tekkit2-fix/releases)
 
-![aerial view of the downloaded Tekkit 2 world with its forest, lakes, and buildings](docs/images/world-overview.webp)
+![close-up of a hillside build with a Blockcraftery roof and a solar panel](docs/images/world-detail.webp)
+
+*downloaded Tekkit 2 world with 128× [PureBDcraft by BDcraft](https://bdcraft.net/).*
 
 ## install
 
@@ -22,11 +24,11 @@ put the packs in the same folder. BlueMap loads them alphabetically.
 
 restart and rerender. in our 128× test, vanilla blocks picked up Sphax and many modded blocks kept the fix pack's textures.
 
-![closer view of the hillside build and its blockcraftery roof](docs/images/world-detail.webp)
-
-*screenshots from BlueMap with 128× [PureBDcraft by BDcraft](https://bdcraft.net/).*
-
 ## coverage
+
+![BuildCraft quarry frame, engine, and mined bedrock floor](docs/images/quarry.webp)
+
+*BuildCraft quarry in the local test world.*
 
 [block mappings](inventory/processed-mappings.csv) · [remaining blocks](inventory/remaining-blocks.md) · [work notes](WORK-NOTES.md)
 
