@@ -6,7 +6,8 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parent
 with (OUT / "processed-mappings.csv").open(encoding="utf-8", newline="") as file:
-    mapped = {row["mapping_key"].rsplit(":", 1)[0] for row in csv.DictReader(file)}
+    known = {row["mapping_key"] for row in csv.DictReader(file)}
+mapped = {key.rsplit(":", 1)[0] for key in known}
 
 registry = json.loads((OUT / "tekkit2-assets.json").read_text(encoding="utf-8"))
 groups = defaultdict(list)
@@ -23,6 +24,24 @@ lines = [
     "Some may render from their original assets. IDs with at least one mapping can still have untested variants.",
     "Namespaces are the IDs used by Forge. A single mod may register several of them.", "",
 ]
+runtime_export = OUT.parent / "registry-scan/blockstates.tsv"
+if runtime_export.exists():
+    with runtime_export.open(encoding="utf-8", newline="") as handle:
+        states = list(csv.DictReader(handle, delimiter="\t"))
+    installed = {block["registry_name"] for block in registry["blocks"]}
+    pending = [(state["block"], state["metadata"], state["state"])
+               for state in states
+               if state["block"] in installed and state["metadata"] == state["roundtrip"]
+               and f"{state['block']}:{state['metadata']}" not in known]
+    with (OUT / "remaining-states.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(("block_id", "metadata", "decoded_state"))
+        writer.writerows(pending)
+    lines.extend([
+        f"The Forge export found {len(pending):,} unmapped round-tripping states, including states under IDs with some coverage.",
+        "See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.",
+        "",
+    ])
 for title, covered in (("Namespaces without mappings", False), ("Namespaces with partial mappings", True)):
     lines += [f"## {title}", ""]
     for name in order:

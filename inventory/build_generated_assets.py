@@ -1,5 +1,6 @@
 """Bake the generated Debark and fluid sprites into static BlueMap models."""
 import csv
+import json
 from collections import defaultdict
 from contextlib import ExitStack
 from io import BytesIO
@@ -8,7 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from PIL import Image, ImageChops, ImageOps, ImageStat
 
 from build_ore_pack import MODS, ROOT, write_json
-from build_registry_pack import resource
+from build_registry_pack import flatten_model, resource, select_variant
 from registry_wood import log_textures
 
 OUT = ROOT / "inventory"
@@ -17,6 +18,19 @@ PACK = OUT / "tekkit2-generated-assets-1.2.6.zip"
 NS = "tekkit2_generated"
 BASE = f"assets/{NS}"
 FACES = ("down", "up", "north", "south", "west", "east")
+# Light and dark colors passed to BCFluid.setColour by BCEnergyFluids.
+BUILDCRAFT_COLORS = {
+    "oil": (5263440, 328965),
+    "oil_residue": (1052432, 4329538),
+    "oil_heavy": (10522399, 4338976),
+    "oil_dense": (8875639, 4334628),
+    "oil_distilled": (14987128, 11828992),
+    "fuel_dense": (16756543, 14712576),
+    "fuel_mixed_heavy": (15902464, 12879616),
+    "fuel_light": (16777008, 14995200),
+    "fuel_mixed_light": (16176896, 12891904),
+    "fuel_gaseous": (16447024, 14735616),
+}
 
 
 def table(name):
@@ -43,6 +57,29 @@ def block_name(key):
     return key.replace(":", "_").replace(".", "_").replace("/", "_")
 
 
+def state_properties(row):
+    return dict(pair.split("=", 1) for pair in row["state"][1:-1].split(", "))
+
+
+def tinted_sprite(image, color):
+    color = int(color, 16)
+    tint = Image.new("RGB", image.size, ((color >> 16) & 255, (color >> 8) & 255, color & 255))
+    result = ImageChops.multiply(image.convert("RGB"), tint)
+    result.putalpha(image.getchannel("A"))
+    return result
+
+
+def buildcraft_fluid(assets, block, face):
+    fluid, _, heat = block.split("fluid_block_", 1)[1].rpartition("_heat_")
+    light, dark = BUILDCRAFT_COLORS[fluid]
+    layer = texture_image(assets, f"buildcraftenergy:blocks/fluids/heat_{heat}_{face}")
+    channels = []
+    for source, shift in zip(layer.convert("RGB").split(), (16, 8, 0)):
+        low, high = (dark >> shift) & 255, (light >> shift) & 255
+        channels.append(source.point([(low * (256 - value) + high * value) // 256 for value in range(256)]))
+    return Image.merge("RGB", channels)
+
+
 def main():
     with (OUT / "processed-mappings.csv").open(encoding="utf-8", newline="") as handle:
         covered = {row["mapping_key"] for row in csv.DictReader(handle) if row["pack"] != PACK.name}
@@ -54,7 +91,7 @@ def main():
         paths = [ROOT / "map/data/minecraft-client-1.12.0.jar", *sorted(MODS.rglob("*.jar"))]
         for path in paths:
             archive = stack.enter_context(ZipFile(path))
-            assets.update((path, archive) for path in archive.namelist() if path.endswith(".png"))
+            assets.update((path, archive) for path in archive.namelist() if path.endswith((".png", ".json")))
         pack = stack.enter_context(ZipFile(PACK, "w", ZIP_DEFLATED))
         write_json(pack, "pack.mcmeta", {"pack": {"pack_format": 3, "description": "Generated logs and liquids"}})
 
@@ -70,7 +107,7 @@ def main():
         stripped = {}
         for link in table("debarked-logs.tsv"):
             source = rows[link["source"], link["metadata"]]
-            state = dict(pair.split("=", 1) for pair in source["state"][1:-1].split(", "))
+            state = state_properties(source)
             namespace = source["block"].split(":", 1)[0]
             if ".vanilla." in source["block"]:
                 namespace = "minecraft"
@@ -101,6 +138,54 @@ def main():
             if key not in mappings and key not in covered:
                 write_state(key, name, model, **rotation)
 
+        door_path = resource("forestry:arboriculture/door", "blockstates")
+        door_variants = json.loads(assets[door_path].read(door_path))
+        door_textures = {half: f"extratrees:blocks/door.standard.{half}" for half in ("lower", "upper")}
+        leaf_sprites = {}
+        door_sprites = {}
+        for row in table("tree-decorations.tsv"):
+            block, metadata, kind = row["block"], row["metadata"], row["kind"]
+            key = f"{block}:{metadata}"
+            if key in covered or (block, metadata) not in rows:
+                continue
+            if kind == "leaf":
+                signature = (row["sprite"], row["color"], row["overlay"], row["overlay_color"])
+                if signature not in leaf_sprites:
+                    try:
+                        base = tinted_sprite(texture_image(assets, row["sprite"]), row["color"])
+                        if row["overlay"]:
+                            overlay = tinted_sprite(texture_image(assets, row["overlay"]), row["overlay_color"])
+                            base = Image.alpha_composite(base, overlay.resize(base.size, Image.Resampling.NEAREST))
+                    except KeyError:
+                        continue
+                    leaf_sprites[signature] = save_texture(pack, f"leaf_{len(leaf_sprites)}", base)
+                geometry = {"parent": "minecraft:block/cube_all", "textures": {"all": leaf_sprites[signature]}}
+                target = write_state(key, block_name(key), geometry)
+                properties[target] = {"culling": False, "occluding": False, "flammable": True}
+            else:
+                species = row["species"]
+                if species not in door_sprites:
+                    door_sprites[species] = {
+                        original: save_texture(pack, f"door_{species}_{half}",
+                                               tinted_sprite(texture_image(assets, original), row["color"]))
+                        for half, original in door_textures.items()
+                    }
+                state = state_properties(rows[block, metadata])
+                state.pop("powered", None)
+                if state["half"] == "upper":
+                    state.update(facing="east", open="false")
+                variant = select_variant(door_variants, state)
+                geometry, _ = flatten_model(variant["model"], {
+                    "bottom": door_textures["lower"], "top": door_textures["upper"],
+                }, assets)
+                geometry["textures"] = {name: door_sprites[species][source]
+                                        for name, source in geometry["textures"].items()}
+                for element in geometry["elements"]:
+                    for face in element["faces"].values():
+                        face.pop("tintindex", None)
+                rotation = {key: variant[key] for key in ("x", "y", "uvlock") if key in variant}
+                write_state(key, block_name(key), geometry, **rotation)
+
         levels = defaultdict(list)
         for (block, metadata), row in rows.items():
             if row["state"].startswith("{level="):
@@ -111,23 +196,29 @@ def main():
                 continue
             if all(f"{block}:{meta}" in covered for meta in levels[block]):
                 continue
+            buildcraft = block.startswith("buildcraftenergy:fluid_block_")
+            name = block_name(block)
             try:
-                still = texture_image(assets, fluid["still"])
+                if buildcraft:
+                    still = buildcraft_fluid(assets, block, "still")
+                    flow = buildcraft_fluid(assets, block, "flow")
+                else:
+                    still = texture_image(assets, fluid["still"])
+                    still = tinted_sprite(still, fluid["argb"]).convert("RGB")
+                    flow = None
             except KeyError:
                 continue
-            color = int(fluid["argb"], 16)
-            tint = Image.new("RGB", still.size, ((color >> 16) & 255, (color >> 8) & 255, color & 255))
-            sprite = ImageChops.multiply(still.convert("RGB"), tint)
-            texture = save_texture(pack, block_name(block), sprite)
-            quanta = max(levels[block]) + 1
+            texture = save_texture(pack, name, still)
+            side = save_texture(pack, name + "_flow", flow) if flow is not None else texture
+            quanta = 8 if buildcraft else max(levels[block]) + 1
             for metadata in levels[block]:
                 key = f"{block}:{metadata}"
-                if key in covered:
+                if key in covered or metadata >= quanta:
                     continue
                 height = round(16 * (quanta - metadata) / (quanta + 1), 4)
-                model = {"textures": {"still": texture}, "elements": [{
+                model = {"textures": {"still": texture, "flow": side}, "elements": [{
                     "from": [0, 0, 0], "to": [16, height, 16],
-                    "faces": {face: {"texture": "#still"} for face in FACES},
+                    "faces": {face: {"texture": "#still" if face == "up" else "#flow"} for face in FACES},
                 }]}
                 target = write_state(key, block_name(key), model)
                 properties[target] = {"culling": False, "occluding": False, "flammable": False}

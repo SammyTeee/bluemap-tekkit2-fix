@@ -1,0 +1,1856 @@
+block_id,metadata,decoded_state
+advancedsolars:advancedsolarpanel,0,"{active=false, facing=north, metadata=0}"
+advancedsolars:advancedsolarpanel,1,"{active=false, facing=north, metadata=1}"
+advancedsolars:advancedsolarpanel,2,"{active=false, facing=north, metadata=2}"
+advancedsolars:advancedsolarpanel,3,"{active=false, facing=north, metadata=3}"
+advancedsolars:advancedsolarpanel,4,"{active=false, facing=north, metadata=4}"
+advancedsolars:advancedsolarpanel,5,"{active=false, facing=north, metadata=5}"
+advancedsolars:advancedsolarpanel,6,"{active=false, facing=north, metadata=6}"
+advancedsolars:advancedsolarpanel,7,"{active=false, facing=north, metadata=7}"
+advancedsolars:advancedsolarpanel,8,"{active=false, facing=north, metadata=8}"
+advancedsolars:advancedsolarpanel,9,"{active=false, facing=north, metadata=9}"
+advancedsolars:advancedsolarpanel,10,"{active=false, facing=north, metadata=10}"
+advancedsolars:advancedsolarpanel,11,"{active=false, facing=north, metadata=11}"
+advancedsolars:advancedsolarpanel,12,"{active=false, facing=north, metadata=12}"
+advancedsolars:advancedsolarpanel,13,"{active=false, facing=north, metadata=13}"
+advancedsolars:advancedsolarpanel,14,"{active=false, facing=north, metadata=14}"
+advancedsolars:advancedsolarpanel,15,"{active=false, facing=north, metadata=15}"
+advancedsolars:hybridsolarpanel,0,"{active=false, facing=north, metadata=0}"
+advancedsolars:hybridsolarpanel,1,"{active=false, facing=north, metadata=1}"
+advancedsolars:hybridsolarpanel,2,"{active=false, facing=north, metadata=2}"
+advancedsolars:hybridsolarpanel,3,"{active=false, facing=north, metadata=3}"
+advancedsolars:hybridsolarpanel,4,"{active=false, facing=north, metadata=4}"
+advancedsolars:hybridsolarpanel,5,"{active=false, facing=north, metadata=5}"
+advancedsolars:hybridsolarpanel,6,"{active=false, facing=north, metadata=6}"
+advancedsolars:hybridsolarpanel,7,"{active=false, facing=north, metadata=7}"
+advancedsolars:hybridsolarpanel,8,"{active=false, facing=north, metadata=8}"
+advancedsolars:hybridsolarpanel,9,"{active=false, facing=north, metadata=9}"
+advancedsolars:hybridsolarpanel,10,"{active=false, facing=north, metadata=10}"
+advancedsolars:hybridsolarpanel,11,"{active=false, facing=north, metadata=11}"
+advancedsolars:hybridsolarpanel,12,"{active=false, facing=north, metadata=12}"
+advancedsolars:hybridsolarpanel,13,"{active=false, facing=north, metadata=13}"
+advancedsolars:hybridsolarpanel,14,"{active=false, facing=north, metadata=14}"
+advancedsolars:hybridsolarpanel,15,"{active=false, facing=north, metadata=15}"
+advancedsolars:ultimatesolarpanel,0,"{active=false, facing=north, metadata=0}"
+advancedsolars:ultimatesolarpanel,1,"{active=false, facing=north, metadata=1}"
+advancedsolars:ultimatesolarpanel,2,"{active=false, facing=north, metadata=2}"
+advancedsolars:ultimatesolarpanel,3,"{active=false, facing=north, metadata=3}"
+advancedsolars:ultimatesolarpanel,4,"{active=false, facing=north, metadata=4}"
+advancedsolars:ultimatesolarpanel,5,"{active=false, facing=north, metadata=5}"
+advancedsolars:ultimatesolarpanel,6,"{active=false, facing=north, metadata=6}"
+advancedsolars:ultimatesolarpanel,7,"{active=false, facing=north, metadata=7}"
+advancedsolars:ultimatesolarpanel,8,"{active=false, facing=north, metadata=8}"
+advancedsolars:ultimatesolarpanel,9,"{active=false, facing=north, metadata=9}"
+advancedsolars:ultimatesolarpanel,10,"{active=false, facing=north, metadata=10}"
+advancedsolars:ultimatesolarpanel,11,"{active=false, facing=north, metadata=11}"
+advancedsolars:ultimatesolarpanel,12,"{active=false, facing=north, metadata=12}"
+advancedsolars:ultimatesolarpanel,13,"{active=false, facing=north, metadata=13}"
+advancedsolars:ultimatesolarpanel,14,"{active=false, facing=north, metadata=14}"
+advancedsolars:ultimatesolarpanel,15,"{active=false, facing=north, metadata=15}"
+aquaacrobatics:bubble_column,0,"{drag=false, level=0}"
+aquaacrobatics:bubble_column,1,"{drag=true, level=0}"
+blockcraftery:editable_block,0,"{fullcube=true, light=false, opaquecube=false}"
+blockcraftery:editable_block_reinforced,0,"{fullcube=true, light=false, opaquecube=false}"
+blockcraftery:editable_door,0,"{facing=east, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door,1,"{facing=south, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door,2,"{facing=west, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door,3,"{facing=north, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door,4,"{facing=east, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door,5,"{facing=south, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door,6,"{facing=west, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door,7,"{facing=north, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door,8,"{facing=north, half=upper, hinge=left, light=false, open=true, powered=false}"
+blockcraftery:editable_door,9,"{facing=north, half=upper, hinge=right, light=false, open=true, powered=false}"
+blockcraftery:editable_door,10,"{facing=north, half=upper, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door,11,"{facing=north, half=upper, hinge=right, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,0,"{facing=east, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door_reinforced,1,"{facing=south, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door_reinforced,2,"{facing=west, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door_reinforced,3,"{facing=north, half=lower, hinge=left, light=false, open=false, powered=true}"
+blockcraftery:editable_door_reinforced,4,"{facing=east, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,5,"{facing=south, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,6,"{facing=west, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,7,"{facing=north, half=lower, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,8,"{facing=north, half=upper, hinge=left, light=false, open=true, powered=false}"
+blockcraftery:editable_door_reinforced,9,"{facing=north, half=upper, hinge=right, light=false, open=true, powered=false}"
+blockcraftery:editable_door_reinforced,10,"{facing=north, half=upper, hinge=left, light=false, open=true, powered=true}"
+blockcraftery:editable_door_reinforced,11,"{facing=north, half=upper, hinge=right, light=false, open=true, powered=true}"
+blockcraftery:editable_double_slab,0,"{half=top, light=false}"
+blockcraftery:editable_double_slab,1,"{half=top, light=true}"
+blockcraftery:editable_double_slab_reinforced,0,"{half=top, light=false}"
+blockcraftery:editable_double_slab_reinforced,1,"{half=top, light=true}"
+blockcraftery:editable_fence,0,"{east=true, light=false, north=true, south=true, west=true}"
+blockcraftery:editable_fence_reinforced,0,"{east=true, light=false, north=true, south=true, west=true}"
+blockcraftery:editable_inner_corner,0,"{dir=0, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner,1,"{dir=1, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner,2,"{dir=2, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner,3,"{dir=3, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner,4,"{dir=0, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner,5,"{dir=1, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner,6,"{dir=2, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner,7,"{dir=3, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner_reinforced,0,"{dir=0, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner_reinforced,1,"{dir=1, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner_reinforced,2,"{dir=2, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner_reinforced,3,"{dir=3, inner=true, light=false, up=false}"
+blockcraftery:editable_inner_corner_reinforced,4,"{dir=0, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner_reinforced,5,"{dir=1, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner_reinforced,6,"{dir=2, inner=true, light=false, up=true}"
+blockcraftery:editable_inner_corner_reinforced,7,"{dir=3, inner=true, light=false, up=true}"
+blockcraftery:editable_outer_corner,0,"{dir=0, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner,1,"{dir=1, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner,2,"{dir=2, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner,3,"{dir=3, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner,4,"{dir=0, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner,5,"{dir=1, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner,6,"{dir=2, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner,7,"{dir=3, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner_reinforced,0,"{dir=0, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner_reinforced,1,"{dir=1, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner_reinforced,2,"{dir=2, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner_reinforced,3,"{dir=3, inner=false, light=false, up=false}"
+blockcraftery:editable_outer_corner_reinforced,4,"{dir=0, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner_reinforced,5,"{dir=1, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner_reinforced,6,"{dir=2, inner=false, light=false, up=true}"
+blockcraftery:editable_outer_corner_reinforced,7,"{dir=3, inner=false, light=false, up=true}"
+blockcraftery:editable_pressure_plate_all,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_all,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_all,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_all_reinforced,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_all_reinforced,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_all_reinforced,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_items,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_items,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_items,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_items_reinforced,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_items_reinforced,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_items_reinforced,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_mobs,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_mobs,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_mobs,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_mobs_reinforced,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_mobs_reinforced,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_mobs_reinforced,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_player,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_player,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_player,2,"{light=false, powered=true}"
+blockcraftery:editable_pressure_plate_player_reinforced,0,"{light=false, powered=false}"
+blockcraftery:editable_pressure_plate_player_reinforced,1,"{light=true, powered=false}"
+blockcraftery:editable_pressure_plate_player_reinforced,2,"{light=false, powered=true}"
+blockcraftery:editable_slab,0,"{half=top, light=false}"
+blockcraftery:editable_slab,1,"{half=top, light=true}"
+blockcraftery:editable_slab,2,"{half=bottom, light=false}"
+blockcraftery:editable_slab_reinforced,0,"{half=top, light=false}"
+blockcraftery:editable_slab_reinforced,1,"{half=top, light=true}"
+blockcraftery:editable_slab_reinforced,2,"{half=bottom, light=false}"
+blockcraftery:editable_stairs,0,"{facing=east, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs,1,"{facing=west, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs,2,"{facing=south, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs,3,"{facing=north, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs,4,"{facing=east, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs,5,"{facing=west, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs,6,"{facing=south, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs,7,"{facing=north, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,0,"{facing=east, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,1,"{facing=west, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,2,"{facing=south, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,3,"{facing=north, half=bottom, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,4,"{facing=east, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,5,"{facing=west, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,6,"{facing=south, half=top, light=false, shape=straight}"
+blockcraftery:editable_stairs_reinforced,7,"{facing=north, half=top, light=false, shape=straight}"
+blockcraftery:editable_trap_door,0,"{facing=north, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door,1,"{facing=south, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door,2,"{facing=west, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door,3,"{facing=east, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door,4,"{facing=north, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door,5,"{facing=south, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door,6,"{facing=west, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door,7,"{facing=east, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door,8,"{facing=north, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door,9,"{facing=south, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door,10,"{facing=west, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door,11,"{facing=east, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door,12,"{facing=north, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door,13,"{facing=south, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door,14,"{facing=west, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door,15,"{facing=east, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,0,"{facing=north, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,1,"{facing=south, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,2,"{facing=west, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,3,"{facing=east, half=bottom, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,4,"{facing=north, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,5,"{facing=south, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,6,"{facing=west, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,7,"{facing=east, half=bottom, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,8,"{facing=north, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,9,"{facing=south, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,10,"{facing=west, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,11,"{facing=east, half=top, light=false, open=false}"
+blockcraftery:editable_trap_door_reinforced,12,"{facing=north, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,13,"{facing=south, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,14,"{facing=west, half=top, light=false, open=true}"
+blockcraftery:editable_trap_door_reinforced,15,"{facing=east, half=top, light=false, open=true}"
+blockcraftery:editable_wall,0,"{east=true, light=false, north=true, south=true, up=true, variant=cobblestone, west=true}"
+blockcraftery:editable_wall,1,"{east=true, light=false, north=true, south=true, up=true, variant=mossy_cobblestone, west=true}"
+blockcraftery:editable_wall_reinforced,0,"{east=true, light=false, north=true, south=true, up=true, variant=cobblestone, west=true}"
+blockcraftery:editable_wall_reinforced,1,"{east=true, light=false, north=true, south=true, up=true, variant=mossy_cobblestone, west=true}"
+botany:ceramicbrick,0,{type=tile}
+botany:ceramicbrick,1,{type=brick}
+botany:ceramicbrick,2,{type=brickstripe}
+botany:ceramicbrick,3,{type=bricklarge}
+botany:ceramicbrick,4,{type=split}
+botany:ceramicbrick,5,{type=cheque}
+botany:ceramicbrick,6,{type=mixed}
+botany:ceramicbrick,7,{type=verticalbrick}
+botany:ceramicbrick,8,{type=verticalbrickstripe}
+botany:ceramicbrick,9,{type=verticalbricklarge}
+botany:ceramicpattern,0,{}
+botany:machine,0,{machine_type=0}
+botany:machine,1,{machine_type=1}
+botany:machine,2,{machine_type=2}
+botany:machine,3,{machine_type=3}
+botany:machine,4,{machine_type=4}
+botany:machine,5,{machine_type=5}
+botany:machine,6,{machine_type=6}
+botany:machine,7,{machine_type=7}
+botany:machine,8,{machine_type=8}
+botany:machine,9,{machine_type=9}
+botany:machine,10,{machine_type=10}
+botany:machine,11,{machine_type=11}
+botany:machine,12,{machine_type=12}
+botany:machine,13,{machine_type=13}
+botany:machine,14,{machine_type=14}
+botany:machine,15,{machine_type=15}
+buildcraftbuilders:architect,4,"{facing=south, valid=false}"
+buildcraftbuilders:architect,5,"{facing=west, valid=false}"
+buildcraftbuilders:architect,6,"{facing=north, valid=false}"
+buildcraftbuilders:architect,7,"{facing=east, valid=false}"
+buildcraftenergy:fluid_block_fuel_dense_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_fuel_dense_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_fuel_dense_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_fuel_dense_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_fuel_gaseous_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_fuel_light_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_fuel_light_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_fuel_light_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_fuel_light_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_fuel_light_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_fuel_light_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_fuel_light_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_fuel_light_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_fuel_light_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_fuel_light_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_fuel_light_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_fuel_light_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_fuel_light_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_fuel_light_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_fuel_light_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_fuel_light_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_fuel_light_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_fuel_light_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_fuel_light_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_fuel_light_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_fuel_light_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_fuel_light_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_fuel_light_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_fuel_light_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_fuel_mixed_light_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_oil_dense_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_oil_dense_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_oil_dense_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_oil_dense_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_oil_dense_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_oil_dense_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_oil_dense_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_oil_dense_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_oil_dense_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_oil_dense_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_oil_dense_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_oil_dense_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_oil_dense_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_oil_dense_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_oil_dense_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_oil_dense_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_oil_dense_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_oil_dense_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_oil_dense_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_oil_dense_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_oil_dense_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_oil_dense_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_oil_dense_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_oil_dense_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_oil_distilled_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_oil_distilled_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_oil_distilled_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_oil_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_oil_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_oil_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_oil_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_oil_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_oil_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_oil_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_oil_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_oil_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_oil_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_oil_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_oil_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_oil_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_oil_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_oil_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_oil_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_oil_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_oil_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_oil_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_oil_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_oil_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_oil_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_oil_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_oil_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_oil_heavy_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_oil_heavy_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_oil_heavy_heat_2,15,{level=15}
+buildcraftenergy:fluid_block_oil_residue_heat_0,8,{level=8}
+buildcraftenergy:fluid_block_oil_residue_heat_0,9,{level=9}
+buildcraftenergy:fluid_block_oil_residue_heat_0,10,{level=10}
+buildcraftenergy:fluid_block_oil_residue_heat_0,11,{level=11}
+buildcraftenergy:fluid_block_oil_residue_heat_0,12,{level=12}
+buildcraftenergy:fluid_block_oil_residue_heat_0,13,{level=13}
+buildcraftenergy:fluid_block_oil_residue_heat_0,14,{level=14}
+buildcraftenergy:fluid_block_oil_residue_heat_0,15,{level=15}
+buildcraftenergy:fluid_block_oil_residue_heat_1,8,{level=8}
+buildcraftenergy:fluid_block_oil_residue_heat_1,9,{level=9}
+buildcraftenergy:fluid_block_oil_residue_heat_1,10,{level=10}
+buildcraftenergy:fluid_block_oil_residue_heat_1,11,{level=11}
+buildcraftenergy:fluid_block_oil_residue_heat_1,12,{level=12}
+buildcraftenergy:fluid_block_oil_residue_heat_1,13,{level=13}
+buildcraftenergy:fluid_block_oil_residue_heat_1,14,{level=14}
+buildcraftenergy:fluid_block_oil_residue_heat_1,15,{level=15}
+buildcraftenergy:fluid_block_oil_residue_heat_2,8,{level=8}
+buildcraftenergy:fluid_block_oil_residue_heat_2,9,{level=9}
+buildcraftenergy:fluid_block_oil_residue_heat_2,10,{level=10}
+buildcraftenergy:fluid_block_oil_residue_heat_2,11,{level=11}
+buildcraftenergy:fluid_block_oil_residue_heat_2,12,{level=12}
+buildcraftenergy:fluid_block_oil_residue_heat_2,13,{level=13}
+buildcraftenergy:fluid_block_oil_residue_heat_2,14,{level=14}
+buildcraftenergy:fluid_block_oil_residue_heat_2,15,{level=15}
+buildcraftfactory:heat_exchange,0,"{connected_left=true, connected_right=true, connected_y=true, facing=south, part=start}"
+buildcraftfactory:heat_exchange,1,"{connected_left=true, connected_right=true, connected_y=true, facing=west, part=start}"
+buildcraftfactory:heat_exchange,2,"{connected_left=true, connected_right=true, connected_y=true, facing=north, part=start}"
+buildcraftfactory:heat_exchange,3,"{connected_left=true, connected_right=true, connected_y=true, facing=east, part=start}"
+buildcraftfactory:tube,0,{}
+buildcrafttransport:pipe_holder,0,{}
+cableflux:fec_1,0,{}
+cableflux:fec_2,0,{}
+cableflux:fec_3,0,{}
+charset:barrel,0,{}
+charset:compression_crafter,0,"{facing=down, offset_x=0, offset_y=0, offset_z=0}"
+charset:compression_crafter,1,"{facing=up, offset_x=0, offset_y=0, offset_z=0}"
+charset:compression_crafter,2,"{facing=north, offset_x=0, offset_y=0, offset_z=0}"
+charset:compression_crafter,3,"{facing=south, offset_x=0, offset_y=0, offset_z=0}"
+charset:compression_crafter,4,"{facing=west, offset_x=0, offset_y=0, offset_z=0}"
+charset:compression_crafter,5,"{facing=east, offset_x=0, offset_y=0, offset_z=0}"
+charset:stacks_decorative,0,{}
+charset:wire,0,"{redstone=false, tickable=false}"
+charset:wire,1,"{redstone=true, tickable=false}"
+charset:wire,2,"{redstone=false, tickable=true}"
+charset:wire,3,"{redstone=true, tickable=true}"
+chisel:auto_chisel,0,{}
+chiselsandbits:chiseled_clay,0,{full_block=false}
+chiselsandbits:chiseled_clay,1,{full_block=true}
+chiselsandbits:chiseled_cloth,0,{full_block=false}
+chiselsandbits:chiseled_cloth,1,{full_block=true}
+chiselsandbits:chiseled_fluid,0,{full_block=false}
+chiselsandbits:chiseled_fluid,1,{full_block=true}
+chiselsandbits:chiseled_glass,0,{full_block=false}
+chiselsandbits:chiseled_glass,1,{full_block=true}
+chiselsandbits:chiseled_grass,0,{full_block=false}
+chiselsandbits:chiseled_grass,1,{full_block=true}
+chiselsandbits:chiseled_ground,0,{full_block=false}
+chiselsandbits:chiseled_ground,1,{full_block=true}
+chiselsandbits:chiseled_ice,0,{full_block=false}
+chiselsandbits:chiseled_ice,1,{full_block=true}
+chiselsandbits:chiseled_iron,0,{full_block=false}
+chiselsandbits:chiseled_iron,1,{full_block=true}
+chiselsandbits:chiseled_leaves,0,{full_block=false}
+chiselsandbits:chiseled_leaves,1,{full_block=true}
+chiselsandbits:chiseled_packedice,0,{full_block=false}
+chiselsandbits:chiseled_packedice,1,{full_block=true}
+chiselsandbits:chiseled_rock,0,{full_block=false}
+chiselsandbits:chiseled_rock,1,{full_block=true}
+chiselsandbits:chiseled_sand,0,{full_block=false}
+chiselsandbits:chiseled_sand,1,{full_block=true}
+chiselsandbits:chiseled_snow,0,{full_block=false}
+chiselsandbits:chiseled_snow,1,{full_block=true}
+chiselsandbits:chiseled_wood,0,{full_block=false}
+chiselsandbits:chiseled_wood,1,{full_block=true}
+classicfabs:lavafab,0,{}
+classicfabs:oilfab,0,{}
+computronics:audio_cable,0,"{down=true, east=true, north=true, south=true, up=true, west=true}"
+computronics:colorful_lamp,0,"{brightness=0, bundled=true}"
+computronics:colorful_lamp,1,"{brightness=1, bundled=true}"
+computronics:colorful_lamp,2,"{brightness=2, bundled=true}"
+computronics:colorful_lamp,3,"{brightness=3, bundled=true}"
+computronics:colorful_lamp,4,"{brightness=4, bundled=true}"
+computronics:colorful_lamp,5,"{brightness=5, bundled=true}"
+computronics:colorful_lamp,6,"{brightness=6, bundled=true}"
+computronics:colorful_lamp,7,"{brightness=7, bundled=true}"
+computronics:colorful_lamp,8,"{brightness=8, bundled=true}"
+computronics:colorful_lamp,9,"{brightness=9, bundled=true}"
+computronics:colorful_lamp,10,"{brightness=10, bundled=true}"
+computronics:colorful_lamp,11,"{brightness=11, bundled=true}"
+computronics:colorful_lamp,12,"{brightness=12, bundled=true}"
+computronics:colorful_lamp,13,"{brightness=13, bundled=true}"
+computronics:colorful_lamp,14,"{brightness=14, bundled=true}"
+computronics:colorful_lamp,15,"{brightness=15, bundled=true}"
+craftingtableiv:craftingtableiv,0,{facing=down}
+craftingtableiv:craftingtableiv,1,{facing=up}
+craftingtableiv:craftingtableiv,2,{facing=north}
+craftingtableiv:craftingtableiv,3,{facing=south}
+craftingtableiv:craftingtableiv,4,{facing=west}
+craftingtableiv:craftingtableiv,5,{facing=east}
+debark:debarked_log_minecraft_log2,8,"{axis=x, variant=2}"
+debark:debarked_log_minecraft_log2,9,"{axis=y, variant=2}"
+debark:debarked_log_minecraft_log2,10,"{axis=z, variant=2}"
+debark:debarked_log_minecraft_log2,11,"{axis=none, variant=2}"
+debark:debarked_log_minecraft_log2,12,"{axis=x, variant=3}"
+debark:debarked_log_minecraft_log2,13,"{axis=y, variant=3}"
+debark:debarked_log_minecraft_log2,14,"{axis=z, variant=3}"
+debark:debarked_log_minecraft_log2,15,"{axis=none, variant=3}"
+enderstorage:ender_storage,0,{type=ender_chest}
+enderstorage:ender_storage,1,{type=ender_tank}
+extrabees:alveary,0,{machine_type=0}
+extrabees:alveary,1,{machine_type=1}
+extrabees:alveary,2,{machine_type=2}
+extrabees:alveary,3,{machine_type=3}
+extrabees:alveary,4,{machine_type=4}
+extrabees:alveary,5,{machine_type=5}
+extrabees:alveary,6,{machine_type=6}
+extrabees:alveary,7,{machine_type=7}
+extrabees:alveary,8,{machine_type=8}
+extrabees:alveary,9,{machine_type=9}
+extrabees:alveary,10,{machine_type=10}
+extrabees:alveary,11,{machine_type=11}
+extrabees:alveary,12,{machine_type=12}
+extrabees:alveary,13,{machine_type=13}
+extrabees:alveary,14,{machine_type=14}
+extrabees:alveary,15,{machine_type=15}
+extratrees:carpentry,0,{}
+extratrees:carpentrypanel,0,{}
+extratrees:leaves.default.fruit.0,0,"{check_decay=false, decayable=true, variant=orchardapple}"
+extratrees:leaves.default.fruit.0,1,"{check_decay=false, decayable=true, variant=sweetcrabapple}"
+extratrees:leaves.default.fruit.0,2,"{check_decay=false, decayable=true, variant=floweringcrabapple}"
+extratrees:leaves.default.fruit.0,3,"{check_decay=false, decayable=true, variant=prairiecrabapple}"
+extratrees:leaves.default.fruit.0,4,"{check_decay=false, decayable=false, variant=orchardapple}"
+extratrees:leaves.default.fruit.0,5,"{check_decay=false, decayable=false, variant=sweetcrabapple}"
+extratrees:leaves.default.fruit.0,6,"{check_decay=false, decayable=false, variant=floweringcrabapple}"
+extratrees:leaves.default.fruit.0,7,"{check_decay=false, decayable=false, variant=prairiecrabapple}"
+extratrees:leaves.default.fruit.0,8,"{check_decay=true, decayable=true, variant=orchardapple}"
+extratrees:leaves.default.fruit.0,9,"{check_decay=true, decayable=true, variant=sweetcrabapple}"
+extratrees:leaves.default.fruit.0,10,"{check_decay=true, decayable=true, variant=floweringcrabapple}"
+extratrees:leaves.default.fruit.0,11,"{check_decay=true, decayable=true, variant=prairiecrabapple}"
+extratrees:leaves.default.fruit.0,12,"{check_decay=true, decayable=false, variant=orchardapple}"
+extratrees:leaves.default.fruit.0,13,"{check_decay=true, decayable=false, variant=sweetcrabapple}"
+extratrees:leaves.default.fruit.0,14,"{check_decay=true, decayable=false, variant=floweringcrabapple}"
+extratrees:leaves.default.fruit.0,15,"{check_decay=true, decayable=false, variant=prairiecrabapple}"
+extratrees:leaves.default.fruit.1,0,"{check_decay=false, decayable=true, variant=blackthorn}"
+extratrees:leaves.default.fruit.1,1,"{check_decay=false, decayable=true, variant=cherryplum}"
+extratrees:leaves.default.fruit.1,2,"{check_decay=false, decayable=true, variant=peach}"
+extratrees:leaves.default.fruit.1,3,"{check_decay=false, decayable=true, variant=nectarine}"
+extratrees:leaves.default.fruit.1,4,"{check_decay=false, decayable=false, variant=blackthorn}"
+extratrees:leaves.default.fruit.1,5,"{check_decay=false, decayable=false, variant=cherryplum}"
+extratrees:leaves.default.fruit.1,6,"{check_decay=false, decayable=false, variant=peach}"
+extratrees:leaves.default.fruit.1,7,"{check_decay=false, decayable=false, variant=nectarine}"
+extratrees:leaves.default.fruit.1,8,"{check_decay=true, decayable=true, variant=blackthorn}"
+extratrees:leaves.default.fruit.1,9,"{check_decay=true, decayable=true, variant=cherryplum}"
+extratrees:leaves.default.fruit.1,10,"{check_decay=true, decayable=true, variant=peach}"
+extratrees:leaves.default.fruit.1,11,"{check_decay=true, decayable=true, variant=nectarine}"
+extratrees:leaves.default.fruit.1,12,"{check_decay=true, decayable=false, variant=blackthorn}"
+extratrees:leaves.default.fruit.1,13,"{check_decay=true, decayable=false, variant=cherryplum}"
+extratrees:leaves.default.fruit.1,14,"{check_decay=true, decayable=false, variant=peach}"
+extratrees:leaves.default.fruit.1,15,"{check_decay=true, decayable=false, variant=nectarine}"
+extratrees:leaves.default.fruit.13,0,"{check_decay=false, decayable=true, variant=allspice}"
+extratrees:leaves.default.fruit.13,1,"{check_decay=false, decayable=true, variant=chilli}"
+extratrees:leaves.default.fruit.13,2,"{check_decay=false, decayable=true, variant=staranise}"
+extratrees:leaves.default.fruit.13,3,"{check_decay=false, decayable=true, variant=mango}"
+extratrees:leaves.default.fruit.13,4,"{check_decay=false, decayable=false, variant=allspice}"
+extratrees:leaves.default.fruit.13,5,"{check_decay=false, decayable=false, variant=chilli}"
+extratrees:leaves.default.fruit.13,6,"{check_decay=false, decayable=false, variant=staranise}"
+extratrees:leaves.default.fruit.13,7,"{check_decay=false, decayable=false, variant=mango}"
+extratrees:leaves.default.fruit.13,8,"{check_decay=true, decayable=true, variant=allspice}"
+extratrees:leaves.default.fruit.13,9,"{check_decay=true, decayable=true, variant=chilli}"
+extratrees:leaves.default.fruit.13,10,"{check_decay=true, decayable=true, variant=staranise}"
+extratrees:leaves.default.fruit.13,11,"{check_decay=true, decayable=true, variant=mango}"
+extratrees:leaves.default.fruit.13,12,"{check_decay=true, decayable=false, variant=allspice}"
+extratrees:leaves.default.fruit.13,13,"{check_decay=true, decayable=false, variant=chilli}"
+extratrees:leaves.default.fruit.13,14,"{check_decay=true, decayable=false, variant=staranise}"
+extratrees:leaves.default.fruit.13,15,"{check_decay=true, decayable=false, variant=mango}"
+extratrees:leaves.default.fruit.14,0,"{check_decay=false, decayable=true, variant=starfruit}"
+extratrees:leaves.default.fruit.14,1,"{check_decay=false, decayable=true, variant=candlenut}"
+extratrees:leaves.default.fruit.14,2,"{check_decay=false, decayable=true, variant=dwarfhazel}"
+extratrees:leaves.default.fruit.14,12,"{check_decay=true, decayable=false, variant=starfruit}"
+extratrees:leaves.default.fruit.14,13,"{check_decay=true, decayable=false, variant=candlenut}"
+extratrees:leaves.default.fruit.14,14,"{check_decay=true, decayable=false, variant=dwarfhazel}"
+extratrees:leaves.default.fruit.3,0,"{check_decay=false, decayable=true, variant=blackcherry}"
+extratrees:leaves.default.fruit.3,1,"{check_decay=false, decayable=true, variant=orange}"
+extratrees:leaves.default.fruit.3,2,"{check_decay=false, decayable=true, variant=manderin}"
+extratrees:leaves.default.fruit.3,3,"{check_decay=false, decayable=true, variant=satsuma}"
+extratrees:leaves.default.fruit.3,4,"{check_decay=false, decayable=false, variant=blackcherry}"
+extratrees:leaves.default.fruit.3,5,"{check_decay=false, decayable=false, variant=orange}"
+extratrees:leaves.default.fruit.3,6,"{check_decay=false, decayable=false, variant=manderin}"
+extratrees:leaves.default.fruit.3,7,"{check_decay=false, decayable=false, variant=satsuma}"
+extratrees:leaves.default.fruit.3,8,"{check_decay=true, decayable=true, variant=blackcherry}"
+extratrees:leaves.default.fruit.3,9,"{check_decay=true, decayable=true, variant=orange}"
+extratrees:leaves.default.fruit.3,10,"{check_decay=true, decayable=true, variant=manderin}"
+extratrees:leaves.default.fruit.3,11,"{check_decay=true, decayable=true, variant=satsuma}"
+extratrees:leaves.default.fruit.3,12,"{check_decay=true, decayable=false, variant=blackcherry}"
+extratrees:leaves.default.fruit.3,13,"{check_decay=true, decayable=false, variant=orange}"
+extratrees:leaves.default.fruit.3,14,"{check_decay=true, decayable=false, variant=manderin}"
+extratrees:leaves.default.fruit.3,15,"{check_decay=true, decayable=false, variant=satsuma}"
+extratrees:leaves.default.fruit.4,0,"{check_decay=false, decayable=true, variant=tangerine}"
+extratrees:leaves.default.fruit.4,1,"{check_decay=false, decayable=true, variant=lime}"
+extratrees:leaves.default.fruit.4,2,"{check_decay=false, decayable=true, variant=keylime}"
+extratrees:leaves.default.fruit.4,3,"{check_decay=false, decayable=true, variant=fingerlime}"
+extratrees:leaves.default.fruit.4,4,"{check_decay=false, decayable=false, variant=tangerine}"
+extratrees:leaves.default.fruit.4,5,"{check_decay=false, decayable=false, variant=lime}"
+extratrees:leaves.default.fruit.4,6,"{check_decay=false, decayable=false, variant=keylime}"
+extratrees:leaves.default.fruit.4,7,"{check_decay=false, decayable=false, variant=fingerlime}"
+extratrees:leaves.default.fruit.4,8,"{check_decay=true, decayable=true, variant=tangerine}"
+extratrees:leaves.default.fruit.4,9,"{check_decay=true, decayable=true, variant=lime}"
+extratrees:leaves.default.fruit.4,10,"{check_decay=true, decayable=true, variant=keylime}"
+extratrees:leaves.default.fruit.4,11,"{check_decay=true, decayable=true, variant=fingerlime}"
+extratrees:leaves.default.fruit.4,12,"{check_decay=true, decayable=false, variant=tangerine}"
+extratrees:leaves.default.fruit.4,13,"{check_decay=true, decayable=false, variant=lime}"
+extratrees:leaves.default.fruit.4,14,"{check_decay=true, decayable=false, variant=keylime}"
+extratrees:leaves.default.fruit.4,15,"{check_decay=true, decayable=false, variant=fingerlime}"
+extratrees:leaves.default.fruit.5,0,"{check_decay=false, decayable=true, variant=pomelo}"
+extratrees:leaves.default.fruit.5,1,"{check_decay=false, decayable=true, variant=grapefruit}"
+extratrees:leaves.default.fruit.5,2,"{check_decay=false, decayable=true, variant=kumquat}"
+extratrees:leaves.default.fruit.5,3,"{check_decay=false, decayable=true, variant=citron}"
+extratrees:leaves.default.fruit.5,4,"{check_decay=false, decayable=false, variant=pomelo}"
+extratrees:leaves.default.fruit.5,5,"{check_decay=false, decayable=false, variant=grapefruit}"
+extratrees:leaves.default.fruit.5,6,"{check_decay=false, decayable=false, variant=kumquat}"
+extratrees:leaves.default.fruit.5,7,"{check_decay=false, decayable=false, variant=citron}"
+extratrees:leaves.default.fruit.5,8,"{check_decay=true, decayable=true, variant=pomelo}"
+extratrees:leaves.default.fruit.5,9,"{check_decay=true, decayable=true, variant=grapefruit}"
+extratrees:leaves.default.fruit.5,10,"{check_decay=true, decayable=true, variant=kumquat}"
+extratrees:leaves.default.fruit.5,11,"{check_decay=true, decayable=true, variant=citron}"
+extratrees:leaves.default.fruit.5,12,"{check_decay=true, decayable=false, variant=pomelo}"
+extratrees:leaves.default.fruit.5,13,"{check_decay=true, decayable=false, variant=grapefruit}"
+extratrees:leaves.default.fruit.5,14,"{check_decay=true, decayable=false, variant=kumquat}"
+extratrees:leaves.default.fruit.5,15,"{check_decay=true, decayable=false, variant=citron}"
+extratrees:leaves.default.fruit.6,0,"{check_decay=false, decayable=true, variant=buddhahand}"
+extratrees:leaves.default.fruit.6,1,"{check_decay=false, decayable=true, variant=butternut}"
+extratrees:leaves.default.fruit.6,2,"{check_decay=false, decayable=true, variant=beech}"
+extratrees:leaves.default.fruit.6,3,"{check_decay=false, decayable=true, variant=copperbeech}"
+extratrees:leaves.default.fruit.6,4,"{check_decay=false, decayable=false, variant=buddhahand}"
+extratrees:leaves.default.fruit.6,5,"{check_decay=false, decayable=false, variant=butternut}"
+extratrees:leaves.default.fruit.6,6,"{check_decay=false, decayable=false, variant=beech}"
+extratrees:leaves.default.fruit.6,7,"{check_decay=false, decayable=false, variant=copperbeech}"
+extratrees:leaves.default.fruit.6,8,"{check_decay=true, decayable=true, variant=buddhahand}"
+extratrees:leaves.default.fruit.6,9,"{check_decay=true, decayable=true, variant=butternut}"
+extratrees:leaves.default.fruit.6,10,"{check_decay=true, decayable=true, variant=beech}"
+extratrees:leaves.default.fruit.6,11,"{check_decay=true, decayable=true, variant=copperbeech}"
+extratrees:leaves.default.fruit.6,12,"{check_decay=true, decayable=false, variant=buddhahand}"
+extratrees:leaves.default.fruit.6,13,"{check_decay=true, decayable=false, variant=butternut}"
+extratrees:leaves.default.fruit.6,14,"{check_decay=true, decayable=false, variant=beech}"
+extratrees:leaves.default.fruit.6,15,"{check_decay=true, decayable=false, variant=copperbeech}"
+extratrees:leaves.default.fruit.7,0,"{check_decay=false, decayable=true, variant=hazel}"
+extratrees:leaves.default.fruit.7,1,"{check_decay=false, decayable=true, variant=sycamore}"
+extratrees:leaves.default.fruit.7,2,"{check_decay=false, decayable=true, variant=pecan}"
+extratrees:leaves.default.fruit.7,3,"{check_decay=false, decayable=true, variant=elder}"
+extratrees:leaves.default.fruit.7,4,"{check_decay=false, decayable=false, variant=hazel}"
+extratrees:leaves.default.fruit.7,5,"{check_decay=false, decayable=false, variant=sycamore}"
+extratrees:leaves.default.fruit.7,6,"{check_decay=false, decayable=false, variant=pecan}"
+extratrees:leaves.default.fruit.7,7,"{check_decay=false, decayable=false, variant=elder}"
+extratrees:leaves.default.fruit.7,8,"{check_decay=true, decayable=true, variant=hazel}"
+extratrees:leaves.default.fruit.7,9,"{check_decay=true, decayable=true, variant=sycamore}"
+extratrees:leaves.default.fruit.7,10,"{check_decay=true, decayable=true, variant=pecan}"
+extratrees:leaves.default.fruit.7,11,"{check_decay=true, decayable=true, variant=elder}"
+extratrees:leaves.default.fruit.7,12,"{check_decay=true, decayable=false, variant=hazel}"
+extratrees:leaves.default.fruit.7,13,"{check_decay=true, decayable=false, variant=sycamore}"
+extratrees:leaves.default.fruit.7,14,"{check_decay=true, decayable=false, variant=pecan}"
+extratrees:leaves.default.fruit.7,15,"{check_decay=true, decayable=false, variant=elder}"
+extratrees:leaves.default.fruit.8,0,"{check_decay=false, decayable=true, variant=acornoak}"
+extratrees:leaves.default.fruit.8,1,"{check_decay=false, decayable=true, variant=olive}"
+extratrees:leaves.default.fruit.8,2,"{check_decay=false, decayable=true, variant=pear}"
+extratrees:leaves.default.fruit.8,3,"{check_decay=false, decayable=true, variant=osangeorange}"
+extratrees:leaves.default.fruit.8,4,"{check_decay=false, decayable=false, variant=acornoak}"
+extratrees:leaves.default.fruit.8,5,"{check_decay=false, decayable=false, variant=olive}"
+extratrees:leaves.default.fruit.8,6,"{check_decay=false, decayable=false, variant=pear}"
+extratrees:leaves.default.fruit.8,7,"{check_decay=false, decayable=false, variant=osangeorange}"
+extratrees:leaves.default.fruit.8,8,"{check_decay=true, decayable=true, variant=acornoak}"
+extratrees:leaves.default.fruit.8,9,"{check_decay=true, decayable=true, variant=olive}"
+extratrees:leaves.default.fruit.8,10,"{check_decay=true, decayable=true, variant=pear}"
+extratrees:leaves.default.fruit.8,11,"{check_decay=true, decayable=true, variant=osangeorange}"
+extratrees:leaves.default.fruit.8,12,"{check_decay=true, decayable=false, variant=acornoak}"
+extratrees:leaves.default.fruit.8,13,"{check_decay=true, decayable=false, variant=olive}"
+extratrees:leaves.default.fruit.8,14,"{check_decay=true, decayable=false, variant=pear}"
+extratrees:leaves.default.fruit.8,15,"{check_decay=true, decayable=false, variant=osangeorange}"
+extratrees:leaves.default.fruit.9,0,"{check_decay=false, decayable=true, variant=gingko}"
+extratrees:leaves.default.fruit.9,1,"{check_decay=false, decayable=true, variant=brazilnut}"
+extratrees:leaves.default.fruit.9,2,"{check_decay=false, decayable=true, variant=clove}"
+extratrees:leaves.default.fruit.9,3,"{check_decay=false, decayable=true, variant=coffee}"
+extratrees:leaves.default.fruit.9,4,"{check_decay=false, decayable=false, variant=gingko}"
+extratrees:leaves.default.fruit.9,5,"{check_decay=false, decayable=false, variant=brazilnut}"
+extratrees:leaves.default.fruit.9,6,"{check_decay=false, decayable=false, variant=clove}"
+extratrees:leaves.default.fruit.9,7,"{check_decay=false, decayable=false, variant=coffee}"
+extratrees:leaves.default.fruit.9,8,"{check_decay=true, decayable=true, variant=gingko}"
+extratrees:leaves.default.fruit.9,9,"{check_decay=true, decayable=true, variant=brazilnut}"
+extratrees:leaves.default.fruit.9,10,"{check_decay=true, decayable=true, variant=clove}"
+extratrees:leaves.default.fruit.9,11,"{check_decay=true, decayable=true, variant=coffee}"
+extratrees:leaves.default.fruit.9,12,"{check_decay=true, decayable=false, variant=gingko}"
+extratrees:leaves.default.fruit.9,13,"{check_decay=true, decayable=false, variant=brazilnut}"
+extratrees:leaves.default.fruit.9,14,"{check_decay=true, decayable=false, variant=clove}"
+extratrees:leaves.default.fruit.9,15,"{check_decay=true, decayable=false, variant=coffee}"
+extratrees:machine,0,{machine_type=0}
+extratrees:machine,1,{machine_type=1}
+extratrees:machine,2,{machine_type=2}
+extratrees:machine,3,{machine_type=3}
+extratrees:machine,4,{machine_type=4}
+extratrees:machine,5,{machine_type=5}
+extratrees:machine,6,{machine_type=6}
+extratrees:machine,7,{machine_type=7}
+extratrees:machine,8,{machine_type=8}
+extratrees:machine,9,{machine_type=9}
+extratrees:machine,10,{machine_type=10}
+extratrees:machine,11,{machine_type=11}
+extratrees:machine,12,{machine_type=12}
+extratrees:machine,13,{machine_type=13}
+extratrees:machine,14,{machine_type=14}
+extratrees:machine,15,{machine_type=15}
+extratrees:multifence,0,"{east=false, north=false, south=false, west=false}"
+extratrees:shrub_log,1,"{east=false, fireproof=true, north=false, south=false, west=false}"
+extratrees:stainedglass,0,{}
+fairylights:fastener,0,"{facing=down, triggered=false}"
+fairylights:fastener,1,"{facing=up, triggered=false}"
+fairylights:fastener,2,"{facing=north, triggered=false}"
+fairylights:fastener,3,"{facing=south, triggered=false}"
+fairylights:fastener,4,"{facing=west, triggered=false}"
+fairylights:fastener,5,"{facing=east, triggered=false}"
+fairylights:fastener,8,"{facing=down, triggered=true}"
+fairylights:fastener,9,"{facing=up, triggered=true}"
+fairylights:fastener,10,"{facing=north, triggered=true}"
+fairylights:fastener,11,"{facing=south, triggered=true}"
+fairylights:fastener,12,"{facing=west, triggered=true}"
+fairylights:fastener,13,"{facing=east, triggered=true}"
+fluxcables:cable_hv,0,{}
+fluxcables:cable_lv,0,{}
+fluxcables:cable_mv,0,{}
+forestry:alveary.fan,0,{state=off}
+forestry:alveary.heater,0,{state=off}
+forestry:alveary.hygro,0,{}
+forestry:alveary.plain,0,{type=normal}
+forestry:alveary.sieve,0,{}
+forestry:alveary.stabiliser,0,{}
+forestry:alveary.swarmer,0,{state=off}
+forestry:analyzer,0,{facing=down}
+forestry:analyzer,1,{facing=up}
+forestry:analyzer,2,{facing=north}
+forestry:analyzer,3,{facing=south}
+forestry:analyzer,4,{facing=west}
+forestry:analyzer,5,{facing=east}
+forestry:apiary,0,{facing=down}
+forestry:apiary,1,{facing=up}
+forestry:apiary,2,{facing=north}
+forestry:apiary,3,{facing=south}
+forestry:apiary,4,{facing=west}
+forestry:apiary,5,{facing=east}
+forestry:ash_block_0,0,{amount=0}
+forestry:ash_block_0,1,{amount=1}
+forestry:ash_block_0,2,{amount=2}
+forestry:ash_block_0,3,{amount=3}
+forestry:ash_block_0,4,{amount=4}
+forestry:ash_block_0,5,{amount=5}
+forestry:ash_block_0,6,{amount=6}
+forestry:ash_block_0,7,{amount=7}
+forestry:ash_block_0,8,{amount=8}
+forestry:ash_block_0,9,{amount=9}
+forestry:ash_block_0,10,{amount=10}
+forestry:ash_block_0,11,{amount=11}
+forestry:ash_block_0,12,{amount=12}
+forestry:ash_block_0,13,{amount=13}
+forestry:ash_block_0,14,{amount=14}
+forestry:ash_block_0,15,{amount=15}
+forestry:ash_block_1,0,{amount=0}
+forestry:ash_block_1,1,{amount=1}
+forestry:ash_block_1,2,{amount=2}
+forestry:ash_block_1,3,{amount=3}
+forestry:ash_block_1,4,{amount=4}
+forestry:ash_block_1,5,{amount=5}
+forestry:ash_block_1,6,{amount=6}
+forestry:ash_block_1,7,{amount=7}
+forestry:ash_block_1,8,{amount=8}
+forestry:ash_block_1,9,{amount=9}
+forestry:ash_block_1,10,{amount=10}
+forestry:ash_block_1,11,{amount=11}
+forestry:ash_block_1,12,{amount=12}
+forestry:ash_block_1,13,{amount=13}
+forestry:ash_block_1,14,{amount=14}
+forestry:ash_block_1,15,{amount=15}
+forestry:ash_block_2,0,{amount=0}
+forestry:ash_block_2,1,{amount=1}
+forestry:ash_block_2,2,{amount=2}
+forestry:ash_block_2,3,{amount=3}
+forestry:ash_block_2,4,{amount=4}
+forestry:ash_block_2,5,{amount=5}
+forestry:ash_block_2,6,{amount=6}
+forestry:ash_block_2,7,{amount=7}
+forestry:ash_block_2,8,{amount=8}
+forestry:ash_block_2,9,{amount=9}
+forestry:ash_block_2,10,{amount=10}
+forestry:ash_block_2,11,{amount=11}
+forestry:ash_block_2,12,{amount=12}
+forestry:ash_block_2,13,{amount=13}
+forestry:ash_block_2,14,{amount=14}
+forestry:ash_block_2,15,{amount=15}
+forestry:ash_block_3,0,{amount=0}
+forestry:ash_block_3,1,{amount=1}
+forestry:ash_block_3,2,{amount=2}
+forestry:ash_block_3,3,{amount=3}
+forestry:ash_block_3,4,{amount=4}
+forestry:ash_block_3,5,{amount=5}
+forestry:ash_block_3,6,{amount=6}
+forestry:ash_block_3,7,{amount=7}
+forestry:ash_block_3,8,{amount=8}
+forestry:ash_block_3,9,{amount=9}
+forestry:ash_block_3,10,{amount=10}
+forestry:ash_block_3,11,{amount=11}
+forestry:ash_block_3,12,{amount=12}
+forestry:ash_block_3,13,{amount=13}
+forestry:ash_block_3,14,{amount=14}
+forestry:ash_block_3,15,{amount=15}
+forestry:bee_chest,0,{facing=down}
+forestry:bee_chest,1,{facing=up}
+forestry:bee_chest,2,{facing=north}
+forestry:bee_chest,3,{facing=south}
+forestry:bee_chest,4,{facing=west}
+forestry:bee_chest,5,{facing=east}
+forestry:bee_combs_0,0,{type=honey}
+forestry:bee_combs_0,1,{type=cocoa}
+forestry:bee_combs_0,2,{type=simmering}
+forestry:bee_combs_0,3,{type=stringy}
+forestry:bee_combs_0,4,{type=frozen}
+forestry:bee_combs_0,5,{type=dripping}
+forestry:bee_combs_0,6,{type=silky}
+forestry:bee_combs_0,7,{type=parched}
+forestry:bee_combs_0,8,{type=mysterious}
+forestry:bee_combs_0,9,{type=irradiated}
+forestry:bee_combs_0,10,{type=powdery}
+forestry:bee_combs_0,11,{type=reddened}
+forestry:bee_combs_0,12,{type=darkened}
+forestry:bee_combs_0,13,{type=omega}
+forestry:bee_combs_0,14,{type=wheaten}
+forestry:bee_combs_0,15,{type=mossy}
+forestry:bee_combs_1,0,{type=mellow}
+forestry:bee_house,0,{facing=down}
+forestry:bee_house,1,{facing=up}
+forestry:bee_house,2,{facing=north}
+forestry:bee_house,3,{facing=south}
+forestry:bee_house,4,{facing=west}
+forestry:bee_house,5,{facing=east}
+forestry:bottler,0,{facing=down}
+forestry:bottler,1,{facing=up}
+forestry:bottler,2,{facing=north}
+forestry:bottler,3,{facing=south}
+forestry:bottler,4,{facing=west}
+forestry:bottler,5,{facing=east}
+forestry:butterfly_chest,0,{facing=down}
+forestry:butterfly_chest,1,{facing=up}
+forestry:butterfly_chest,2,{facing=north}
+forestry:butterfly_chest,3,{facing=south}
+forestry:butterfly_chest,4,{facing=west}
+forestry:butterfly_chest,5,{facing=east}
+forestry:candle,1,"{facing=east, state=off}"
+forestry:candle,2,"{facing=west, state=off}"
+forestry:candle,3,"{facing=south, state=off}"
+forestry:candle,4,"{facing=north, state=off}"
+forestry:candle,5,"{facing=up, state=off}"
+forestry:carpenter,0,{facing=down}
+forestry:carpenter,1,{facing=up}
+forestry:carpenter,2,{facing=north}
+forestry:carpenter,3,{facing=south}
+forestry:carpenter,4,{facing=west}
+forestry:carpenter,5,{facing=east}
+forestry:centrifuge,0,{facing=down}
+forestry:centrifuge,1,{facing=up}
+forestry:centrifuge,2,{facing=north}
+forestry:centrifuge,3,{facing=south}
+forestry:centrifuge,4,{facing=west}
+forestry:centrifuge,5,{facing=east}
+forestry:cocoon,0,"{age=0, cocoon=default}"
+forestry:cocoon.solid,0,"{age=0, cocoon=default}"
+forestry:database,0,{facing=down}
+forestry:database,1,{facing=up}
+forestry:database,2,{facing=north}
+forestry:database,3,{facing=south}
+forestry:database,4,{facing=west}
+forestry:database,5,{facing=east}
+forestry:engine_biogas,0,{facing=down}
+forestry:engine_biogas,1,{facing=up}
+forestry:engine_biogas,2,{facing=north}
+forestry:engine_biogas,3,{facing=south}
+forestry:engine_biogas,4,{facing=west}
+forestry:engine_biogas,5,{facing=east}
+forestry:engine_clockwork,0,{facing=down}
+forestry:engine_clockwork,1,{facing=up}
+forestry:engine_clockwork,2,{facing=north}
+forestry:engine_clockwork,3,{facing=south}
+forestry:engine_clockwork,4,{facing=west}
+forestry:engine_clockwork,5,{facing=east}
+forestry:engine_electrical,0,{facing=down}
+forestry:engine_electrical,1,{facing=up}
+forestry:engine_electrical,2,{facing=north}
+forestry:engine_electrical,3,{facing=south}
+forestry:engine_electrical,4,{facing=west}
+forestry:engine_electrical,5,{facing=east}
+forestry:engine_generator,0,{facing=down}
+forestry:engine_generator,1,{facing=up}
+forestry:engine_generator,2,{facing=north}
+forestry:engine_generator,3,{facing=south}
+forestry:engine_generator,4,{facing=west}
+forestry:engine_generator,5,{facing=east}
+forestry:engine_peat,0,{facing=down}
+forestry:engine_peat,1,{facing=up}
+forestry:engine_peat,2,{facing=north}
+forestry:engine_peat,3,{facing=south}
+forestry:engine_peat,4,{facing=west}
+forestry:engine_peat,5,{facing=east}
+forestry:escritoire,0,{facing=down}
+forestry:escritoire,1,{facing=up}
+forestry:escritoire,2,{facing=north}
+forestry:escritoire,3,{facing=south}
+forestry:escritoire,4,{facing=west}
+forestry:escritoire,5,{facing=east}
+forestry:fabricator,0,{facing=down}
+forestry:fabricator,1,{facing=up}
+forestry:fabricator,2,{facing=north}
+forestry:fabricator,3,{facing=south}
+forestry:fabricator,4,{facing=west}
+forestry:fabricator,5,{facing=east}
+forestry:fermenter,0,{facing=down}
+forestry:fermenter,1,{facing=up}
+forestry:fermenter,2,{facing=north}
+forestry:fermenter,3,{facing=south}
+forestry:fermenter,4,{facing=west}
+forestry:fermenter,5,{facing=east}
+forestry:ffarm,0,{meta=plain}
+forestry:ffarm,1,{meta=band}
+forestry:ffarm,2,{meta=gearbox}
+forestry:ffarm,3,{meta=hatch}
+forestry:ffarm,4,{meta=valve}
+forestry:ffarm,5,{meta=control}
+forestry:habitat_former,0,{facing=down}
+forestry:habitat_former,1,{facing=up}
+forestry:habitat_former,2,{facing=north}
+forestry:habitat_former,3,{facing=south}
+forestry:habitat_former,4,{facing=west}
+forestry:habitat_former,5,{facing=east}
+forestry:leaves,0,"{check_decay=false, decayable=true}"
+forestry:leaves,4,"{check_decay=false, decayable=false}"
+forestry:leaves,8,"{check_decay=true, decayable=true}"
+forestry:leaves,12,"{check_decay=true, decayable=false}"
+forestry:leaves.default.fruit.0,0,"{check_decay=false, decayable=true, variant=oak}"
+forestry:leaves.default.fruit.0,1,"{check_decay=false, decayable=true, variant=walnut}"
+forestry:leaves.default.fruit.0,2,"{check_decay=false, decayable=true, variant=chestnut}"
+forestry:leaves.default.fruit.0,3,"{check_decay=false, decayable=true, variant=cherry}"
+forestry:leaves.default.fruit.0,4,"{check_decay=false, decayable=false, variant=oak}"
+forestry:leaves.default.fruit.0,5,"{check_decay=false, decayable=false, variant=walnut}"
+forestry:leaves.default.fruit.0,6,"{check_decay=false, decayable=false, variant=chestnut}"
+forestry:leaves.default.fruit.0,7,"{check_decay=false, decayable=false, variant=cherry}"
+forestry:leaves.default.fruit.0,8,"{check_decay=true, decayable=true, variant=oak}"
+forestry:leaves.default.fruit.0,9,"{check_decay=true, decayable=true, variant=walnut}"
+forestry:leaves.default.fruit.0,10,"{check_decay=true, decayable=true, variant=chestnut}"
+forestry:leaves.default.fruit.0,11,"{check_decay=true, decayable=true, variant=cherry}"
+forestry:leaves.default.fruit.0,12,"{check_decay=true, decayable=false, variant=oak}"
+forestry:leaves.default.fruit.0,13,"{check_decay=true, decayable=false, variant=walnut}"
+forestry:leaves.default.fruit.0,14,"{check_decay=true, decayable=false, variant=chestnut}"
+forestry:leaves.default.fruit.0,15,"{check_decay=true, decayable=false, variant=cherry}"
+forestry:leaves.default.fruit.1,0,"{check_decay=false, decayable=true, variant=lemon}"
+forestry:leaves.default.fruit.1,1,"{check_decay=false, decayable=true, variant=plum}"
+forestry:leaves.default.fruit.1,4,"{check_decay=false, decayable=false, variant=lemon}"
+forestry:leaves.default.fruit.1,5,"{check_decay=false, decayable=false, variant=plum}"
+forestry:leaves.default.fruit.1,8,"{check_decay=true, decayable=true, variant=lemon}"
+forestry:leaves.default.fruit.1,9,"{check_decay=true, decayable=true, variant=plum}"
+forestry:leaves.default.fruit.1,12,"{check_decay=true, decayable=false, variant=lemon}"
+forestry:leaves.default.fruit.1,13,"{check_decay=true, decayable=false, variant=plum}"
+forestry:mailbox,0,{facing=down}
+forestry:mailbox,1,{facing=up}
+forestry:mailbox,2,{facing=north}
+forestry:mailbox,3,{facing=south}
+forestry:mailbox,4,{facing=west}
+forestry:mailbox,5,{facing=east}
+forestry:moistener,0,{facing=down}
+forestry:moistener,1,{facing=up}
+forestry:moistener,2,{facing=north}
+forestry:moistener,3,{facing=south}
+forestry:moistener,4,{facing=west}
+forestry:moistener,5,{facing=east}
+forestry:pods.banana,0,"{age=0, facing=south}"
+forestry:pods.banana,1,"{age=0, facing=west}"
+forestry:pods.banana,2,"{age=0, facing=north}"
+forestry:pods.banana,3,"{age=0, facing=east}"
+forestry:pods.banana,4,"{age=1, facing=south}"
+forestry:pods.banana,5,"{age=1, facing=west}"
+forestry:pods.banana,6,"{age=1, facing=north}"
+forestry:pods.banana,7,"{age=1, facing=east}"
+forestry:pods.banana,8,"{age=2, facing=south}"
+forestry:pods.banana,9,"{age=2, facing=west}"
+forestry:pods.banana,10,"{age=2, facing=north}"
+forestry:pods.banana,11,"{age=2, facing=east}"
+forestry:pods.cocoa,0,"{age=0, facing=south}"
+forestry:pods.cocoa,1,"{age=0, facing=west}"
+forestry:pods.cocoa,2,"{age=0, facing=north}"
+forestry:pods.cocoa,3,"{age=0, facing=east}"
+forestry:pods.cocoa,4,"{age=1, facing=south}"
+forestry:pods.cocoa,5,"{age=1, facing=west}"
+forestry:pods.cocoa,6,"{age=1, facing=north}"
+forestry:pods.cocoa,7,"{age=1, facing=east}"
+forestry:pods.cocoa,8,"{age=2, facing=south}"
+forestry:pods.cocoa,9,"{age=2, facing=west}"
+forestry:pods.cocoa,10,"{age=2, facing=north}"
+forestry:pods.cocoa,11,"{age=2, facing=east}"
+forestry:pods.coconut,0,"{age=0, facing=south}"
+forestry:pods.coconut,1,"{age=0, facing=west}"
+forestry:pods.coconut,2,"{age=0, facing=north}"
+forestry:pods.coconut,3,"{age=0, facing=east}"
+forestry:pods.coconut,4,"{age=1, facing=south}"
+forestry:pods.coconut,5,"{age=1, facing=west}"
+forestry:pods.coconut,6,"{age=1, facing=north}"
+forestry:pods.coconut,7,"{age=1, facing=east}"
+forestry:pods.coconut,8,"{age=2, facing=south}"
+forestry:pods.coconut,9,"{age=2, facing=west}"
+forestry:pods.coconut,10,"{age=2, facing=north}"
+forestry:pods.coconut,11,"{age=2, facing=east}"
+forestry:pods.dates,0,"{age=0, facing=south}"
+forestry:pods.dates,1,"{age=0, facing=west}"
+forestry:pods.dates,2,"{age=0, facing=north}"
+forestry:pods.dates,3,"{age=0, facing=east}"
+forestry:pods.dates,4,"{age=1, facing=south}"
+forestry:pods.dates,5,"{age=1, facing=west}"
+forestry:pods.dates,6,"{age=1, facing=north}"
+forestry:pods.dates,7,"{age=1, facing=east}"
+forestry:pods.dates,8,"{age=2, facing=south}"
+forestry:pods.dates,9,"{age=2, facing=west}"
+forestry:pods.dates,10,"{age=2, facing=north}"
+forestry:pods.dates,11,"{age=2, facing=east}"
+forestry:pods.papaya,0,"{age=0, facing=south}"
+forestry:pods.papaya,1,"{age=0, facing=west}"
+forestry:pods.papaya,2,"{age=0, facing=north}"
+forestry:pods.papaya,3,"{age=0, facing=east}"
+forestry:pods.papaya,4,"{age=1, facing=south}"
+forestry:pods.papaya,5,"{age=1, facing=west}"
+forestry:pods.papaya,6,"{age=1, facing=north}"
+forestry:pods.papaya,7,"{age=1, facing=east}"
+forestry:pods.papaya,8,"{age=2, facing=south}"
+forestry:pods.papaya,9,"{age=2, facing=west}"
+forestry:pods.papaya,10,"{age=2, facing=north}"
+forestry:pods.papaya,11,"{age=2, facing=east}"
+forestry:pods.plantain,0,"{age=0, facing=south}"
+forestry:pods.plantain,1,"{age=0, facing=west}"
+forestry:pods.plantain,2,"{age=0, facing=north}"
+forestry:pods.plantain,3,"{age=0, facing=east}"
+forestry:pods.plantain,4,"{age=1, facing=south}"
+forestry:pods.plantain,5,"{age=1, facing=west}"
+forestry:pods.plantain,6,"{age=1, facing=north}"
+forestry:pods.plantain,7,"{age=1, facing=east}"
+forestry:pods.plantain,8,"{age=2, facing=south}"
+forestry:pods.plantain,9,"{age=2, facing=west}"
+forestry:pods.plantain,10,"{age=2, facing=north}"
+forestry:pods.plantain,11,"{age=2, facing=east}"
+forestry:pods.red_banana,0,"{age=0, facing=south}"
+forestry:pods.red_banana,1,"{age=0, facing=west}"
+forestry:pods.red_banana,2,"{age=0, facing=north}"
+forestry:pods.red_banana,3,"{age=0, facing=east}"
+forestry:pods.red_banana,4,"{age=1, facing=south}"
+forestry:pods.red_banana,5,"{age=1, facing=west}"
+forestry:pods.red_banana,6,"{age=1, facing=north}"
+forestry:pods.red_banana,7,"{age=1, facing=east}"
+forestry:pods.red_banana,8,"{age=2, facing=south}"
+forestry:pods.red_banana,9,"{age=2, facing=west}"
+forestry:pods.red_banana,10,"{age=2, facing=north}"
+forestry:pods.red_banana,11,"{age=2, facing=east}"
+forestry:rainmaker,0,{facing=down}
+forestry:rainmaker,1,{facing=up}
+forestry:rainmaker,2,{facing=north}
+forestry:rainmaker,3,{facing=south}
+forestry:rainmaker,4,{facing=west}
+forestry:rainmaker,5,{facing=east}
+forestry:raintank,0,{facing=down}
+forestry:raintank,1,{facing=up}
+forestry:raintank,2,{facing=north}
+forestry:raintank,3,{facing=south}
+forestry:raintank,4,{facing=west}
+forestry:raintank,5,{facing=east}
+forestry:sapling_ge,0,{tree=oak}
+forestry:squeezer,0,{facing=down}
+forestry:squeezer,1,{facing=up}
+forestry:squeezer,2,{facing=north}
+forestry:squeezer,3,{facing=south}
+forestry:squeezer,4,{facing=west}
+forestry:squeezer,5,{facing=east}
+forestry:stamp_collector,0,{facing=down}
+forestry:stamp_collector,1,{facing=up}
+forestry:stamp_collector,2,{facing=north}
+forestry:stamp_collector,3,{facing=south}
+forestry:stamp_collector,4,{facing=west}
+forestry:stamp_collector,5,{facing=east}
+forestry:still,0,{facing=down}
+forestry:still,1,{facing=up}
+forestry:still,2,{facing=north}
+forestry:still,3,{facing=south}
+forestry:still,4,{facing=west}
+forestry:still,5,{facing=east}
+forestry:stump,1,{facing=east}
+forestry:stump,2,{facing=west}
+forestry:stump,3,{facing=south}
+forestry:stump,4,{facing=north}
+forestry:stump,5,{facing=up}
+forestry:trade_station,0,{facing=down}
+forestry:trade_station,1,{facing=up}
+forestry:trade_station,2,{facing=north}
+forestry:trade_station,3,{facing=south}
+forestry:trade_station,4,{facing=west}
+forestry:trade_station,5,{facing=east}
+forestry:tree_chest,0,{facing=down}
+forestry:tree_chest,1,{facing=up}
+forestry:tree_chest,2,{facing=north}
+forestry:tree_chest,3,{facing=south}
+forestry:tree_chest,4,{facing=west}
+forestry:tree_chest,5,{facing=east}
+forestry:worktable,0,{facing=down}
+forestry:worktable,1,{facing=up}
+forestry:worktable,2,{facing=north}
+forestry:worktable,3,{facing=south}
+forestry:worktable,4,{facing=west}
+forestry:worktable,5,{facing=east}
+forgemultipartcbe:multipart_block,0,{}
+galacticraftcore:basic_block_core,3,{basictype=deco_block_0}
+galacticraftcore:block_multi,0,"{rendertype=0, type=solar}"
+galacticraftcore:block_multi,1,"{rendertype=0, type=ss_base}"
+galacticraftcore:block_multi,2,"{rendertype=0, type=rocket_pad}"
+galacticraftcore:block_multi,3,"{rendertype=0, type=nasa_workbench}"
+galacticraftcore:block_multi,4,"{rendertype=0, type=solar_panel}"
+galacticraftcore:block_multi,5,"{rendertype=0, type=cryo_chamber}"
+galacticraftcore:block_multi,6,"{rendertype=0, type=buggy_pad}"
+galacticraftcore:block_multi,7,"{rendertype=0, type=miner_base}"
+galacticraftcore:block_multi,8,"{rendertype=0, type=dish_large}"
+galacticraftcore:block_multi,9,"{rendertype=0, type=laser_turret}"
+galacticraftcore:boss_spawner,0,{}
+galacticraftcore:compact_workbench,0,{facing=south}
+galacticraftcore:compact_workbench,1,{facing=west}
+galacticraftcore:compact_workbench,2,{facing=north}
+galacticraftcore:compact_workbench,3,{facing=east}
+galacticraftcore:platform,0,{type=none}
+galacticraftcore:platform,1,{type=sw}
+galacticraftcore:platform,2,{type=nw}
+galacticraftcore:platform,3,{type=se}
+galacticraftcore:platform,4,{type=ne}
+galacticraftcore:rocket_workbench,0,{}
+galacticraftcore:space_glass_clear,0,"{modeltype=standard, rot=0}"
+galacticraftcore:space_glass_clear_tin,0,"{modeltype=standard, rot=0}"
+galacticraftcore:space_glass_strong,0,"{modeltype=standard, rot=0}"
+galacticraftcore:space_glass_strong_tin,0,"{modeltype=standard, rot=0}"
+galacticraftcore:space_glass_vanilla,0,"{modeltype=standard, rot=0}"
+galacticraftcore:space_glass_vanilla_tin,0,"{modeltype=standard, rot=0}"
+galacticraftplanets:beam_receiver,0,{facing=down}
+galacticraftplanets:beam_receiver,1,{facing=up}
+galacticraftplanets:beam_receiver,2,{facing=north}
+galacticraftplanets:beam_receiver,3,{facing=south}
+galacticraftplanets:beam_receiver,4,{facing=west}
+galacticraftplanets:beam_receiver,5,{facing=east}
+galacticraftplanets:beam_reflector,0,{}
+galacticraftplanets:boss_spawner_mars,0,{}
+galacticraftplanets:boss_spawner_venus,0,{}
+galacticraftplanets:miner_base_full,0,{}
+galacticraftplanets:telepad_fake,0,"{connectable=false, top=false}"
+galacticraftplanets:telepad_fake,1,"{connectable=false, top=true}"
+galacticraftplanets:telepad_fake,2,"{connectable=true, top=false}"
+galacticraftplanets:telepad_fake,3,"{connectable=true, top=true}"
+galacticraftplanets:telepad_short,0,{}
+hammercore:diamond_bordered_cobblestone,0,{}
+hammercore:emerald_bordered_cobblestone,0,{}
+hammercore:gold_bordered_cobblestone,0,{}
+hammercore:iron_bordered_cobblestone,0,{}
+hammercore:lying_item,0,{}
+hammercore:multipart,0,{}
+hammercore:quartz_bordered_cobblestone,0,{}
+ic2:advcomparator,0,{}
+ic2:blockbarrel,0,"{facing=north, tabbed=false}"
+ic2:blockbarrel,1,"{facing=south, tabbed=true}"
+ic2:blockbarrel,2,"{facing=west, tabbed=true}"
+ic2:blockbarrel,3,"{facing=north, tabbed=true}"
+ic2:blockbarrel,4,"{facing=east, tabbed=true}"
+ic2:blockcable,0,"{active=false, foamed=0, insulation=0, metadata=0, wirecolor=blank}"
+ic2:blockcable,1,"{active=false, foamed=0, insulation=0, metadata=1, wirecolor=blank}"
+ic2:blockcable,2,"{active=false, foamed=0, insulation=0, metadata=2, wirecolor=blank}"
+ic2:blockcable,3,"{active=false, foamed=0, insulation=0, metadata=3, wirecolor=blank}"
+ic2:blockcable,4,"{active=false, foamed=0, insulation=0, metadata=4, wirecolor=blank}"
+ic2:blockcable,5,"{active=false, foamed=0, insulation=0, metadata=5, wirecolor=blank}"
+ic2:blockcable,6,"{active=false, foamed=0, insulation=0, metadata=6, wirecolor=blank}"
+ic2:blockcable,7,"{active=false, foamed=0, insulation=0, metadata=7, wirecolor=blank}"
+ic2:blockcable,8,"{active=false, foamed=0, insulation=0, metadata=8, wirecolor=blank}"
+ic2:blockcable,9,"{active=false, foamed=0, insulation=0, metadata=9, wirecolor=blank}"
+ic2:blockcable,10,"{active=false, foamed=0, insulation=0, metadata=10, wirecolor=blank}"
+ic2:blockcable,11,"{active=false, foamed=0, insulation=0, metadata=11, wirecolor=blank}"
+ic2:blockcable,12,"{active=false, foamed=0, insulation=0, metadata=12, wirecolor=blank}"
+ic2:blockcable,13,"{active=false, foamed=0, insulation=0, metadata=13, wirecolor=blank}"
+ic2:blockcable,14,"{active=false, foamed=0, insulation=0, metadata=14, wirecolor=blank}"
+ic2:blockcable,15,"{active=false, foamed=0, insulation=0, metadata=15, wirecolor=blank}"
+ic2:blockchambers,0,{steam=false}
+ic2:blockchambers,1,{steam=true}
+ic2:blockcompactedgenerator,9,"{active=false, facing=north, metadata=9}"
+ic2:blockcompactedgenerator,10,"{active=false, facing=north, metadata=10}"
+ic2:blockcompactedgenerator,11,"{active=false, facing=north, metadata=11}"
+ic2:blockcompactedgenerator,12,"{active=false, facing=north, metadata=12}"
+ic2:blockcompactedgenerator,13,"{active=false, facing=north, metadata=13}"
+ic2:blockcompactedgenerator,14,"{active=false, facing=north, metadata=14}"
+ic2:blockcompactedgenerator,15,"{active=false, facing=north, metadata=15}"
+ic2:blockcrop,0,{}
+ic2:blockdooralloy,0,"{facing=east, half=lower, hinge=left, open=false, powered=false}"
+ic2:blockdooralloy,1,"{facing=south, half=lower, hinge=left, open=false, powered=false}"
+ic2:blockdooralloy,2,"{facing=west, half=lower, hinge=left, open=false, powered=false}"
+ic2:blockdooralloy,3,"{facing=north, half=lower, hinge=left, open=false, powered=false}"
+ic2:blockdooralloy,4,"{facing=east, half=lower, hinge=left, open=true, powered=false}"
+ic2:blockdooralloy,5,"{facing=south, half=lower, hinge=left, open=true, powered=false}"
+ic2:blockdooralloy,6,"{facing=west, half=lower, hinge=left, open=true, powered=false}"
+ic2:blockdooralloy,7,"{facing=north, half=lower, hinge=left, open=true, powered=false}"
+ic2:blockdooralloy,8,"{facing=north, half=upper, hinge=left, open=false, powered=false}"
+ic2:blockdooralloy,9,"{facing=north, half=upper, hinge=right, open=false, powered=false}"
+ic2:blockdooralloy,10,"{facing=north, half=upper, hinge=left, open=false, powered=true}"
+ic2:blockdooralloy,11,"{facing=north, half=upper, hinge=right, open=false, powered=true}"
+ic2:blockelectric,0,"{active=false, chargelevel=0, facing=north, metadata=0}"
+ic2:blockelectric,1,"{active=false, chargelevel=0, facing=north, metadata=1}"
+ic2:blockelectric,2,"{active=false, chargelevel=0, facing=north, metadata=2}"
+ic2:blockelectric,3,"{active=false, chargelevel=0, facing=north, metadata=3}"
+ic2:blockelectric,4,"{active=false, chargelevel=0, facing=north, metadata=4}"
+ic2:blockelectric,5,"{active=false, chargelevel=0, facing=north, metadata=5}"
+ic2:blockelectric,6,"{active=false, chargelevel=0, facing=north, metadata=6}"
+ic2:blockelectric,7,"{active=false, chargelevel=0, facing=north, metadata=7}"
+ic2:blockelectric,8,"{active=false, chargelevel=0, facing=north, metadata=8}"
+ic2:blockelectric,9,"{active=false, chargelevel=0, facing=north, metadata=9}"
+ic2:blockelectric,10,"{active=false, chargelevel=0, facing=north, metadata=10}"
+ic2:blockelectric,11,"{active=false, chargelevel=0, facing=north, metadata=11}"
+ic2:blockelectric,12,"{active=false, chargelevel=0, facing=north, metadata=12}"
+ic2:blockelectric,13,"{active=false, chargelevel=0, facing=north, metadata=13}"
+ic2:blockelectric,14,"{active=false, chargelevel=0, facing=north, metadata=14}"
+ic2:blockelectric,15,"{active=false, chargelevel=0, facing=north, metadata=15}"
+ic2:blockexplosive,0,"{blocktype=0, facing=down}"
+ic2:blockexplosive,1,"{blocktype=1, facing=down}"
+ic2:blockexplosive,2,"{blocktype=2, facing=down}"
+ic2:blockexplosive,3,"{blocktype=2, facing=north}"
+ic2:blockexplosive,4,"{blocktype=2, facing=east}"
+ic2:blockexplosive,5,"{blocktype=2, facing=south}"
+ic2:blockexplosive,6,"{blocktype=2, facing=west}"
+ic2:blockexplosive,7,"{blocktype=3, facing=down}"
+ic2:blockexplosive,8,"{blocktype=3, facing=north}"
+ic2:blockexplosive,9,"{blocktype=3, facing=east}"
+ic2:blockexplosive,10,"{blocktype=3, facing=south}"
+ic2:blockexplosive,11,"{blocktype=3, facing=west}"
+ic2:blockfenceiron,0,"{charge=0, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,1,"{charge=1, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,2,"{charge=2, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,3,"{charge=3, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,4,"{charge=4, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,5,"{charge=5, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,6,"{charge=6, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,7,"{charge=7, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,8,"{charge=8, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,9,"{charge=9, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,10,"{charge=10, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,11,"{charge=11, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,12,"{charge=12, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,13,"{charge=13, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,14,"{charge=14, east=false, north=false, south=false, west=false}"
+ic2:blockfenceiron,15,"{charge=15, east=false, north=false, south=false, west=false}"
+ic2:blockfoam,0,{cable=0}
+ic2:blockfoam,1,{cable=1}
+ic2:blockfoam,2,{cable=2}
+ic2:blockgenerator,15,"{active=false, facing=north, metadata=15}"
+ic2:blockharz,0,{}
+ic2:blockironscaffold,0,{strength=0}
+ic2:blockironscaffold,1,{strength=1}
+ic2:blockironscaffold,2,{strength=2}
+ic2:blockironscaffold,3,{strength=3}
+ic2:blockironscaffold,4,{strength=4}
+ic2:blockironscaffold,5,{strength=5}
+ic2:blockironscaffold,6,{strength=6}
+ic2:blockironscaffold,7,{strength=7}
+ic2:blockironscaffold,8,{strength=8}
+ic2:blockironscaffold,9,{strength=9}
+ic2:blockironscaffold,10,{strength=10}
+ic2:blockironscaffold,11,{strength=11}
+ic2:blockironscaffold,12,{strength=12}
+ic2:blockironscaffold,13,{strength=13}
+ic2:blockironscaffold,14,{strength=14}
+ic2:blockironscaffold,15,{strength=15}
+ic2:blockluminator,0,"{active=false, big=false, side=north}"
+ic2:blockluminatormultipart,0,{}
+ic2:blockmachinehv,7,"{active=false, facing=north, metadata=7}"
+ic2:blockmachinehv,8,"{active=false, facing=north, metadata=8}"
+ic2:blockmachinehv,9,"{active=false, facing=north, metadata=9}"
+ic2:blockmachinehv,10,"{active=false, facing=north, metadata=10}"
+ic2:blockmachinehv,11,"{active=false, facing=north, metadata=11}"
+ic2:blockmachinehv,12,"{active=false, facing=north, metadata=12}"
+ic2:blockmachinehv,13,"{active=false, facing=north, metadata=13}"
+ic2:blockmachinehv,14,"{active=false, facing=north, metadata=14}"
+ic2:blockmachinehv,15,"{active=false, facing=north, metadata=15}"
+ic2:blockmachinelv2,8,"{active=false, facing=north, metadata=8}"
+ic2:blockmachinelv2,9,"{active=false, facing=north, metadata=9}"
+ic2:blockmachinelv2,10,"{active=false, facing=north, metadata=10}"
+ic2:blockmachinelv2,11,"{active=false, facing=north, metadata=11}"
+ic2:blockmachinelv2,12,"{active=false, facing=north, metadata=12}"
+ic2:blockmachinelv2,13,"{active=false, facing=north, metadata=13}"
+ic2:blockmachinelv2,14,"{active=false, facing=north, metadata=14}"
+ic2:blockmachinelv2,15,"{active=false, facing=north, metadata=15}"
+ic2:blockmachinemv,14,"{active=false, facing=north, metadata=14}"
+ic2:blockmachinemv,15,"{active=false, facing=north, metadata=15}"
+ic2:blockmetal,4,"{metadata=4, ore=false}"
+ic2:blockmetal,5,"{metadata=5, ore=false}"
+ic2:blockmetal,6,"{metadata=6, ore=false}"
+ic2:blockmetal,7,"{metadata=7, ore=false}"
+ic2:blockmetal,8,"{metadata=8, ore=false}"
+ic2:blockmetal,9,"{metadata=9, ore=false}"
+ic2:blockmetal,10,"{metadata=10, ore=false}"
+ic2:blockmetal,11,"{metadata=11, ore=false}"
+ic2:blockmetal,12,"{metadata=12, ore=false}"
+ic2:blockmetal,13,"{metadata=13, ore=false}"
+ic2:blockmetal,14,"{metadata=14, ore=false}"
+ic2:blockmetal,15,"{metadata=15, ore=false}"
+ic2:blockminingpipe,0,{}
+ic2:blocknouse,0,{}
+ic2:blockpersonal,0,"{active=false, facing=north, metadata=0, submeta=0}"
+ic2:blockpersonal,1,"{active=false, facing=north, metadata=1, submeta=0}"
+ic2:blockpersonal,2,"{active=false, facing=north, metadata=2, submeta=0}"
+ic2:blockpersonal,3,"{active=false, facing=north, metadata=3, submeta=0}"
+ic2:blockpersonal,4,"{active=false, facing=north, metadata=4, submeta=0}"
+ic2:blockpersonal,5,"{active=false, facing=north, metadata=5, submeta=0}"
+ic2:blockpersonal,6,"{active=false, facing=north, metadata=6, submeta=0}"
+ic2:blockpersonal,7,"{active=false, facing=north, metadata=7, submeta=0}"
+ic2:blockpersonal,8,"{active=false, facing=north, metadata=8, submeta=0}"
+ic2:blockpersonal,9,"{active=false, facing=north, metadata=9, submeta=0}"
+ic2:blockpersonal,10,"{active=false, facing=north, metadata=10, submeta=0}"
+ic2:blockpersonal,11,"{active=false, facing=north, metadata=11, submeta=0}"
+ic2:blockpersonal,12,"{active=false, facing=north, metadata=12, submeta=0}"
+ic2:blockpersonal,13,"{active=false, facing=north, metadata=13, submeta=0}"
+ic2:blockpersonal,14,"{active=false, facing=north, metadata=14, submeta=0}"
+ic2:blockpersonal,15,"{active=false, facing=north, metadata=15, submeta=0}"
+ic2:blockpixelfoam,0,{metadata=0}
+ic2:blockpixelfoam,1,{metadata=1}
+ic2:blockpixelfoam,2,{metadata=2}
+ic2:blockpixelfoam,3,{metadata=3}
+ic2:blockpixelfoam,4,{metadata=4}
+ic2:blockpixelfoam,5,{metadata=5}
+ic2:blockpixelfoam,6,{metadata=6}
+ic2:blockpixelfoam,7,{metadata=7}
+ic2:blockpixelfoam,8,{metadata=8}
+ic2:blockpixelfoam,9,{metadata=9}
+ic2:blockpixelfoam,10,{metadata=10}
+ic2:blockpixelfoam,11,{metadata=11}
+ic2:blockpixelfoam,12,{metadata=12}
+ic2:blockpixelfoam,13,{metadata=13}
+ic2:blockpixelfoam,14,{metadata=14}
+ic2:blockpixelfoam,15,{metadata=15}
+ic2:blockrubber,0,{supports=false}
+ic2:blockrubber,1,{supports=true}
+ic2:blockrubsapling,0,{}
+ic2:blockscaffold,0,{strength=0}
+ic2:blockscaffold,1,{strength=1}
+ic2:blockscaffold,2,{strength=2}
+ic2:blockscaffold,3,{strength=3}
+ic2:blockscaffold,4,{strength=4}
+ic2:blockscaffold,5,{strength=5}
+ic2:blockscaffold,6,{strength=6}
+ic2:blockscaffold,7,{strength=7}
+ic2:blockscaffold,8,{strength=8}
+ic2:blockscaffold,9,{strength=9}
+ic2:blockscaffold,10,{strength=10}
+ic2:blockscaffold,11,{strength=11}
+ic2:blockscaffold,12,{strength=12}
+ic2:blockscaffold,13,{strength=13}
+ic2:blockscaffold,14,{strength=14}
+ic2:blockscaffold,15,{strength=15}
+ic2:blockutility,0,{metadata=0}
+ic2:blockutility,1,{metadata=1}
+ic2:blockutility,2,{metadata=2}
+ic2:blockutility,3,{metadata=3}
+ic2:blockutility,4,{metadata=4}
+ic2:blockutility,5,{metadata=5}
+ic2:blockutility,6,{metadata=6}
+ic2:blockwall,0,{color=black}
+ic2:blockwall,1,{color=red}
+ic2:blockwall,2,{color=green}
+ic2:blockwall,3,{color=brown}
+ic2:blockwall,4,{color=blue}
+ic2:blockwall,5,{color=purple}
+ic2:blockwall,6,{color=cyan}
+ic2:blockwall,7,{color=silver}
+ic2:blockwall,8,{color=gray}
+ic2:blockwall,9,{color=pink}
+ic2:blockwall,10,{color=lime}
+ic2:blockwall,11,{color=yellow}
+ic2:blockwall,12,{color=light_blue}
+ic2:blockwall,13,{color=magenta}
+ic2:blockwall,14,{color=orange}
+ic2:blockwall,15,{color=white}
+ic2:blockwalltextured,0,{}
+ic2:blockwool,0,{color=black}
+ic2:blockwool,1,{color=red}
+ic2:blockwool,2,{color=green}
+ic2:blockwool,3,{color=brown}
+ic2:blockwool,4,{color=blue}
+ic2:blockwool,5,{color=purple}
+ic2:blockwool,6,{color=cyan}
+ic2:blockwool,7,{color=silver}
+ic2:blockwool,8,{color=gray}
+ic2:blockwool,9,{color=pink}
+ic2:blockwool,10,{color=lime}
+ic2:blockwool,11,{color=yellow}
+ic2:blockwool,12,{color=light_blue}
+ic2:blockwool,13,{color=magenta}
+ic2:blockwool,14,{color=orange}
+ic2:blockwool,15,{color=white}
+ic2:chargepad,0,"{active=false, metadata=0}"
+ic2:chargepad,1,"{active=false, metadata=1}"
+ic2:chargepad,2,"{active=false, metadata=2}"
+ic2:chargepad,3,"{active=false, metadata=3}"
+ic2:chargepad,4,"{active=false, metadata=4}"
+ic2:chargepad,5,"{active=false, metadata=5}"
+ic2:chargepad,6,"{active=false, metadata=6}"
+ic2:chargepad,7,"{active=false, metadata=7}"
+ic2:chargepad,8,"{active=false, metadata=8}"
+ic2:chargepad,9,"{active=false, metadata=9}"
+ic2:chargepad,10,"{active=false, metadata=10}"
+ic2:chargepad,11,"{active=false, metadata=11}"
+ic2:chargepad,12,"{active=false, metadata=12}"
+ic2:chargepad,13,"{active=false, metadata=13}"
+ic2:chargepad,14,"{active=false, metadata=14}"
+ic2:chargepad,15,"{active=false, metadata=15}"
+ic2:leaves,0,"{check_decay=false, decayable=false}"
+ic2:leaves,1,"{check_decay=false, decayable=true}"
+ic2:leaves,2,"{check_decay=true, decayable=false}"
+ironchest:iron_chest,8,{variant=wood}
+ironchest:iron_shulker_box_black,7,{variant=vanilla}
+ironchest:iron_shulker_box_blue,7,{variant=vanilla}
+ironchest:iron_shulker_box_brown,7,{variant=vanilla}
+ironchest:iron_shulker_box_cyan,7,{variant=vanilla}
+ironchest:iron_shulker_box_gray,7,{variant=vanilla}
+ironchest:iron_shulker_box_green,7,{variant=vanilla}
+ironchest:iron_shulker_box_light_blue,7,{variant=vanilla}
+ironchest:iron_shulker_box_lime,7,{variant=vanilla}
+ironchest:iron_shulker_box_magenta,7,{variant=vanilla}
+ironchest:iron_shulker_box_orange,7,{variant=vanilla}
+ironchest:iron_shulker_box_pink,7,{variant=vanilla}
+ironchest:iron_shulker_box_purple,7,{variant=vanilla}
+ironchest:iron_shulker_box_red,7,{variant=vanilla}
+ironchest:iron_shulker_box_silver,7,{variant=vanilla}
+ironchest:iron_shulker_box_white,7,{variant=vanilla}
+ironchest:iron_shulker_box_yellow,7,{variant=vanilla}
+logisticspipes:crafting_table,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:crafting_table_fuzzy,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:frame,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:pipe,0,"{connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, model_type=none, rotation=0}"
+logisticspipes:power_junction,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:power_provider_eu,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:power_provider_mj,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:power_provider_rf,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:program_compiler,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:security_station,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:solid_block,0,{block_sub_type=0}
+logisticspipes:solid_block,1,{block_sub_type=1}
+logisticspipes:solid_block,2,{block_sub_type=2}
+logisticspipes:solid_block,3,{block_sub_type=3}
+logisticspipes:solid_block,4,{block_sub_type=4}
+logisticspipes:solid_block,5,{block_sub_type=5}
+logisticspipes:solid_block,6,{block_sub_type=6}
+logisticspipes:solid_block,7,{block_sub_type=7}
+logisticspipes:solid_block,8,{block_sub_type=8}
+logisticspipes:solid_block,9,{block_sub_type=9}
+logisticspipes:solid_block,10,{block_sub_type=10}
+logisticspipes:solid_block,11,{block_sub_type=11}
+logisticspipes:statistics_table,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
+logisticspipes:sub_multiblock,0,{}
+modularforcefieldsystem:monazit_ore,0,{}
+projecte:nova_cataclysm,1,{explode=true}
+projecte:nova_catalyst,1,{explode=true}
+projectred-expansion:machine1,0,{tile_idx=0}
+projectred-expansion:machine1,1,{tile_idx=1}
+projectred-expansion:machine1,2,{tile_idx=2}
+projectred-expansion:machine1,3,{tile_idx=3}
+projectred-expansion:machine1,4,{tile_idx=4}
+projectred-expansion:machine1,5,{tile_idx=5}
+projectred-expansion:machine1,6,{tile_idx=6}
+projectred-expansion:machine1,7,{tile_idx=7}
+projectred-expansion:machine1,8,{tile_idx=8}
+projectred-expansion:machine1,9,{tile_idx=9}
+projectred-expansion:machine1,10,{tile_idx=10}
+projectred-expansion:machine1,11,{tile_idx=11}
+projectred-expansion:machine1,12,{tile_idx=12}
+projectred-expansion:machine1,13,{tile_idx=13}
+projectred-expansion:machine1,14,{tile_idx=14}
+projectred-expansion:machine1,15,{tile_idx=15}
+projectred-expansion:machine2,0,{tile_idx=0}
+projectred-expansion:machine2,1,{tile_idx=1}
+projectred-expansion:machine2,2,{tile_idx=2}
+projectred-expansion:machine2,3,{tile_idx=3}
+projectred-expansion:machine2,4,{tile_idx=4}
+projectred-expansion:machine2,5,{tile_idx=5}
+projectred-expansion:machine2,6,{tile_idx=6}
+projectred-expansion:machine2,7,{tile_idx=7}
+projectred-expansion:machine2,8,{tile_idx=8}
+projectred-expansion:machine2,9,{tile_idx=9}
+projectred-expansion:machine2,10,{tile_idx=10}
+projectred-expansion:machine2,11,{tile_idx=11}
+projectred-expansion:machine2,12,{tile_idx=12}
+projectred-expansion:machine2,13,{tile_idx=13}
+projectred-expansion:machine2,14,{tile_idx=14}
+projectred-expansion:machine2,15,{tile_idx=15}
+projectred-exploration:barrel,0,{tile_idx=0}
+projectred-exploration:barrel,1,{tile_idx=1}
+projectred-exploration:barrel,2,{tile_idx=2}
+projectred-exploration:barrel,3,{tile_idx=3}
+projectred-exploration:barrel,4,{tile_idx=4}
+projectred-exploration:barrel,5,{tile_idx=5}
+projectred-exploration:barrel,6,{tile_idx=6}
+projectred-exploration:barrel,7,{tile_idx=7}
+projectred-exploration:barrel,8,{tile_idx=8}
+projectred-exploration:barrel,9,{tile_idx=9}
+projectred-exploration:barrel,10,{tile_idx=10}
+projectred-exploration:barrel,11,{tile_idx=11}
+projectred-exploration:barrel,12,{tile_idx=12}
+projectred-exploration:barrel,13,{tile_idx=13}
+projectred-exploration:barrel,14,{tile_idx=14}
+projectred-exploration:barrel,15,{tile_idx=15}
+projectred-exploration:stone_wall,0,"{east=true, north=true, south=true, type=marble, up=true, west=true}"
+projectred-exploration:stone_wall,1,"{east=true, north=true, south=true, type=marble_brick, up=true, west=true}"
+projectred-exploration:stone_wall,2,"{east=true, north=true, south=true, type=basalt_cobble, up=true, west=true}"
+projectred-exploration:stone_wall,3,"{east=true, north=true, south=true, type=basalt, up=true, west=true}"
+projectred-exploration:stone_wall,4,"{east=true, north=true, south=true, type=basalt_brick, up=true, west=true}"
+projectred-exploration:stone_wall,5,"{east=true, north=true, south=true, type=ruby_block, up=true, west=true}"
+projectred-exploration:stone_wall,6,"{east=true, north=true, south=true, type=sapphire_block, up=true, west=true}"
+projectred-exploration:stone_wall,7,"{east=true, north=true, south=true, type=peridot_block, up=true, west=true}"
+projectred-exploration:stone_wall,8,"{east=true, north=true, south=true, type=copper_block, up=true, west=true}"
+projectred-exploration:stone_wall,9,"{east=true, north=true, south=true, type=tin_block, up=true, west=true}"
+projectred-exploration:stone_wall,10,"{east=true, north=true, south=true, type=silver_block, up=true, west=true}"
+projectred-exploration:stone_wall,11,"{east=true, north=true, south=true, type=electrotine_block, up=true, west=true}"
+projectred-fabrication:ic_machine,0,{tile_idx=0}
+projectred-fabrication:ic_machine,1,{tile_idx=1}
+projectred-fabrication:ic_machine,2,{tile_idx=2}
+projectred-fabrication:ic_machine,3,{tile_idx=3}
+projectred-fabrication:ic_machine,4,{tile_idx=4}
+projectred-fabrication:ic_machine,5,{tile_idx=5}
+projectred-fabrication:ic_machine,6,{tile_idx=6}
+projectred-fabrication:ic_machine,7,{tile_idx=7}
+projectred-fabrication:ic_machine,8,{tile_idx=8}
+projectred-fabrication:ic_machine,9,{tile_idx=9}
+projectred-fabrication:ic_machine,10,{tile_idx=10}
+projectred-fabrication:ic_machine,11,{tile_idx=11}
+projectred-fabrication:ic_machine,12,{tile_idx=12}
+projectred-fabrication:ic_machine,13,{tile_idx=13}
+projectred-fabrication:ic_machine,14,{tile_idx=14}
+projectred-fabrication:ic_machine,15,{tile_idx=15}
+projectred-illumination:lamp,0,{tile_idx=0}
+projectred-illumination:lamp,1,{tile_idx=1}
+projectred-illumination:lamp,2,{tile_idx=2}
+projectred-illumination:lamp,3,{tile_idx=3}
+projectred-illumination:lamp,4,{tile_idx=4}
+projectred-illumination:lamp,5,{tile_idx=5}
+projectred-illumination:lamp,6,{tile_idx=6}
+projectred-illumination:lamp,7,{tile_idx=7}
+projectred-illumination:lamp,8,{tile_idx=8}
+projectred-illumination:lamp,9,{tile_idx=9}
+projectred-illumination:lamp,10,{tile_idx=10}
+projectred-illumination:lamp,11,{tile_idx=11}
+projectred-illumination:lamp,12,{tile_idx=12}
+projectred-illumination:lamp,13,{tile_idx=13}
+projectred-illumination:lamp,14,{tile_idx=14}
+projectred-illumination:lamp,15,{tile_idx=15}
+projectred-relocation:blockmovingrow,0,{tile_idx=0}
+projectred-relocation:blockmovingrow,1,{tile_idx=1}
+projectred-relocation:blockmovingrow,2,{tile_idx=2}
+projectred-relocation:blockmovingrow,3,{tile_idx=3}
+projectred-relocation:blockmovingrow,4,{tile_idx=4}
+projectred-relocation:blockmovingrow,5,{tile_idx=5}
+projectred-relocation:blockmovingrow,6,{tile_idx=6}
+projectred-relocation:blockmovingrow,7,{tile_idx=7}
+projectred-relocation:blockmovingrow,8,{tile_idx=8}
+projectred-relocation:blockmovingrow,9,{tile_idx=9}
+projectred-relocation:blockmovingrow,10,{tile_idx=10}
+projectred-relocation:blockmovingrow,11,{tile_idx=11}
+projectred-relocation:blockmovingrow,12,{tile_idx=12}
+projectred-relocation:blockmovingrow,13,{tile_idx=13}
+projectred-relocation:blockmovingrow,14,{tile_idx=14}
+projectred-relocation:blockmovingrow,15,{tile_idx=15}
+projectred-relocation:frame,0,{}
+quark:custom_chest,2,{facing=north}
+quark:custom_chest,3,{facing=south}
+quark:custom_chest,4,{facing=west}
+quark:custom_chest,5,{facing=east}
+quark:custom_chest_trap,2,{facing=north}
+quark:custom_chest_trap,3,{facing=south}
+quark:custom_chest_trap,4,{facing=west}
+quark:custom_chest_trap,5,{facing=east}
+railcraft:actuator,0,"{facing=north, red_flag=north_south, thrown=false, variant=actuator_lever, white_flag=east_west}"
+railcraft:actuator,1,"{facing=north, red_flag=north_south, thrown=false, variant=actuator_motor, white_flag=east_west}"
+railcraft:actuator,2,"{facing=north, red_flag=north_south, thrown=false, variant=actuator_routing, white_flag=east_west}"
+railcraft:admin_steam_producer,0,{powered=false}
+railcraft:boiler_firebox_fluid,0,{burning=false}
+railcraft:boiler_firebox_solid,0,{burning=false}
+railcraft:boiler_tank_pressure_high,0,"{east=false, north=false, south=false, west=false}"
+railcraft:boiler_tank_pressure_low,0,"{east=false, north=false, south=false, west=false}"
+railcraft:charge_feeder,0,"{redstone=false, variant=ic2}"
+railcraft:charge_feeder,1,"{redstone=false, variant=admin}"
+railcraft:charge_feeder,8,"{redstone=true, variant=ic2}"
+railcraft:charge_feeder,9,"{redstone=true, variant=admin}"
+railcraft:chest_metals,0,{facing=south}
+railcraft:chest_metals,1,{facing=west}
+railcraft:chest_metals,2,{facing=north}
+railcraft:chest_metals,3,{facing=east}
+railcraft:chest_void,0,{facing=south}
+railcraft:chest_void,1,{facing=west}
+railcraft:chest_void,2,{facing=north}
+railcraft:chest_void,3,{facing=east}
+railcraft:detector,0,"{front=down, powered=false, variant=any}"
+railcraft:detector,1,"{front=up, powered=false, variant=any}"
+railcraft:detector,2,"{front=north, powered=false, variant=any}"
+railcraft:detector,3,"{front=south, powered=false, variant=any}"
+railcraft:detector,4,"{front=west, powered=false, variant=any}"
+railcraft:detector,5,"{front=east, powered=false, variant=any}"
+railcraft:engine_steam_high,0,{facing=down}
+railcraft:engine_steam_high,1,{facing=up}
+railcraft:engine_steam_high,2,{facing=north}
+railcraft:engine_steam_high,3,{facing=south}
+railcraft:engine_steam_high,4,{facing=west}
+railcraft:engine_steam_high,5,{facing=east}
+railcraft:engine_steam_hobby,0,{facing=down}
+railcraft:engine_steam_hobby,1,{facing=up}
+railcraft:engine_steam_hobby,2,{facing=north}
+railcraft:engine_steam_hobby,3,{facing=south}
+railcraft:engine_steam_hobby,4,{facing=west}
+railcraft:engine_steam_hobby,5,{facing=east}
+railcraft:engine_steam_low,0,{facing=down}
+railcraft:engine_steam_low,1,{facing=up}
+railcraft:engine_steam_low,2,{facing=north}
+railcraft:engine_steam_low,3,{facing=south}
+railcraft:engine_steam_low,4,{facing=west}
+railcraft:engine_steam_low,5,{facing=east}
+railcraft:glass,0,"{color=white, position=single}"
+railcraft:glass,1,"{color=orange, position=single}"
+railcraft:glass,2,"{color=magenta, position=single}"
+railcraft:glass,3,"{color=light_blue, position=single}"
+railcraft:glass,4,"{color=yellow, position=single}"
+railcraft:glass,5,"{color=lime, position=single}"
+railcraft:glass,6,"{color=pink, position=single}"
+railcraft:glass,7,"{color=gray, position=single}"
+railcraft:glass,8,"{color=light_gray, position=single}"
+railcraft:glass,9,"{color=cyan, position=single}"
+railcraft:glass,10,"{color=purple, position=single}"
+railcraft:glass,11,"{color=blue, position=single}"
+railcraft:glass,12,"{color=brown, position=single}"
+railcraft:glass,13,"{color=green, position=single}"
+railcraft:glass,14,"{color=red, position=single}"
+railcraft:glass,15,"{color=black, position=single}"
+railcraft:manipulator,0,"{active=false, front=down, variant=loader_item}"
+railcraft:manipulator,1,"{active=false, front=down, variant=unloader_item}"
+railcraft:manipulator,2,"{active=false, front=down, variant=loader_item_advanced}"
+railcraft:manipulator,3,"{active=false, front=down, variant=unloader_item_advanced}"
+railcraft:manipulator,4,"{active=false, front=down, variant=loader_fluid}"
+railcraft:manipulator,5,"{active=false, front=down, variant=unloader_fluid}"
+railcraft:manipulator,6,"{active=false, front=down, variant=loader_ic2}"
+railcraft:manipulator,7,"{active=false, front=down, variant=unloader_ic2}"
+railcraft:manipulator,8,"{active=false, front=down, variant=dispenser_cart}"
+railcraft:manipulator,9,"{active=false, front=down, variant=dispenser_train}"
+railcraft:manipulator,10,"{active=false, front=down, variant=loader_rf}"
+railcraft:manipulator,11,"{active=false, front=down, variant=unloader_rf}"
+railcraft:post_metal,0,"{color=white, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,1,"{color=orange, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,2,"{color=magenta, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,3,"{color=light_blue, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,4,"{color=yellow, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,5,"{color=lime, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,6,"{color=pink, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,7,"{color=gray, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,8,"{color=light_gray, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,9,"{color=cyan, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,10,"{color=purple, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,11,"{color=blue, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,12,"{color=brown, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,13,"{color=green, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,14,"{color=red, column=full, east=none, north=none, south=none, west=none}"
+railcraft:post_metal,15,"{color=black, column=full, east=none, north=none, south=none, west=none}"
+railcraft:ritual,0,{cracked=false}
+railcraft:ritual,1,{cracked=true}
+railcraft:signal,0,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=block}"
+railcraft:signal,1,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=distant}"
+railcraft:signal,2,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=token}"
+railcraft:steam_turbine,0,"{long_axis=x, texture=none, window=false}"
+railcraft:tank_iron_gauge,1,"{color=orange, position=single}"
+railcraft:tank_iron_gauge,2,"{color=magenta, position=single}"
+railcraft:tank_iron_gauge,3,"{color=light_blue, position=single}"
+railcraft:tank_iron_gauge,4,"{color=yellow, position=single}"
+railcraft:tank_iron_gauge,5,"{color=lime, position=single}"
+railcraft:tank_iron_gauge,6,"{color=pink, position=single}"
+railcraft:tank_iron_gauge,7,"{color=gray, position=single}"
+railcraft:tank_iron_gauge,8,"{color=light_gray, position=single}"
+railcraft:tank_iron_gauge,9,"{color=cyan, position=single}"
+railcraft:tank_iron_gauge,10,"{color=purple, position=single}"
+railcraft:tank_iron_gauge,11,"{color=blue, position=single}"
+railcraft:tank_iron_gauge,12,"{color=brown, position=single}"
+railcraft:tank_iron_gauge,13,"{color=green, position=single}"
+railcraft:tank_iron_gauge,14,"{color=red, position=single}"
+railcraft:tank_iron_gauge,15,"{color=black, position=single}"
+railcraft:tank_iron_valve,1,"{axis=none, variant=orange}"
+railcraft:tank_iron_valve,2,"{axis=none, variant=magenta}"
+railcraft:tank_iron_valve,3,"{axis=none, variant=light_blue}"
+railcraft:tank_iron_valve,4,"{axis=none, variant=yellow}"
+railcraft:tank_iron_valve,5,"{axis=none, variant=lime}"
+railcraft:tank_iron_valve,6,"{axis=none, variant=pink}"
+railcraft:tank_iron_valve,7,"{axis=none, variant=gray}"
+railcraft:tank_iron_valve,8,"{axis=none, variant=light_gray}"
+railcraft:tank_iron_valve,9,"{axis=none, variant=cyan}"
+railcraft:tank_iron_valve,10,"{axis=none, variant=purple}"
+railcraft:tank_iron_valve,11,"{axis=none, variant=blue}"
+railcraft:tank_iron_valve,12,"{axis=none, variant=brown}"
+railcraft:tank_iron_valve,13,"{axis=none, variant=green}"
+railcraft:tank_iron_valve,14,"{axis=none, variant=red}"
+railcraft:tank_iron_valve,15,"{axis=none, variant=black}"
+railcraft:tank_iron_wall,1,{variant=orange}
+railcraft:tank_iron_wall,2,{variant=magenta}
+railcraft:tank_iron_wall,3,{variant=light_blue}
+railcraft:tank_iron_wall,4,{variant=yellow}
+railcraft:tank_iron_wall,5,{variant=lime}
+railcraft:tank_iron_wall,6,{variant=pink}
+railcraft:tank_iron_wall,7,{variant=gray}
+railcraft:tank_iron_wall,8,{variant=light_gray}
+railcraft:tank_iron_wall,9,{variant=cyan}
+railcraft:tank_iron_wall,10,{variant=purple}
+railcraft:tank_iron_wall,11,{variant=blue}
+railcraft:tank_iron_wall,12,{variant=brown}
+railcraft:tank_iron_wall,13,{variant=green}
+railcraft:tank_iron_wall,14,{variant=red}
+railcraft:tank_iron_wall,15,{variant=black}
+railcraft:tank_steel_gauge,1,"{color=orange, position=single}"
+railcraft:tank_steel_gauge,2,"{color=magenta, position=single}"
+railcraft:tank_steel_gauge,3,"{color=light_blue, position=single}"
+railcraft:tank_steel_gauge,4,"{color=yellow, position=single}"
+railcraft:tank_steel_gauge,5,"{color=lime, position=single}"
+railcraft:tank_steel_gauge,6,"{color=pink, position=single}"
+railcraft:tank_steel_gauge,7,"{color=gray, position=single}"
+railcraft:tank_steel_gauge,8,"{color=light_gray, position=single}"
+railcraft:tank_steel_gauge,9,"{color=cyan, position=single}"
+railcraft:tank_steel_gauge,10,"{color=purple, position=single}"
+railcraft:tank_steel_gauge,11,"{color=blue, position=single}"
+railcraft:tank_steel_gauge,12,"{color=brown, position=single}"
+railcraft:tank_steel_gauge,13,"{color=green, position=single}"
+railcraft:tank_steel_gauge,14,"{color=red, position=single}"
+railcraft:tank_steel_gauge,15,"{color=black, position=single}"
+railcraft:tank_steel_valve,1,"{axis=none, variant=orange}"
+railcraft:tank_steel_valve,2,"{axis=none, variant=magenta}"
+railcraft:tank_steel_valve,3,"{axis=none, variant=light_blue}"
+railcraft:tank_steel_valve,4,"{axis=none, variant=yellow}"
+railcraft:tank_steel_valve,5,"{axis=none, variant=lime}"
+railcraft:tank_steel_valve,6,"{axis=none, variant=pink}"
+railcraft:tank_steel_valve,7,"{axis=none, variant=gray}"
+railcraft:tank_steel_valve,8,"{axis=none, variant=light_gray}"
+railcraft:tank_steel_valve,9,"{axis=none, variant=cyan}"
+railcraft:tank_steel_valve,10,"{axis=none, variant=purple}"
+railcraft:tank_steel_valve,11,"{axis=none, variant=blue}"
+railcraft:tank_steel_valve,12,"{axis=none, variant=brown}"
+railcraft:tank_steel_valve,13,"{axis=none, variant=green}"
+railcraft:tank_steel_valve,14,"{axis=none, variant=red}"
+railcraft:tank_steel_valve,15,"{axis=none, variant=black}"
+railcraft:tank_steel_wall,1,{variant=orange}
+railcraft:tank_steel_wall,2,{variant=magenta}
+railcraft:tank_steel_wall,3,{variant=light_blue}
+railcraft:tank_steel_wall,4,{variant=yellow}
+railcraft:tank_steel_wall,5,{variant=lime}
+railcraft:tank_steel_wall,6,{variant=pink}
+railcraft:tank_steel_wall,7,{variant=gray}
+railcraft:tank_steel_wall,8,{variant=light_gray}
+railcraft:tank_steel_wall,9,{variant=cyan}
+railcraft:tank_steel_wall,10,{variant=purple}
+railcraft:tank_steel_wall,11,{variant=blue}
+railcraft:tank_steel_wall,12,{variant=brown}
+railcraft:tank_steel_wall,13,{variant=green}
+railcraft:tank_steel_wall,14,{variant=red}
+railcraft:tank_steel_wall,15,{variant=black}
+railcraft:track_flex_abandoned,0,"{grass=false, shape=north_south}"
+railcraft:track_flex_abandoned,1,"{grass=false, shape=east_west}"
+railcraft:track_flex_abandoned,2,"{grass=false, shape=ascending_east}"
+railcraft:track_flex_abandoned,3,"{grass=false, shape=ascending_west}"
+railcraft:track_flex_abandoned,4,"{grass=false, shape=ascending_north}"
+railcraft:track_flex_abandoned,5,"{grass=false, shape=ascending_south}"
+railcraft:track_flex_abandoned,6,"{grass=false, shape=south_east}"
+railcraft:track_flex_abandoned,7,"{grass=false, shape=south_west}"
+railcraft:track_flex_abandoned,8,"{grass=false, shape=north_west}"
+railcraft:track_flex_abandoned,9,"{grass=false, shape=north_east}"
+railcraft:track_outfitted,0,"{shape=north_south, ticking=false}"
+railcraft:track_outfitted,1,"{shape=east_west, ticking=false}"
+railcraft:track_outfitted,2,"{shape=ascending_east, ticking=false}"
+railcraft:track_outfitted,3,"{shape=ascending_west, ticking=false}"
+railcraft:track_outfitted,4,"{shape=ascending_north, ticking=false}"
+railcraft:track_outfitted,5,"{shape=ascending_south, ticking=false}"
+railcraft:track_outfitted,8,"{shape=north_south, ticking=true}"
+railcraft:track_outfitted,9,"{shape=east_west, ticking=true}"
+railcraft:track_outfitted,10,"{shape=ascending_east, ticking=true}"
+railcraft:track_outfitted,11,"{shape=ascending_west, ticking=true}"
+railcraft:track_outfitted,12,"{shape=ascending_north, ticking=true}"
+railcraft:track_outfitted,13,"{shape=ascending_south, ticking=true}"
+railcraft:trade_station,0,{facing=south}
+railcraft:trade_station,1,{facing=west}
+railcraft:trade_station,2,{facing=north}
+railcraft:trade_station,3,{facing=east}
+railcraft:wire,0,"{addon=none, down=none, east=none, north=none, south=none, up=none, west=none}"
+railcraft:wire,1,"{addon=frame, down=none, east=none, north=none, south=none, up=none, west=none}"
+railcraft:worldspike,0,"{enabled=true, variant=worldspike_admin}"
+railcraft:worldspike,1,"{enabled=true, variant=worldspike_passive}"
+railcraft:worldspike,2,"{enabled=true, variant=worldspike_personal}"
+railcraft:worldspike,3,"{enabled=true, variant=worldspike_standard}"
+reforged:caltrop,0,{}
+statues:statue,0,{main=true}
+statues:statue,1,{main=false}
+stevescarts:upgrade,0,"{connected=false, facing=down, type=0}"
+stevescarts:upgrade,1,"{connected=false, facing=up, type=0}"
+stevescarts:upgrade,2,"{connected=false, facing=north, type=0}"
+stevescarts:upgrade,3,"{connected=false, facing=south, type=0}"
+stevescarts:upgrade,4,"{connected=false, facing=west, type=0}"
+stevescarts:upgrade,5,"{connected=false, facing=east, type=0}"
+stevescarts:upgrade,8,"{connected=true, facing=down, type=0}"
+stevescarts:upgrade,9,"{connected=true, facing=up, type=0}"
+stevescarts:upgrade,10,"{connected=true, facing=north, type=0}"
+stevescarts:upgrade,11,"{connected=true, facing=south, type=0}"
+stevescarts:upgrade,12,"{connected=true, facing=west, type=0}"
+stevescarts:upgrade,13,"{connected=true, facing=east, type=0}"
+translocators:craftinggrid,0,{}

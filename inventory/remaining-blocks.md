@@ -1,29 +1,15 @@
 # Remaining Tekkit 2 block IDs
 
-726 registered block IDs across 51 namespaces have no explicit mapping in the pack.
+255 registered block IDs across 37 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
+The Forge export found 1,855 unmapped round-tripping states, including states under IDs with some coverage.
+See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
+
 ## Namespaces without mappings
 
-- **computronics** (16)
-  - `computronics:audio_cable`
-  - `computronics:camera`
-  - `computronics:chat_box`
-  - `computronics:cipher`
-  - `computronics:cipher_advanced`
-  - `computronics:colorful_lamp`
-  - `computronics:digital_box`
-  - `computronics:digital_detector`
-  - `computronics:iron_note_block`
-  - `computronics:locomotive_relay`
-  - `computronics:radar`
-  - `computronics:sound_board`
-  - `computronics:speaker`
-  - `computronics:speech_box`
-  - `computronics:tape_reader`
-  - `computronics:ticket_machine`
 - **logisticspipes** (13)
   - `logisticspipes:crafting_table`
   - `logisticspipes:crafting_table_fuzzy`
@@ -38,37 +24,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `logisticspipes:solid_block`
   - `logisticspipes:statistics_table`
   - `logisticspipes:sub_multiblock`
-- **netherendingores** (10)
-  - `netherendingores:block_end_endermite`
-  - `netherendingores:block_nether_netherfish`
-  - `netherendingores:creative_tab`
-  - `netherendingores:ore_end_modded_1`
-  - `netherendingores:ore_end_modded_2`
-  - `netherendingores:ore_end_vanilla`
-  - `netherendingores:ore_nether_modded_1`
-  - `netherendingores:ore_nether_modded_2`
-  - `netherendingores:ore_nether_vanilla`
-  - `netherendingores:ore_other_1`
-- **irontanks** (9)
-  - `irontanks:copper_tank`
-  - `irontanks:creative_tank`
-  - `irontanks:diamond_tank`
-  - `irontanks:emerald_tank`
-  - `irontanks:gold_tank`
-  - `irontanks:iron_tank`
-  - `irontanks:obsidian_tank`
-  - `irontanks:silver_tank`
-  - `irontanks:void_tank`
-- **modularforcefieldsystem** (9)
-  - `modularforcefieldsystem:adv_security`
-  - `modularforcefieldsystem:area_defense`
-  - `modularforcefieldsystem:capacitor`
-  - `modularforcefieldsystem:control_system`
-  - `modularforcefieldsystem:extractor`
-  - `modularforcefieldsystem:force_field`
-  - `modularforcefieldsystem:monazit_ore`
-  - `modularforcefieldsystem:projector`
-  - `modularforcefieldsystem:security_storage`
 - **hammercore** (7)
   - `hammercore:diamond_bordered_cobblestone`
   - `hammercore:emerald_bordered_cobblestone`
@@ -77,11 +32,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `hammercore:lying_item`
   - `hammercore:multipart`
   - `hammercore:quartz_bordered_cobblestone`
-- **buildcraftsilicon** (4)
-  - `buildcraftsilicon:advanced_crafting_table`
-  - `buildcraftsilicon:assembly_table`
-  - `buildcraftsilicon:integration_table`
-  - `buildcraftsilicon:laser`
 - **charset** (4)
   - `charset:barrel`
   - `charset:compression_crafter`
@@ -95,10 +45,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `cableflux:fec_1`
   - `cableflux:fec_2`
   - `cableflux:fec_3`
-- **extrabees** (3)
-  - `extrabees:alveary`
-  - `extrabees:ectoplasm`
-  - `extrabees:hive`
 - **fluxcables** (3)
   - `fluxcables:cable_hv`
   - `fluxcables:cable_lv`
@@ -114,10 +60,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `projectred-relocation:frame`
 - **aquaacrobatics** (1)
   - `aquaacrobatics:bubble_column`
-- **binniecore** (1)
-  - `binniecore:storage`
-- **buildcraftrobotics** (1)
-  - `buildcraftrobotics:zone_planner`
 - **craftingtableiv** (1)
   - `craftingtableiv:craftingtableiv`
 - **enderstorage** (1)
@@ -126,10 +68,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `fairylights:fastener`
 - **forgemultipartcbe** (1)
   - `forgemultipartcbe:multipart_block`
-- **ichunutil** (1)
-  - `ichunutil:compact_porkchop`
-- **mcmultipart** (1)
-  - `mcmultipart:multipart`
 - **projectred-fabrication** (1)
   - `projectred-fabrication:ic_machine`
 - **projectred-illumination** (1)
@@ -143,362 +81,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
 
 ## Namespaces with partial mappings
 
-- **quark** (156)
-  - `quark:bark_acacia_slab`
-  - `quark:bark_acacia_wall`
-  - `quark:bark_birch_slab`
-  - `quark:bark_birch_wall`
-  - `quark:bark_dark_oak_slab`
-  - `quark:bark_dark_oak_wall`
-  - `quark:bark_jungle_slab`
-  - `quark:bark_jungle_wall`
-  - `quark:bark_oak_slab`
-  - `quark:bark_oak_wall`
-  - `quark:bark_spruce_slab`
-  - `quark:bark_spruce_wall`
-  - `quark:brick_wall`
-  - `quark:charred_nether_brick_slab`
-  - `quark:cobbed_stone_slab`
-  - `quark:cobbed_stone_wall`
-  - `quark:cobblestone_mossy_slab`
-  - `quark:colored_flowerpot_black`
-  - `quark:colored_flowerpot_blue`
-  - `quark:colored_flowerpot_brown`
-  - `quark:colored_flowerpot_cyan`
-  - `quark:colored_flowerpot_gray`
-  - `quark:colored_flowerpot_green`
-  - `quark:colored_flowerpot_light_blue`
-  - `quark:colored_flowerpot_lime`
-  - `quark:colored_flowerpot_magenta`
-  - `quark:colored_flowerpot_orange`
-  - `quark:colored_flowerpot_pink`
-  - `quark:colored_flowerpot_purple`
-  - `quark:colored_flowerpot_red`
-  - `quark:colored_flowerpot_silver`
-  - `quark:colored_flowerpot_white`
-  - `quark:colored_flowerpot_yellow`
-  - `quark:crystal_pane`
-  - `quark:custom_chest`
-  - `quark:custom_chest_trap`
-  - `quark:dark_prismarine_wall`
-  - `quark:duskbound_block_slab`
-  - `quark:duskbound_block_wall`
-  - `quark:elder_prismarine_bricks_slab`
-  - `quark:elder_prismarine_bricks_wall`
-  - `quark:elder_prismarine_dark_slab`
-  - `quark:elder_prismarine_dark_wall`
-  - `quark:elder_prismarine_slab`
-  - `quark:elder_prismarine_wall`
-  - `quark:end_bricks_slab`
-  - `quark:end_bricks_wall`
-  - `quark:fire_stone_brick_slab`
-  - `quark:fire_stone_brick_wall`
-  - `quark:fire_stone_slab`
-  - `quark:fire_stone_wall`
-  - `quark:framed_glass_pane`
-  - `quark:gunpowder_block`
-  - `quark:hardened_clay_tiles_slab`
-  - `quark:icy_stone_brick_slab`
-  - `quark:icy_stone_brick_wall`
-  - `quark:icy_stone_slab`
-  - `quark:icy_stone_wall`
-  - `quark:iron_plate_slab`
-  - `quark:jasper_wall`
-  - `quark:limestone_wall`
-  - `quark:magma_bricks_slab`
-  - `quark:midori_block_slab`
-  - `quark:midori_block_wall`
-  - `quark:nether_brick_fence_gate`
-  - `quark:paper_wall`
-  - `quark:paper_wall_big`
-  - `quark:paper_wall_sakura`
-  - `quark:polished_netherrack_bricks_slab`
-  - `quark:polished_netherrack_bricks_wall`
-  - `quark:prismarine_bricks_slab`
-  - `quark:prismarine_bricks_wall`
-  - `quark:prismarine_dark_slab`
-  - `quark:prismarine_rough_wall`
-  - `quark:prismarine_slab`
-  - `quark:purpur_block_wall`
-  - `quark:quartz_wall`
-  - `quark:red_nether_brick_slab`
-  - `quark:red_sandstone_bricks_slab`
-  - `quark:red_sandstone_smooth_slab`
-  - `quark:red_sandstone_wall`
-  - `quark:reed_block_slab`
-  - `quark:reed_block_wall`
-  - `quark:sandstone_bricks_slab`
-  - `quark:sandstone_smooth_slab`
-  - `quark:sandstone_wall`
-  - `quark:sandy_bricks_slab`
-  - `quark:sandy_bricks_wall`
-  - `quark:slate_wall`
-  - `quark:snow_bricks_slab`
-  - `quark:snow_bricks_wall`
-  - `quark:soul_sandstone_bricks_slab`
-  - `quark:soul_sandstone_slab`
-  - `quark:soul_sandstone_smooth_slab`
-  - `quark:soul_sandstone_wall`
-  - `quark:stained_clay_tiles_black_slab`
-  - `quark:stained_clay_tiles_blue_slab`
-  - `quark:stained_clay_tiles_brown_slab`
-  - `quark:stained_clay_tiles_cyan_slab`
-  - `quark:stained_clay_tiles_gray_slab`
-  - `quark:stained_clay_tiles_green_slab`
-  - `quark:stained_clay_tiles_light_blue_slab`
-  - `quark:stained_clay_tiles_lime_slab`
-  - `quark:stained_clay_tiles_magenta_slab`
-  - `quark:stained_clay_tiles_orange_slab`
-  - `quark:stained_clay_tiles_pink_slab`
-  - `quark:stained_clay_tiles_purple_slab`
-  - `quark:stained_clay_tiles_red_slab`
-  - `quark:stained_clay_tiles_silver_slab`
-  - `quark:stained_clay_tiles_white_slab`
-  - `quark:stained_clay_tiles_yellow_slab`
-  - `quark:stained_planks_black_slab`
-  - `quark:stained_planks_blue_slab`
-  - `quark:stained_planks_brown_slab`
-  - `quark:stained_planks_cyan_slab`
-  - `quark:stained_planks_gray_slab`
-  - `quark:stained_planks_green_slab`
-  - `quark:stained_planks_light_blue_slab`
-  - `quark:stained_planks_lime_slab`
-  - `quark:stained_planks_magenta_slab`
-  - `quark:stained_planks_orange_slab`
-  - `quark:stained_planks_pink_slab`
-  - `quark:stained_planks_purple_slab`
-  - `quark:stained_planks_red_slab`
-  - `quark:stained_planks_silver_slab`
-  - `quark:stained_planks_white_slab`
-  - `quark:stained_planks_yellow_slab`
-  - `quark:stone_andesite_bricks_slab`
-  - `quark:stone_andesite_bricks_wall`
-  - `quark:stone_andesite_slab`
-  - `quark:stone_andesite_wall`
-  - `quark:stone_diorite_bricks_slab`
-  - `quark:stone_diorite_bricks_wall`
-  - `quark:stone_diorite_slab`
-  - `quark:stone_diorite_wall`
-  - `quark:stone_granite_bricks_slab`
-  - `quark:stone_granite_bricks_wall`
-  - `quark:stone_granite_slab`
-  - `quark:stone_granite_wall`
-  - `quark:stone_jasper_bricks_slab`
-  - `quark:stone_jasper_bricks_wall`
-  - `quark:stone_jasper_slab`
-  - `quark:stone_limestone_bricks_slab`
-  - `quark:stone_limestone_bricks_wall`
-  - `quark:stone_limestone_slab`
-  - `quark:stone_slate_bricks_slab`
-  - `quark:stone_slate_bricks_wall`
-  - `quark:stone_slate_slab`
-  - `quark:stone_wall`
-  - `quark:stonebrick_mossy_slab`
-  - `quark:stonebrick_mossy_wall`
-  - `quark:stonebrick_wall`
-  - `quark:thatch_slab`
-  - `quark:turf_slab`
-  - `quark:variant_leaves`
-  - `quark:variant_sapling`
-- **railcraft** (116)
-  - `railcraft:abyssal`
-  - `railcraft:abyssal_brick_stairs`
-  - `railcraft:abyssal_double_slab`
-  - `railcraft:abyssal_paver_stairs`
-  - `railcraft:abyssal_slab`
-  - `railcraft:abyssal_stone`
-  - `railcraft:actuator`
-  - `railcraft:admin_steam_producer`
-  - `railcraft:andesite`
-  - `railcraft:badlands`
-  - `railcraft:badlands_brick_stairs`
-  - `railcraft:badlands_double_slab`
-  - `railcraft:badlands_paver_stairs`
-  - `railcraft:badlands_slab`
-  - `railcraft:battery_nickel_iron`
-  - `railcraft:battery_nickel_zinc`
-  - `railcraft:battery_zinc_carbon`
-  - `railcraft:battery_zinc_carbon_empty`
-  - `railcraft:battery_zinc_silver`
-  - `railcraft:battery_zinc_silver_empty`
-  - `railcraft:bleachedbone`
-  - `railcraft:bleachedbone_brick_stairs`
-  - `railcraft:bleachedbone_double_slab`
-  - `railcraft:bleachedbone_paver_stairs`
-  - `railcraft:bleachedbone_slab`
-  - `railcraft:bloodstained`
-  - `railcraft:bloodstained_brick_stairs`
-  - `railcraft:bloodstained_double_slab`
-  - `railcraft:bloodstained_paver_stairs`
-  - `railcraft:bloodstained_slab`
-  - `railcraft:boiler_firebox_fluid`
-  - `railcraft:boiler_firebox_solid`
-  - `railcraft:boiler_tank_pressure_high`
-  - `railcraft:boiler_tank_pressure_low`
-  - `railcraft:charge_feeder`
-  - `railcraft:charge_trap`
-  - `railcraft:chest_metals`
-  - `railcraft:chest_void`
-  - `railcraft:creosote_block`
-  - `railcraft:creosote_double_slab`
-  - `railcraft:creosote_slab`
-  - `railcraft:detector`
-  - `railcraft:diorite`
-  - `railcraft:engine_steam_high`
-  - `railcraft:engine_steam_hobby`
-  - `railcraft:engine_steam_low`
-  - `railcraft:equipment`
-  - `railcraft:flux_transformer`
-  - `railcraft:force_track_emitter`
-  - `railcraft:frame`
-  - `railcraft:frostbound`
-  - `railcraft:frostbound_brick_stairs`
-  - `railcraft:frostbound_double_slab`
-  - `railcraft:frostbound_paver_stairs`
-  - `railcraft:frostbound_slab`
-  - `railcraft:generic`
-  - `railcraft:glass`
-  - `railcraft:granite`
-  - `railcraft:infernal`
-  - `railcraft:infernal_brick_stairs`
-  - `railcraft:infernal_double_slab`
-  - `railcraft:infernal_paver_stairs`
-  - `railcraft:infernal_slab`
-  - `railcraft:jaded`
-  - `railcraft:jaded_brick_stairs`
-  - `railcraft:jaded_double_slab`
-  - `railcraft:jaded_paver_stairs`
-  - `railcraft:jaded_slab`
-  - `railcraft:jaded_stone`
-  - `railcraft:logbook`
-  - `railcraft:manipulator`
-  - `railcraft:metal`
-  - `railcraft:nether`
-  - `railcraft:ore`
-  - `railcraft:ore_magic`
-  - `railcraft:ore_metal`
-  - `railcraft:ore_metal_poor`
-  - `railcraft:pearlized`
-  - `railcraft:pearlized_brick_stairs`
-  - `railcraft:pearlized_double_slab`
-  - `railcraft:pearlized_paver_stairs`
-  - `railcraft:pearlized_slab`
-  - `railcraft:post_metal`
-  - `railcraft:post_metal_platform`
-  - `railcraft:quarried`
-  - `railcraft:quarried_brick_stairs`
-  - `railcraft:quarried_double_slab`
-  - `railcraft:quarried_paver_stairs`
-  - `railcraft:quarried_slab`
-  - `railcraft:quarried_stone`
-  - `railcraft:red_nether`
-  - `railcraft:reinforced_concrete`
-  - `railcraft:ritual`
-  - `railcraft:sandy`
-  - `railcraft:sandy_brick_stairs`
-  - `railcraft:sandy_double_slab`
-  - `railcraft:sandy_paver_stairs`
-  - `railcraft:sandy_slab`
-  - `railcraft:signal`
-  - `railcraft:signal_box`
-  - `railcraft:signal_dual`
-  - `railcraft:steam_turbine`
-  - `railcraft:track_elevator`
-  - `railcraft:track_flex_abandoned`
-  - `railcraft:track_flex_electric`
-  - `railcraft:track_flex_high_speed`
-  - `railcraft:track_flex_hs_electric`
-  - `railcraft:track_flex_reinforced`
-  - `railcraft:track_flex_strap_iron`
-  - `railcraft:track_force`
-  - `railcraft:track_outfitted`
-  - `railcraft:trade_station`
-  - `railcraft:wire`
-  - `railcraft:worldlogic`
-  - `railcraft:worldspike`
-  - `railcraft:worldspike_point`
-- **extratrees** (80)
-  - `extratrees:carpentry`
-  - `extratrees:carpentrypanel`
-  - `extratrees:doors.alder`
-  - `extratrees:doors.apple`
-  - `extratrees:doors.ash`
-  - `extratrees:doors.banana`
-  - `extratrees:doors.beech`
-  - `extratrees:doors.box`
-  - `extratrees:doors.brazilwood`
-  - `extratrees:doors.butternut`
-  - `extratrees:doors.cedar`
-  - `extratrees:doors.cypress`
-  - `extratrees:doors.elder`
-  - `extratrees:doors.elm`
-  - `extratrees:doors.eucalyptus`
-  - `extratrees:doors.fig`
-  - `extratrees:doors.fir`
-  - `extratrees:doors.gingko`
-  - `extratrees:doors.hawthorn`
-  - `extratrees:doors.hazel`
-  - `extratrees:doors.hemlock`
-  - `extratrees:doors.hickory`
-  - `extratrees:doors.holly`
-  - `extratrees:doors.hornbeam`
-  - `extratrees:doors.iroko`
-  - `extratrees:doors.locust`
-  - `extratrees:doors.logwood`
-  - `extratrees:doors.maclura`
-  - `extratrees:doors.olive`
-  - `extratrees:doors.pear`
-  - `extratrees:doors.pinkivory`
-  - `extratrees:doors.purpleheart`
-  - `extratrees:doors.rosewood`
-  - `extratrees:doors.rowan`
-  - `extratrees:doors.sweetgum`
-  - `extratrees:doors.syzgium`
-  - `extratrees:doors.whitebeam`
-  - `extratrees:doors.yew`
-  - `extratrees:leaves.decorative.0`
-  - `extratrees:leaves.decorative.1`
-  - `extratrees:leaves.decorative.2`
-  - `extratrees:leaves.decorative.3`
-  - `extratrees:leaves.decorative.4`
-  - `extratrees:leaves.decorative.5`
-  - `extratrees:leaves.decorative.6`
-  - `extratrees:leaves.default.0`
-  - `extratrees:leaves.default.1`
-  - `extratrees:leaves.default.10`
-  - `extratrees:leaves.default.11`
-  - `extratrees:leaves.default.12`
-  - `extratrees:leaves.default.13`
-  - `extratrees:leaves.default.14`
-  - `extratrees:leaves.default.15`
-  - `extratrees:leaves.default.16`
-  - `extratrees:leaves.default.17`
-  - `extratrees:leaves.default.18`
-  - `extratrees:leaves.default.22`
-  - `extratrees:leaves.default.23`
-  - `extratrees:leaves.default.24`
-  - `extratrees:leaves.default.3`
-  - `extratrees:leaves.default.4`
-  - `extratrees:leaves.default.5`
-  - `extratrees:leaves.default.6`
-  - `extratrees:leaves.default.7`
-  - `extratrees:leaves.default.8`
-  - `extratrees:leaves.default.9`
-  - `extratrees:leaves.default.fruit.0`
-  - `extratrees:leaves.default.fruit.1`
-  - `extratrees:leaves.default.fruit.13`
-  - `extratrees:leaves.default.fruit.14`
-  - `extratrees:leaves.default.fruit.3`
-  - `extratrees:leaves.default.fruit.4`
-  - `extratrees:leaves.default.fruit.5`
-  - `extratrees:leaves.default.fruit.6`
-  - `extratrees:leaves.default.fruit.7`
-  - `extratrees:leaves.default.fruit.8`
-  - `extratrees:leaves.default.fruit.9`
-  - `extratrees:machine`
-  - `extratrees:multifence`
-  - `extratrees:stainedglass`
-- **forestry** (75)
+- **forestry** (57)
   - `forestry:alveary.fan`
   - `forestry:alveary.heater`
   - `forestry:alveary.hygro`
@@ -508,7 +91,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:alveary.swarmer`
   - `forestry:analyzer`
   - `forestry:apiary`
-  - `forestry:arboretum`
   - `forestry:ash_block_0`
   - `forestry:ash_block_1`
   - `forestry:ash_block_2`
@@ -532,31 +114,14 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:engine_peat`
   - `forestry:escritoire`
   - `forestry:fabricator`
-  - `forestry:farm_crops`
-  - `forestry:farm_ender`
-  - `forestry:farm_gourd`
-  - `forestry:farm_mushroom`
-  - `forestry:farm_nether`
   - `forestry:fermenter`
   - `forestry:ffarm`
-  - `forestry:genetic_filter`
   - `forestry:habitat_former`
   - `forestry:leaves`
-  - `forestry:leaves.decorative.0`
-  - `forestry:leaves.decorative.1`
-  - `forestry:leaves.decorative.2`
-  - `forestry:leaves.default.0`
-  - `forestry:leaves.default.1`
-  - `forestry:leaves.default.4`
-  - `forestry:leaves.default.5`
-  - `forestry:leaves.default.6`
-  - `forestry:leaves.default.7`
-  - `forestry:leaves.default.8`
   - `forestry:leaves.default.fruit.0`
   - `forestry:leaves.default.fruit.1`
   - `forestry:mailbox`
   - `forestry:moistener`
-  - `forestry:peat_bog`
   - `forestry:pods.banana`
   - `forestry:pods.cocoa`
   - `forestry:pods.coconut`
@@ -574,67 +139,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:trade_station`
   - `forestry:tree_chest`
   - `forestry:worktable`
-- **industrialforegoing** (30)
-  - `industrialforegoing:animal_byproduct_recolector`
-  - `industrialforegoing:animal_growth_increaser`
-  - `industrialforegoing:animal_independence_selector`
-  - `industrialforegoing:animal_resource_harvester`
-  - `industrialforegoing:animal_stock_increaser`
-  - `industrialforegoing:black_hole_controller`
-  - `industrialforegoing:black_hole_label`
-  - `industrialforegoing:conveyor`
-  - `industrialforegoing:crop_enrich_material_injector`
-  - `industrialforegoing:dye_mixer`
-  - `industrialforegoing:enchantment_aplicator`
-  - `industrialforegoing:enchantment_extractor`
-  - `industrialforegoing:enchantment_invoker`
-  - `industrialforegoing:enchantment_refiner`
-  - `industrialforegoing:energy_field_provider`
-  - `industrialforegoing:fluid_crafter`
-  - `industrialforegoing:fluiddictionary_converter`
-  - `industrialforegoing:froster`
-  - `industrialforegoing:hydrator`
-  - `industrialforegoing:item_splitter`
-  - `industrialforegoing:mob_detector`
-  - `industrialforegoing:mob_relocator`
-  - `industrialforegoing:oredictionary_converter`
-  - `industrialforegoing:potion_enervator`
-  - `industrialforegoing:sewage_composter_solidifier`
-  - `industrialforegoing:spores_recreator`
-  - `industrialforegoing:villager_trade_exchanger`
-  - `industrialforegoing:water_condensator`
-  - `industrialforegoing:water_resources_collector`
-  - `industrialforegoing:wither_builder`
-- **buildcraftenergy** (29)
-  - `buildcraftenergy:fluid_block_fuel_dense_heat_0`
-  - `buildcraftenergy:fluid_block_fuel_dense_heat_1`
-  - `buildcraftenergy:fluid_block_fuel_dense_heat_2`
-  - `buildcraftenergy:fluid_block_fuel_gaseous_heat_0`
-  - `buildcraftenergy:fluid_block_fuel_gaseous_heat_1`
-  - `buildcraftenergy:fluid_block_fuel_gaseous_heat_2`
-  - `buildcraftenergy:fluid_block_fuel_light_heat_0`
-  - `buildcraftenergy:fluid_block_fuel_light_heat_1`
-  - `buildcraftenergy:fluid_block_fuel_light_heat_2`
-  - `buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_0`
-  - `buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_1`
-  - `buildcraftenergy:fluid_block_fuel_mixed_heavy_heat_2`
-  - `buildcraftenergy:fluid_block_fuel_mixed_light_heat_0`
-  - `buildcraftenergy:fluid_block_fuel_mixed_light_heat_1`
-  - `buildcraftenergy:fluid_block_fuel_mixed_light_heat_2`
-  - `buildcraftenergy:fluid_block_oil_dense_heat_0`
-  - `buildcraftenergy:fluid_block_oil_dense_heat_1`
-  - `buildcraftenergy:fluid_block_oil_dense_heat_2`
-  - `buildcraftenergy:fluid_block_oil_distilled_heat_0`
-  - `buildcraftenergy:fluid_block_oil_distilled_heat_1`
-  - `buildcraftenergy:fluid_block_oil_distilled_heat_2`
-  - `buildcraftenergy:fluid_block_oil_heat_1`
-  - `buildcraftenergy:fluid_block_oil_heat_2`
-  - `buildcraftenergy:fluid_block_oil_heavy_heat_0`
-  - `buildcraftenergy:fluid_block_oil_heavy_heat_1`
-  - `buildcraftenergy:fluid_block_oil_heavy_heat_2`
-  - `buildcraftenergy:fluid_block_oil_residue_heat_0`
-  - `buildcraftenergy:fluid_block_oil_residue_heat_1`
-  - `buildcraftenergy:fluid_block_oil_residue_heat_2`
 - **blockcraftery** (28)
   - `blockcraftery:editable_block`
   - `blockcraftery:editable_block_reinforced`
@@ -691,30 +195,48 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
   - `ic2:chargepad`
-- **galacticraftcore** (23)
-  - `galacticraftcore:block_multi`
-  - `galacticraftcore:boss_spawner`
-  - `galacticraftcore:breatheable_air`
-  - `galacticraftcore:bright_air`
-  - `galacticraftcore:bright_breathable_air`
-  - `galacticraftcore:compact_workbench`
-  - `galacticraftcore:concealed_detector`
-  - `galacticraftcore:concealed_redstone`
-  - `galacticraftcore:concealed_repeater`
-  - `galacticraftcore:concealed_repeater_pow`
-  - `galacticraftcore:machine2`
-  - `galacticraftcore:machine4`
-  - `galacticraftcore:machine_tiered`
-  - `galacticraftcore:panel_lighting`
-  - `galacticraftcore:platform`
-  - `galacticraftcore:rocket_workbench`
-  - `galacticraftcore:space_glass_clear`
-  - `galacticraftcore:space_glass_clear_tin`
-  - `galacticraftcore:space_glass_strong`
-  - `galacticraftcore:space_glass_strong_tin`
-  - `galacticraftcore:space_glass_vanilla`
-  - `galacticraftcore:space_glass_vanilla_tin`
-  - `galacticraftcore:wall_gc`
+- **railcraft** (24)
+  - `railcraft:actuator`
+  - `railcraft:admin_steam_producer`
+  - `railcraft:boiler_firebox_fluid`
+  - `railcraft:boiler_firebox_solid`
+  - `railcraft:boiler_tank_pressure_high`
+  - `railcraft:boiler_tank_pressure_low`
+  - `railcraft:charge_feeder`
+  - `railcraft:chest_metals`
+  - `railcraft:chest_void`
+  - `railcraft:detector`
+  - `railcraft:engine_steam_high`
+  - `railcraft:engine_steam_hobby`
+  - `railcraft:engine_steam_low`
+  - `railcraft:glass`
+  - `railcraft:manipulator`
+  - `railcraft:post_metal`
+  - `railcraft:ritual`
+  - `railcraft:signal`
+  - `railcraft:steam_turbine`
+  - `railcraft:track_flex_abandoned`
+  - `railcraft:track_outfitted`
+  - `railcraft:trade_station`
+  - `railcraft:wire`
+  - `railcraft:worldspike`
+- **extratrees** (16)
+  - `extratrees:carpentry`
+  - `extratrees:carpentrypanel`
+  - `extratrees:leaves.default.fruit.0`
+  - `extratrees:leaves.default.fruit.1`
+  - `extratrees:leaves.default.fruit.13`
+  - `extratrees:leaves.default.fruit.14`
+  - `extratrees:leaves.default.fruit.3`
+  - `extratrees:leaves.default.fruit.4`
+  - `extratrees:leaves.default.fruit.5`
+  - `extratrees:leaves.default.fruit.6`
+  - `extratrees:leaves.default.fruit.7`
+  - `extratrees:leaves.default.fruit.8`
+  - `extratrees:leaves.default.fruit.9`
+  - `extratrees:machine`
+  - `extratrees:multifence`
+  - `extratrees:stainedglass`
 - **chiselsandbits** (14)
   - `chiselsandbits:chiseled_clay`
   - `chiselsandbits:chiseled_cloth`
@@ -730,18 +252,27 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chiselsandbits:chiseled_sand`
   - `chiselsandbits:chiseled_snow`
   - `chiselsandbits:chiseled_wood`
-- **zettaindustries** (11)
-  - `zettaindustries:batterycomputerport`
-  - `zettaindustries:batterycontroller`
-  - `zettaindustries:batteryelectrode`
-  - `zettaindustries:batteryglass`
-  - `zettaindustries:batterypowertap`
-  - `zettaindustries:batterywall`
-  - `zettaindustries:blockgraphite`
-  - `zettaindustries:charcoalblock`
-  - `zettaindustries:rfmeterblock`
-  - `zettaindustries:sulfurblock`
-  - `zettaindustries:variableredstoneemitter`
+- **galacticraftcore** (11)
+  - `galacticraftcore:block_multi`
+  - `galacticraftcore:boss_spawner`
+  - `galacticraftcore:compact_workbench`
+  - `galacticraftcore:platform`
+  - `galacticraftcore:rocket_workbench`
+  - `galacticraftcore:space_glass_clear`
+  - `galacticraftcore:space_glass_clear_tin`
+  - `galacticraftcore:space_glass_strong`
+  - `galacticraftcore:space_glass_strong_tin`
+  - `galacticraftcore:space_glass_vanilla`
+  - `galacticraftcore:space_glass_vanilla_tin`
+- **modularforcefieldsystem** (8)
+  - `modularforcefieldsystem:adv_security`
+  - `modularforcefieldsystem:area_defense`
+  - `modularforcefieldsystem:capacitor`
+  - `modularforcefieldsystem:control_system`
+  - `modularforcefieldsystem:extractor`
+  - `modularforcefieldsystem:monazit_ore`
+  - `modularforcefieldsystem:projector`
+  - `modularforcefieldsystem:security_storage`
 - **galacticraftplanets** (7)
   - `galacticraftplanets:beam_receiver`
   - `galacticraftplanets:beam_reflector`
@@ -750,40 +281,27 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `galacticraftplanets:miner_base_full`
   - `galacticraftplanets:telepad_fake`
   - `galacticraftplanets:telepad_short`
-- **stevescarts** (6)
-  - `stevescarts:blockadvdetector`
-  - `stevescarts:blockcartassembler`
-  - `stevescarts:blockdetector`
-  - `stevescarts:blockjunction`
-  - `stevescarts:blockmetalstorage`
-  - `stevescarts:upgrade`
-- **buildcraftfactory** (5)
-  - `buildcraftfactory:distiller`
-  - `buildcraftfactory:flood_gate`
-  - `buildcraftfactory:heat_exchange`
-  - `buildcraftfactory:tube`
-  - `buildcraftfactory:water_gel`
-- **botany** (4)
+- **botany** (3)
   - `botany:ceramicbrick`
   - `botany:ceramicpattern`
-  - `botany:flower`
   - `botany:machine`
-- **buildcraftcore** (3)
-  - `buildcraftcore:decorated`
-  - `buildcraftcore:marker_path`
-  - `buildcraftcore:marker_volume`
-- **genetics** (3)
-  - `genetics:adv_machine`
-  - `genetics:lab_machine`
-  - `genetics:machine`
+- **buildcraftfactory** (2)
+  - `buildcraftfactory:heat_exchange`
+  - `buildcraftfactory:tube`
+- **computronics** (2)
+  - `computronics:audio_cable`
+  - `computronics:colorful_lamp`
 - **projectred-exploration** (2)
   - `projectred-exploration:barrel`
   - `projectred-exploration:stone_wall`
+- **quark** (2)
+  - `quark:custom_chest`
+  - `quark:custom_chest_trap`
 - **buildcrafttransport** (1)
   - `buildcrafttransport:pipe_holder`
 - **chisel** (1)
   - `chisel:auto_chisel`
-- **computercraft** (1)
-  - `computercraft:cable`
-- **projecte** (1)
-  - `projecte:interdiction_torch`
+- **extrabees** (1)
+  - `extrabees:alveary`
+- **stevescarts** (1)
+  - `stevescarts:upgrade`

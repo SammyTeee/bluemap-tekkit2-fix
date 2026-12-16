@@ -1,9 +1,13 @@
 """Build static models for registry states with directly usable JSON assets."""
 import csv
 import json
+import re
 from collections import defaultdict
 from contextlib import ExitStack
+from io import BytesIO
 from zipfile import ZIP_DEFLATED, ZipFile
+
+from PIL import Image
 
 from build_ore_pack import MODS, ROOT, write_json
 from registry_wood import wood_variant
@@ -18,6 +22,24 @@ def resource(value, group, extension="json"):
     if group == "models/block" and path.startswith("block/"):
         path = path[6:]
     return f"assets/{namespace or 'minecraft'}/{group}/{path}.{extension}"
+
+
+def texture_asset(path, assets):
+    if path in assets:
+        return assets[path].read(path)
+    match = re.fullmatch(r"(assets/railcraft/textures/blocks/brick_[a-z_]+)_([0-5])\.png", path)
+    if not match:
+        raise KeyError(path)
+    prefix, slot = match.groups()
+    sheet_path = f"{prefix}.png"
+    with Image.open(BytesIO(assets[sheet_path].read(sheet_path))) as sheet:
+        height = sheet.height
+        if sheet.width != 6 * height:
+            raise ValueError(f"Unexpected Railcraft brick sheet dimensions: {sheet_path}")
+        x = int(slot) * height
+        tile = BytesIO()
+        sheet.crop((x, 0, x + height, height)).save(tile, "PNG")
+        return tile.getvalue()
 
 
 def flatten_model(source, overrides, assets):
@@ -36,7 +58,8 @@ def flatten_model(source, overrides, assets):
         if "parent" not in model:
             break
         path = resource(model["parent"], "models/block")
-    if not elements:
+    if not elements or not any(sum(start != end for start, end in zip(element["from"], element["to"])) >= 2
+                               for element in elements):
         raise ValueError("Model has no elements")
     included = {}
     face_textures = {}
@@ -51,7 +74,7 @@ def flatten_model(source, overrides, assets):
                 value = textures[value[1:]]
             texture = resource(value, "textures", "png")
             if texture not in included:
-                included[texture] = assets[texture].read(texture)
+                included[texture] = texture_asset(texture, assets)
             key = face_textures.setdefault(value, f"face_{len(face_textures)}")
             face["texture"] = f"#{key}"
     return {"elements": elements, "textures": {key: value for value, key in face_textures.items()}}, included
@@ -64,22 +87,78 @@ def select_variant(data, state):
         if "=" not in selector:
             continue
         required = dict(part.split("=", 1) for part in selector.split(","))
-        if required == state:
-            matches.append(value)
-    variant = matches[0] if len(matches) == 1 else None
-    if set(variants) == {"normal"}:
-        variant = variants["normal"]
-    if isinstance(variant, list) and variant:
-        variant = variant[0]
-    if not isinstance(variant, dict):
+        if required.items() <= state.items():
+            matches.append((len(required), value))
+    exact = [value for count, value in matches if count == len(state)]
+    if len(exact) == 1:
+        return merge_variant(data.get("defaults", {}), exact[0])
+    options = {name: choices for name, choices in variants.items()
+               if name not in {"normal", "inventory"} and "=" not in name}
+    if options and data.get("forge_marker") != 1:
+        raise ValueError("Unsupported variant selector")
+    if matches:
+        score = max(count for count, _ in matches)
+        candidates = [value for count, value in matches if count == score]
+        if len(candidates) != 1:
+            raise ValueError("Ambiguous variant selector")
+        overrides = candidates
+    elif options:
+        overrides = [options[key][state[key]] for key in sorted(options)]
+    elif set(variants) <= {"normal", "inventory"} and "normal" in variants:
+        overrides = [variants["normal"]]
+    else:
         raise ValueError("No matching simple variant")
-    defaults = data.get("defaults", {})
-    merged = defaults | variant
+    return merge_variant(data.get("defaults", {}), *overrides)
+
+
+def merge_variant(defaults, *overrides):
+    merged = defaults.copy()
+    fields = {}
+    for value in overrides:
+        variant = value[0] if isinstance(value, list) and value else value
+        if not isinstance(variant, dict):
+            raise ValueError("No matching simple variant")
+        for field in ("x", "y", "model"):
+            if field in variant and field in fields and fields[field] != variant[field]:
+                raise ValueError("Conflicting blockstate overrides")
+        fields.update(variant)
+        textures = merged.get("textures", {}) | variant.get("textures", {})
+        merged.update(variant)
+        merged["textures"] = textures
     if merged.keys() - {"model", "textures", "x", "y", "uvlock", "weight", "transform"}:
         raise ValueError("Unsupported Forge variant")
     if merged.get("transform", "forge:default-block") != "forge:default-block":
         raise ValueError("Unsupported model transform")
     return merged
+
+
+def matches_condition(condition, state):
+    for prop, value in condition.items():
+        if prop == "OR":
+            if not any(matches_condition(option, state) for option in value):
+                return False
+        elif prop == "AND":
+            if not all(matches_condition(option, state) for option in value):
+                return False
+        elif state.get(prop) not in str(value).lower().split("|"):
+            return False
+    return True
+
+
+def block_variants(source, block, state, assets):
+    if block == "quark:crystal_pane":
+        source = resource(f"quark:{state['variant']}_pane", "blockstates")
+    data = json.loads(assets[source].read(source))
+    if "multipart" not in data:
+        return [select_variant(data, state)]
+    if block.endswith("_wall") and not any(state.get(side) == "true"
+                                             for side in ("north", "east", "south", "west")):
+        state["up"] = "true"
+    variants = [merge_variant({}, part["apply"]) for part in data["multipart"]
+                if matches_condition(part.get("when", {}), state)]
+    if not variants:
+        raise ValueError("No visible multipart geometry")
+    return variants
 
 
 def main():
@@ -121,22 +200,23 @@ def main():
                     if wood is None:
                         if block in covered:
                             break
-                        data = json.loads(assets[source].read(source))
-                        variant = select_variant(data, state)
-                        textures = data.get("defaults", {}).get("textures", {}) | variant.get("textures", {})
+                        variants = block_variants(source, block, state, assets)
                     else:
                         template, selector, textures = wood
                         if selector is None:
-                            variant = {"model": template}
+                            variant = {"model": template, "textures": textures}
                         else:
                             path = resource(template, "blockstates")
                             data = json.loads(assets[path].read(path))
-                            variant = select_variant(data, selector)
-                    model = variant["model"]
-                    model = model if ":" in model else f"minecraft:{model}"
-                    model, included = flatten_model(model, textures, assets)
-                    dependencies.update(included)
-                    converted.append((row["metadata"], model, variant))
+                            variant = select_variant(data, selector) | {"textures": textures}
+                        variants = [variant]
+                    parts = []
+                    for variant in variants:
+                        model, included = flatten_model(variant["model"], variant.get("textures", {}), assets)
+                        dependencies.update(included)
+                        rotation = {key: variant[key] for key in ("x", "y", "uvlock") if key in variant}
+                        parts.append((model, rotation))
+                    converted.append((row["metadata"], parts))
                 if any(raw != released_assets[path].read(path) for path, raw in dependencies.items()
                        if path in released_assets):
                     continue
@@ -145,14 +225,17 @@ def main():
             for path, raw in dependencies.items():
                 if not path.startswith("assets/minecraft/") and path not in pack.NameToInfo:
                     pack.writestr(path, raw)
-            for metadata, model, variant in converted:
+            for metadata, parts in converted:
                 name = f"{block.replace(':', '_')}_{metadata}"
                 target = f"tekkit2_registry_statics:{name}"
-                write_json(pack, f"{BASE}/models/block/{name}.json", model)
-                rotation = {field: variant[field] for field in ("x", "y", "uvlock") if field in variant}
-                write_json(pack, f"{BASE}/blockstates/{name}.json", {
-                    "variants": {"render=static": {"model": target, **rotation}},
-                })
+                models = []
+                for index, (model, rotation) in enumerate(parts):
+                    part = f"{name}_part{index}" if len(parts) > 1 else name
+                    write_json(pack, f"{BASE}/models/block/{part}.json", model)
+                    models.append({"model": f"tekkit2_registry_statics:{part}", **rotation})
+                blockstate = ({"variants": {"render=static": models[0]}} if len(parts) == 1 else
+                              {"multipart": [{"apply": model} for model in models]})
+                write_json(pack, f"{BASE}/blockstates/{name}.json", blockstate)
                 mappings[f"{block}:{metadata}"] = target + "[render=static]"
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
     print(f"{len(mappings)} states across {len({key.rsplit(':', 1)[0] for key in mappings})} blocks")

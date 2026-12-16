@@ -22,6 +22,8 @@ This is a BlueMap resource pack for Tekkit 2 **1.2.6**, Minecraft **1.12.2**, an
 3. Run `inventory/render_yard.ps1 -Version <release-tag> -RenderDirectory <fresh-local-directory>` to generate the fixture, render from the merged ZIP alone, and run the mesh verifier. Test the live quarry and rockets separately if the local Minecraft save contains them. Record the verifier results and unresolved visuals in `WORK-NOTES.md`.
 4. To publish from another machine, use authenticated GitHub release tooling and upload the single verified ZIP from `dist/`. Local scripts inside `dist/` are deliberately untracked. The repository itself contains no release credentials.
 
+After serving the verified yard, generate the local navigation page with `python inventory/build_showcase.py /<yard-url-prefix> /<exhibit-url-prefix> map-viewer/web/showcase/index.html`. The page links each block in the current yard manifest to its camera position.
+
 ## Build and verify
 
 - Read the exact installed mod JARs in `server/mods`. Use the local Forge registry and mod metadata decoding to confirm valid inputs. Use namespaced `namespace:block:metadata` keys in the release because numeric IDs are world-specific.

@@ -39,3 +39,5 @@ __pycache__/
 /map-wood-registry/
 /map-generated-registry/
 /map-live-exhibit/
+/map-shared-models/
+/map-checkpoint/

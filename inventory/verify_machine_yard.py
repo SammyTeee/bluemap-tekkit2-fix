@@ -76,10 +76,13 @@ for filename, namespace in (("tekkit2-registry-statics-1.2.6.zip", "tekkit2_regi
             if key not in unpacked:
                 continue
             name = unpacked[key].split(":", 1)[1].split("[", 1)[0]
-            model = json.loads(pack.read(f"{base}/models/block/{name}.json"))
+            state = json.loads(pack.read(f"{base}/blockstates/{name}.json"))
+            parts = [part["apply"]["model"].split(":", 1)[1] for part in state.get("multipart", [])] or [name]
+            textures_by_part = [json.loads(pack.read(f"{base}/models/block/{part}.json"))["textures"]
+                                for part in parts]
             expected = {f"assets/{namespace}/textures/{path}.png"
-                        for namespace, path in ((value if ":" in value else f"minecraft:{value}").split(":", 1)
-                                                for value in model["textures"].values())}
+                        for textures in textures_by_part for value in textures.values()
+                        for namespace, path in [(value if ":" in value else f"minecraft:{value}").split(":", 1)]}
             if not materials[point] <= expected:
                 raise SystemExit(f"Incorrect registry model textures for {key}: {materials[point] - expected}")
 for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):

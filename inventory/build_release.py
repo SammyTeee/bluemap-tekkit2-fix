@@ -6,7 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "inventory"
-DEST = ROOT / "dist" / "tekkit2-bluemap-1.2.6-v0.1.12.zip"
+DEST = ROOT / "dist" / "tekkit2-bluemap-1.2.6-v0.1.13.zip"
 
 
 def main():

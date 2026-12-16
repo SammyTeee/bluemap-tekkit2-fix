@@ -30,13 +30,13 @@ level-name=diagnostic-world
 $java8 = Resolve-Path runtime/jdk8u514-b01-jre/bin/java.exe
 Push-Location $scan
 try {
-    if (Test-Path blockstates.tsv) {
-        Remove-Item -LiteralPath blockstates.tsv
-    }
-    & $java8 '-Dtekkit.registryExport=blockstates.tsv' -Xms512M -Xmx2G -jar $name nogui
-    if ($LASTEXITCODE -or !(Test-Path blockstates.tsv)) {
+    $report = New-Item -ItemType Directory -Path ("export-" + [DateTime]::UtcNow.ToString('yyyyMMdd-HHmmss'))
+    $output = Join-Path $report.FullName 'blockstates.tsv'
+    & $java8 "-Dtekkit.registryExport=$output" -Xms512M -Xmx2G -jar $name nogui
+    if ($LASTEXITCODE -or !(Test-Path $output)) {
         throw 'Forge did not export the registry'
     }
+    Get-ChildItem $report -Filter '*.tsv' | Copy-Item -Destination $scan -Force
 } finally {
     Pop-Location
 }
