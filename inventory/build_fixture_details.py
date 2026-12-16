@@ -1,6 +1,9 @@
 """Build static models for missing fixtures found in the downloaded world."""
 import json
+from io import BytesIO
 from zipfile import ZIP_DEFLATED, ZipFile
+
+from PIL import Image
 
 from build_ore_pack import MODS, ROOT, write_json
 
@@ -34,6 +37,30 @@ def main():
             for meta, facing in enumerate(FACES):
                 rotation = {k: v for k, v in variants[f"facing={facing}"].items() if k != "model"}
                 add("fairylights:fastener", (meta, meta + 8), f"fastener_{facing}", model, rotation)
+
+        with ZipFile(MODS / "forestry_1.12.2-5.8.2.425.jar") as jar:
+            base = "assets/forestry"
+            variants = json.loads(jar.read(f"{base}/blockstates/candle.json"))["variants"]
+            layers = []
+            for layer in ("stump", "tip"):
+                with Image.open(BytesIO(jar.read(f"{base}/textures/blocks/candle_{layer}_unlit.png"))) as image:
+                    layers.append(image.convert("RGBA"))
+            with BytesIO() as output:
+                Image.alpha_composite(*layers).save(output, "PNG")
+                pack.writestr(f"{BASE}/textures/blocks/candle_unlit.png", output.getvalue())
+            for meta, facing in enumerate(("east", "west", "south", "north", "up"), 1):
+                variant = variants[f"facing={facing},state=off"]
+                leaf = variant["model"].split(":")[1]
+                parent = json.loads(jar.read(f"{base}/models/block/{leaf}.json"))["parent"]
+                model = json.loads(jar.read(f"{base}/models/{parent.split(':')[1]}.json"))
+                model["elements"] = model["elements"][:3]
+                model["textures"] = {"candle": f"{NS}:blocks/candle_unlit", "particle": "#candle"}
+                for element in model["elements"]:
+                    for face in element["faces"].values():
+                        face["texture"] = "#candle"
+                        face.pop("tintindex", None)
+                rotation = {key: value for key, value in variant.items() if key != "model"}
+                add("forestry:candle", (meta,), f"candle_{facing}", model, rotation)
 
         with ZipFile(MODS / "Quark-r1.6-185-technic.jar") as jar:
             texture = "assets/quark/textures/blocks/chests/birch.png"

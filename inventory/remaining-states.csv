@@ -681,11 +681,6 @@ forestry:butterfly_chest,2,{facing=north}
 forestry:butterfly_chest,3,{facing=south}
 forestry:butterfly_chest,4,{facing=west}
 forestry:butterfly_chest,5,{facing=east}
-forestry:candle,1,"{facing=east, state=off}"
-forestry:candle,2,"{facing=west, state=off}"
-forestry:candle,3,"{facing=south, state=off}"
-forestry:candle,4,"{facing=north, state=off}"
-forestry:candle,5,"{facing=up, state=off}"
 forestry:carpenter,0,{facing=down}
 forestry:carpenter,1,{facing=up}
 forestry:carpenter,2,{facing=north}

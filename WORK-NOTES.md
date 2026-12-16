@@ -198,3 +198,7 @@ Added 16 regular and reinforced Blockcraftery inner corner models and 166 Extra 
 ## v0.1.18 ProjectRed stone walls
 
 Added twelve ProjectRed Exploration stone wall materials as static posts. Adjacent arms depend on neighbor state and are omitted. Verified the basalt cobblestone post mesh and texture at (-510, 71, 182) in http://localhost:8100/asdasd-detail-v7/. This map retains the snapshot overlay and runs with one renderer and one web server. The last full regression yard remains http://localhost:8100/machines-v18/. The NASA Workbench remains open.
+
+## v0.1.19 Forestry candles
+
+Added the five saved Forestry candle facings using the original white, unlit candle artwork and mount geometry. Tile-entity color and flame state are approximated by the white, unlit appearance. Verified candle texture and geometry at (-547, 64, 233) in http://localhost:8100/asdasd-detail-v8/. The previous renderer was replaced. The last full regression yard is http://localhost:8100/machines-v18/. The NASA Workbench multiblock remains open.

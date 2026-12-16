@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-231 registered block IDs across 34 namespaces have no explicit mapping in the pack.
+230 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,593 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,588 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -75,7 +75,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 
 ## Namespaces with partial mappings
 
-- **forestry** (54)
+- **forestry** (53)
   - `forestry:alveary.fan`
   - `forestry:alveary.heater`
   - `forestry:alveary.hygro`
@@ -95,7 +95,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:bee_house`
   - `forestry:bottler`
   - `forestry:butterfly_chest`
-  - `forestry:candle`
   - `forestry:carpenter`
   - `forestry:centrifuge`
   - `forestry:cocoon`
