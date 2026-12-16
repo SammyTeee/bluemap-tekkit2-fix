@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-230 registered block IDs across 34 namespaces have no explicit mapping in the pack.
+229 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,588 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,572 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -181,7 +181,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `blockcraftery:editable_trap_door_reinforced`
   - `blockcraftery:editable_wall`
   - `blockcraftery:editable_wall_reinforced`
-- **railcraft** (24)
+- **railcraft** (23)
   - `railcraft:actuator`
   - `railcraft:admin_steam_producer`
   - `railcraft:boiler_firebox_fluid`
@@ -197,7 +197,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `railcraft:engine_steam_low`
   - `railcraft:glass`
   - `railcraft:manipulator`
-  - `railcraft:post_metal`
   - `railcraft:ritual`
   - `railcraft:signal`
   - `railcraft:steam_turbine`

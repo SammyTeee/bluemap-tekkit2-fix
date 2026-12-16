@@ -202,3 +202,7 @@ Added twelve ProjectRed Exploration stone wall materials as static posts. Adjace
 ## v0.1.19 Forestry candles
 
 Added the five saved Forestry candle facings using the original white, unlit candle artwork and mount geometry. Tile-entity color and flame state are approximated by the white, unlit appearance. Verified candle texture and geometry at (-547, 64, 233) in http://localhost:8100/asdasd-detail-v8/. The previous renderer was replaced. The last full regression yard is http://localhost:8100/machines-v18/. The NASA Workbench multiblock remains open.
+
+## v0.1.20 Railcraft metal posts
+
+Added all 16 painted Railcraft metal post states using the installed full-column model and Railcraft dye colors. Side bars depend on adjacent blocks and are omitted. Verified the expected column width and texture at (-478, 98, 244) in http://localhost:8100/asdasd-detail-v9/. The previous renderer was replaced. The last full regression yard is http://localhost:8100/machines-v18/. The NASA Workbench remains open.

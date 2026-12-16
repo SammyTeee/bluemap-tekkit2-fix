@@ -102,6 +102,22 @@ def main():
             "parent": "minecraft:block/cube_all",
             "textures": {"all": "projectred:blocks/lighting/lampon/15"},
         })
+        # Railcraft's EnumColor RGB values in saved metadata order.
+        railcraft_colors = (
+            16383998, 16351261, 13061821, 3847130, 16701501, 8439583,
+            15961002, 4673362, 10329495, 1481884, 8991416, 3949738,
+            8606770, 6192150, 11546150, 1908001,
+        )
+        with ZipFile(MODS / "railcraft-12.1.0-beta-8.2.1-technic.jar") as jar:
+            base = "assets/railcraft"
+            model = json.loads(jar.read(f"{base}/models/block/post_column.json"))
+            texture = f"{base}/textures/blocks/post_metal_painted.png"
+            pack.writestr(texture, jar.read(texture))
+            model["textures"]["texture"] = "railcraft:blocks/post_metal_painted"
+        for meta, color in enumerate(railcraft_colors):
+            state = add("railcraft:post_metal", (meta,), f"metal_post_{meta}", model)
+            colors[state] = f"#{color:06x}"
+
         write_json(pack, "pack.mcmeta", {"pack": {"pack_format": 3, "description": "Static Tekkit 2 fixtures"}})
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
         write_json(pack, f"{BASE}/bluemap/blockProperties.json", properties)
