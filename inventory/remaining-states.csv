@@ -464,12 +464,6 @@ computronics:colorful_lamp,12,"{brightness=12, bundled=true}"
 computronics:colorful_lamp,13,"{brightness=13, bundled=true}"
 computronics:colorful_lamp,14,"{brightness=14, bundled=true}"
 computronics:colorful_lamp,15,"{brightness=15, bundled=true}"
-craftingtableiv:craftingtableiv,0,{facing=down}
-craftingtableiv:craftingtableiv,1,{facing=up}
-craftingtableiv:craftingtableiv,2,{facing=north}
-craftingtableiv:craftingtableiv,3,{facing=south}
-craftingtableiv:craftingtableiv,4,{facing=west}
-craftingtableiv:craftingtableiv,5,{facing=east}
 debark:debarked_log_minecraft_log2,8,"{axis=x, variant=2}"
 debark:debarked_log_minecraft_log2,9,"{axis=y, variant=2}"
 debark:debarked_log_minecraft_log2,10,"{axis=z, variant=2}"

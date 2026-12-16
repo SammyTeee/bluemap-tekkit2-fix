@@ -25,6 +25,8 @@ ic2_faces = defaultdict(set)
 launch_faces = defaultdict(set)
 slants = set()
 corners = defaultdict(set)
+table_doors = defaultdict(set)
+table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
     match = re.fullmatch(r"x(-?\d(?:/\d)*)/z(-?\d(?:/\d)*)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
@@ -47,6 +49,12 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if texture == table_atlas and key.startswith("craftingtableiv:") and abs(normals[i + 1]) < 0.1:
+                    spans = [round((max(positions[i + 3*v + axis] for v in range(3)) -
+                                    min(positions[i + 3*v + axis] for v in range(3))) * 16)
+                             for axis in range(3)]
+                    if spans[1] == 16 and max(spans[0], spans[2]) == 13:
+                        table_doors[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if key.startswith(('blockcraftery:editable_outer_corner:', 'blockcraftery:editable_outer_corner_reinforced:')) and normals[i + 1] > 0.9:
                     for v in range(3):
                         corners[key].add(tuple(round(positions[i + 3*v + axis] + offset[axis] - point[axis], 5) for axis in range(3)))
@@ -100,6 +108,11 @@ for point, key in placements.items():
     if point in invisible:
         continue
     namespace = key.split(":", 1)[0]
+    if namespace == "craftingtableiv":
+        metadata = int(key.rsplit(":", 1)[1])
+        door = ((1, 0, 0), (1, 0, 0), (0, 0, -1), (0, 0, 1), (-1, 0, 0), (1, 0, 0))[metadata]
+        if materials[point] != {table_atlas} or door not in table_doors[key]:
+            raise SystemExit(f"Incorrect CraftingTable IV atlas or door orientation for {key}")
     if key not in registry_states and namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
         asset_namespace = "tekkit2_terrain" if key in terrain_states else namespace
         if not any(texture.startswith(f"assets/{asset_namespace}/") for texture in materials[point]):

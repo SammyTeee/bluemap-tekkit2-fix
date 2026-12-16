@@ -2896,6 +2896,12 @@ computronics:ticket_machine:0,tekkit2_registry_statics:computronics_ticket_machi
 computronics:ticket_machine:1,tekkit2_registry_statics:computronics_ticket_machine_1[render=static],tekkit2-registry-statics-1.2.6.zip,static models selected from Forge metadata and installed JSON assets
 computronics:ticket_machine:2,tekkit2_registry_statics:computronics_ticket_machine_2[render=static],tekkit2-registry-statics-1.2.6.zip,static models selected from Forge metadata and installed JSON assets
 computronics:ticket_machine:3,tekkit2_registry_statics:computronics_ticket_machine_3[render=static],tekkit2-registry-statics-1.2.6.zip,static models selected from Forge metadata and installed JSON assets
+craftingtableiv:craftingtableiv:0,tekkit2_fixtures:crafting_table_iv_0[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
+craftingtableiv:craftingtableiv:1,tekkit2_fixtures:crafting_table_iv_1[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
+craftingtableiv:craftingtableiv:2,tekkit2_fixtures:crafting_table_iv_2[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
+craftingtableiv:craftingtableiv:3,tekkit2_fixtures:crafting_table_iv_3[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
+craftingtableiv:craftingtableiv:4,tekkit2_fixtures:crafting_table_iv_4[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
+craftingtableiv:craftingtableiv:5,tekkit2_fixtures:crafting_table_iv_5[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
 debark:debarked_log_extratrees_logs_0:0,tekkit2_generated:debark_debarked_log_extratrees_logs_0_0[render=static],tekkit2-generated-assets-1.2.6.zip,static Debark logs and fluids from Forge registry data
 debark:debarked_log_extratrees_logs_0:1,tekkit2_generated:debark_debarked_log_extratrees_logs_0_1[render=static],tekkit2-generated-assets-1.2.6.zip,static Debark logs and fluids from Forge registry data
 debark:debarked_log_extratrees_logs_0:10,tekkit2_generated:debark_debarked_log_extratrees_logs_0_10[render=static],tekkit2-generated-assets-1.2.6.zip,static Debark logs and fluids from Forge registry data

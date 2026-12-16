@@ -12,6 +12,36 @@ BASE = f"assets/{NS}"
 FACES = ("down", "up", "north", "south", "west", "east")
 
 
+def crafting_table_elements():
+    # ModelCraftingTableIV's closed ModelRenderer boxes, with its atlas offsets.
+    boxes = (
+        ((-7, 0, -7), (9, 16, 14), (0, 0)),
+        ((6, 0, -6), (1, 16, 13), (96, 0)),
+        ((2, 0, -7), (4, 16, 1), (61, 0)),
+        ((2, 0, 6), (4, 16, 1), (71, 0)),
+        ((2, 0, -6), (4, 1, 12), (0, 46)),
+        ((2, 15, -6), (4, 1, 12), (0, 33)),
+        ((-2, -1, 3.5), (5, 1, 3), (61, 23)),
+    )
+    for (x, y, z), (width, height, depth), (u, v) in boxes:
+        # The renderer flips X and Y and centers the model in the block.
+        strip = v + depth
+        uv = {
+            "west": (u, strip, u + depth, strip + height),
+            "north": (u + depth, strip, u + depth + width, strip + height),
+            "east": (u + depth + width, strip, u + 2 * depth + width, strip + height),
+            "south": (u + 2 * depth + width, strip, u + 2 * depth + 2 * width, strip + height),
+            "up": (u + depth, v, u + depth + width, strip),
+            "down": (u + depth + width, v, u + depth + 2 * width, strip),
+        }
+        yield {
+            "from": [8 - x - width, 16 - y - height, 8 + z],
+            "to": [8 - x, 16 - y, 8 + z + depth],
+            "faces": {face: {"texture": "#atlas", "uv": [edge / 8 for edge in rect]}
+                      for face, rect in uv.items()},
+        }
+
+
 def main():
     mappings = {}
     properties = {}
@@ -27,6 +57,23 @@ def main():
             for meta in metas:
                 mappings[f"{block}:{meta}"] = state + "[render=static]"
             return state
+
+        with ZipFile(MODS / "CraftingTableIV-1.12.2-1.5.123-technic.jar") as jar:
+            source = "assets/craftingtableiv/blocktextures/ctiv.png"
+            with Image.open(BytesIO(jar.read(source))) as image:
+                if image.size != (128, 64):
+                    raise ValueError("Unexpected CraftingTable IV atlas size")
+                atlas = Image.new("RGBA", (128, 128))
+                atlas.paste(image.convert("RGBA"))
+            data = BytesIO()
+            atlas.save(data, format="PNG")
+            pack.writestr(f"{BASE}/textures/blocks/crafting_table_iv.png", data.getvalue())
+            model = {
+                "textures": {"atlas": f"{NS}:blocks/crafting_table_iv"},
+                "elements": list(crafting_table_elements()),
+            }
+            for meta, rotation in enumerate((180, 180, 90, 270, 0, 180)):
+                add("craftingtableiv:craftingtableiv", (meta,), f"crafting_table_iv_{meta}", model, {"y": rotation})
 
         with ZipFile(MODS / "fairylights-2.2.0-1.12.2.jar") as jar:
             base = "assets/fairylights"
