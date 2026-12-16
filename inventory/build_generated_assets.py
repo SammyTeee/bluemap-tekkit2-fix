@@ -82,7 +82,9 @@ def buildcraft_fluid(assets, block, face):
 
 def main():
     with (OUT / "processed-mappings.csv").open(encoding="utf-8", newline="") as handle:
-        covered = {row["mapping_key"] for row in csv.DictReader(handle) if row["pack"] != PACK.name}
+        other_states = {row["mapping_key"]: row["render_state"] for row in csv.DictReader(handle)
+                        if row["pack"] != PACK.name}
+        covered = set(other_states)
     rows = {(row["block"], row["metadata"]): row for row in table("blockstates.tsv")
             if row["metadata"] == row["roundtrip"]}
     mappings, properties = {}, {}
@@ -185,6 +187,25 @@ def main():
                         face.pop("tintindex", None)
                 rotation = {key: variant[key] for key in ("x", "y", "uvlock") if key in variant}
                 write_state(key, block_name(key), geometry, **rotation)
+
+        # Forestry's fruit-leaf registry uses a different species grouping.
+        # Reuse the exported normal foliage for the same species; fruit
+        # overlays depend on tile data and are intentionally omitted.
+        species_states = {}
+        for row in table("tree-decorations.tsv"):
+            if row["kind"] != "leaf" or not row["block"].startswith("forestry:leaves.default."):
+                continue
+            key = f"{row['block']}:{row['metadata']}"
+            target = mappings.get(key) or other_states.get(key)
+            if target:
+                species_states.setdefault(row["species"], target)
+        for (block, metadata), row in rows.items():
+            if not block.startswith("forestry:leaves.default.fruit."):
+                continue
+            key = f"{block}:{metadata}"
+            species = state_properties(row).get("variant")
+            if key not in covered and species in species_states:
+                mappings[key] = species_states[species]
 
         levels = defaultdict(list)
         for (block, metadata), row in rows.items():

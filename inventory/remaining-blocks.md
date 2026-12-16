@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-255 registered block IDs across 37 namespaces have no explicit mapping in the pack.
+251 registered block IDs across 37 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,855 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,822 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -81,7 +81,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 
 ## Namespaces with partial mappings
 
-- **forestry** (57)
+- **forestry** (54)
   - `forestry:alveary.fan`
   - `forestry:alveary.heater`
   - `forestry:alveary.hygro`
@@ -117,9 +117,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:fermenter`
   - `forestry:ffarm`
   - `forestry:habitat_former`
-  - `forestry:leaves`
-  - `forestry:leaves.default.fruit.0`
-  - `forestry:leaves.default.fruit.1`
   - `forestry:mailbox`
   - `forestry:moistener`
   - `forestry:pods.banana`
@@ -252,8 +249,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `chiselsandbits:chiseled_sand`
   - `chiselsandbits:chiseled_snow`
   - `chiselsandbits:chiseled_wood`
-- **galacticraftcore** (11)
-  - `galacticraftcore:block_multi`
+- **galacticraftcore** (10)
   - `galacticraftcore:boss_spawner`
   - `galacticraftcore:compact_workbench`
   - `galacticraftcore:platform`

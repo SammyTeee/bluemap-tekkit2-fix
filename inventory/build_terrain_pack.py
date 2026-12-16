@@ -43,9 +43,12 @@ def main():
         ):
             add(f"forestry:leaves.default.{group}", metas, name, MODS / FORESTRY,
                 "assets/forestry/textures/blocks/leaves/conifers.fancy.png", tint)
-        add("ic2:leaves", (3, 7, 11, 15), "rubber_leaves",
+        add("ic2:leaves", (0, 1, 2, 3, 7, 11, 15), "rubber_leaves",
             ROOT / "map/data/minecraft-client-1.12.0.jar",
             "assets/minecraft/textures/blocks/leaves_birch.png", "@foliage")
+        # Genetic Forestry leaves carry their actual species in a tile entity.
+        add("forestry:leaves", (0, 4, 8, 12), "genetic_leaves",
+            MODS / FORESTRY, "assets/forestry/textures/blocks/leaves/deciduous.fancy.png", "@foliage")
 
         for meta, name in enumerate((
             "marble", "marble_brick", "basalt_cobble", "basalt", "basalt_brick",

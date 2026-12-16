@@ -73,12 +73,15 @@ def main(data):
 
 def verify_launch_pads(data):
     pads = {(35, 96, z) for z in (-50, -43, -36)}
-    placed = dict(lookup_blocks(pads))
-    if placed != dict.fromkeys(pads, "galacticraftcore:landing_pad_full:0"):
-        raise SystemExit("An assembled launch pad is missing from the test world")
-    rendered = rendered_material(data, PAD, pads)
-    if not pads <= rendered.keys():
-        raise SystemExit(f"Missing launch pad geometry at {sorted(pads - rendered.keys())}")
+    cells = {(x + dx, y, z + dz) for x, y, z in pads for dx in (-1, 0, 1) for dz in (-1, 0, 1)}
+    placed = dict(lookup_blocks(cells))
+    expected_blocks = {cell: "galacticraftcore:landing_pad_full:0" if cell in pads
+                       else "galacticraftcore:block_multi:2" for cell in cells}
+    if placed != expected_blocks:
+        raise SystemExit("An assembled launch pad cell is missing from the test world")
+    rendered = rendered_material(data, PAD, cells)
+    if not cells <= rendered.keys():
+        raise SystemExit(f"Missing launch pad geometry at {sorted(cells - rendered.keys())}")
     expected = {"galacticraftcore:rocket_t1": -50, "galacticraftplanets:rocket_t2": -43,
                 "galacticraftplanets:rocket_t3": -36}
     parked = set()
@@ -91,7 +94,7 @@ def verify_launch_pads(data):
                     parked.add(name)
     if parked != expected.keys():
         raise SystemExit(f"Missing parked rocket entities: {sorted(expected.keys() - parked)}")
-    print("Verified three assembled rocket pads in BlueMap and their parked rockets in the Minecraft save.")
+    print("Verified all 27 cells of three assembled rocket pads and their parked rockets in the Minecraft save.")
 
 
 if __name__ == "__main__":

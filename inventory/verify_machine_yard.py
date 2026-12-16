@@ -46,7 +46,7 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
-                if key.startswith(("galacticraftcore:landing_pad", "zettaindustries:quarryfixer:")):
+                if key.startswith(("galacticraftcore:landing_pad", "galacticraftcore:block_multi:", "zettaindustries:quarryfixer:")):
                     normal = tuple(round(v) for v in normals[i:i + 3])
                     launch_faces[key].add((texture.rsplit("/", 1)[-1], normal, positions[i+1]))
                 if texture.startswith("assets/tekkit2_ic2_machines/"):
@@ -89,10 +89,13 @@ for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
     name = f"buildcraftbuilders:quarry:{meta}"
     if name in placements.values() and fronts[name] != {expected}:
         raise SystemExit(f"Quarry orientation incorrect for {name}: {fronts[name]}")
+with ZipFile(ROOT / "inventory/tekkit2-terrain-1.2.6.zip") as pack:
+    terrain_states = set(json.loads(pack.read("assets/tekkit2_terrain/bluemap/blockIds.json")))
 for point, key in placements.items():
     namespace = key.split(":", 1)[0]
     if key not in registry_states and namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
-        if not any(texture.startswith(f"assets/{namespace}/") for texture in materials[point]):
+        asset_namespace = "tekkit2_terrain" if key in terrain_states else namespace
+        if not any(texture.startswith(f"assets/{asset_namespace}/") for texture in materials[point]):
             raise SystemExit(f"No expected {namespace} material on {key} at {point}")
 
 for meta, expected in enumerate(((0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, -1), (1, 0, 0), (-1, 0, 0))):
@@ -125,6 +128,10 @@ for key in placements.values():
         texture = "landing_pad" if meta == "0" else "buggy_pad" + ("_full" if block.endswith("_full") else "")
         if (texture + ".png", (0, 1, 0), height) not in launch_faces[key]:
             raise SystemExit(f"Incorrect landing pad texture or height for {key}")
+    if key in {"galacticraftcore:block_multi:2", "galacticraftcore:block_multi:6"}:
+        texture = "landing_pad.png" if key.endswith(":2") else "buggy_pad_full.png"
+        if (texture, (0, 1, 0), 65.25) not in launch_faces[key]:
+            raise SystemExit(f"Incorrect assembled pad edge for {key}")
     if key.startswith("zettaindustries:quarryfixer:"):
         meta = int(key.rsplit(":", 1)[1])
         top = "quarry_fixer_top_" + ("on" if meta & 1 else "off") + "_1.png"

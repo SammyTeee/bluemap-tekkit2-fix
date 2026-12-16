@@ -978,34 +978,6 @@ forestry:habitat_former,2,{facing=north}
 forestry:habitat_former,3,{facing=south}
 forestry:habitat_former,4,{facing=west}
 forestry:habitat_former,5,{facing=east}
-forestry:leaves,0,"{check_decay=false, decayable=true}"
-forestry:leaves,4,"{check_decay=false, decayable=false}"
-forestry:leaves,8,"{check_decay=true, decayable=true}"
-forestry:leaves,12,"{check_decay=true, decayable=false}"
-forestry:leaves.default.fruit.0,0,"{check_decay=false, decayable=true, variant=oak}"
-forestry:leaves.default.fruit.0,1,"{check_decay=false, decayable=true, variant=walnut}"
-forestry:leaves.default.fruit.0,2,"{check_decay=false, decayable=true, variant=chestnut}"
-forestry:leaves.default.fruit.0,3,"{check_decay=false, decayable=true, variant=cherry}"
-forestry:leaves.default.fruit.0,4,"{check_decay=false, decayable=false, variant=oak}"
-forestry:leaves.default.fruit.0,5,"{check_decay=false, decayable=false, variant=walnut}"
-forestry:leaves.default.fruit.0,6,"{check_decay=false, decayable=false, variant=chestnut}"
-forestry:leaves.default.fruit.0,7,"{check_decay=false, decayable=false, variant=cherry}"
-forestry:leaves.default.fruit.0,8,"{check_decay=true, decayable=true, variant=oak}"
-forestry:leaves.default.fruit.0,9,"{check_decay=true, decayable=true, variant=walnut}"
-forestry:leaves.default.fruit.0,10,"{check_decay=true, decayable=true, variant=chestnut}"
-forestry:leaves.default.fruit.0,11,"{check_decay=true, decayable=true, variant=cherry}"
-forestry:leaves.default.fruit.0,12,"{check_decay=true, decayable=false, variant=oak}"
-forestry:leaves.default.fruit.0,13,"{check_decay=true, decayable=false, variant=walnut}"
-forestry:leaves.default.fruit.0,14,"{check_decay=true, decayable=false, variant=chestnut}"
-forestry:leaves.default.fruit.0,15,"{check_decay=true, decayable=false, variant=cherry}"
-forestry:leaves.default.fruit.1,0,"{check_decay=false, decayable=true, variant=lemon}"
-forestry:leaves.default.fruit.1,1,"{check_decay=false, decayable=true, variant=plum}"
-forestry:leaves.default.fruit.1,4,"{check_decay=false, decayable=false, variant=lemon}"
-forestry:leaves.default.fruit.1,5,"{check_decay=false, decayable=false, variant=plum}"
-forestry:leaves.default.fruit.1,8,"{check_decay=true, decayable=true, variant=lemon}"
-forestry:leaves.default.fruit.1,9,"{check_decay=true, decayable=true, variant=plum}"
-forestry:leaves.default.fruit.1,12,"{check_decay=true, decayable=false, variant=lemon}"
-forestry:leaves.default.fruit.1,13,"{check_decay=true, decayable=false, variant=plum}"
 forestry:mailbox,0,{facing=down}
 forestry:mailbox,1,{facing=up}
 forestry:mailbox,2,{facing=north}
@@ -1160,11 +1132,9 @@ forgemultipartcbe:multipart_block,0,{}
 galacticraftcore:basic_block_core,3,{basictype=deco_block_0}
 galacticraftcore:block_multi,0,"{rendertype=0, type=solar}"
 galacticraftcore:block_multi,1,"{rendertype=0, type=ss_base}"
-galacticraftcore:block_multi,2,"{rendertype=0, type=rocket_pad}"
 galacticraftcore:block_multi,3,"{rendertype=0, type=nasa_workbench}"
 galacticraftcore:block_multi,4,"{rendertype=0, type=solar_panel}"
 galacticraftcore:block_multi,5,"{rendertype=0, type=cryo_chamber}"
-galacticraftcore:block_multi,6,"{rendertype=0, type=buggy_pad}"
 galacticraftcore:block_multi,7,"{rendertype=0, type=miner_base}"
 galacticraftcore:block_multi,8,"{rendertype=0, type=dish_large}"
 galacticraftcore:block_multi,9,"{rendertype=0, type=laser_turret}"
@@ -1458,9 +1428,6 @@ ic2:chargepad,12,"{active=false, metadata=12}"
 ic2:chargepad,13,"{active=false, metadata=13}"
 ic2:chargepad,14,"{active=false, metadata=14}"
 ic2:chargepad,15,"{active=false, metadata=15}"
-ic2:leaves,0,"{check_decay=false, decayable=false}"
-ic2:leaves,1,"{check_decay=false, decayable=true}"
-ic2:leaves,2,"{check_decay=true, decayable=false}"
 ironchest:iron_chest,8,{variant=wood}
 ironchest:iron_shulker_box_black,7,{variant=vanilla}
 ironchest:iron_shulker_box_blue,7,{variant=vanilla}

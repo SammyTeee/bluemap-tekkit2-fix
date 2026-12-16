@@ -53,6 +53,13 @@ def main():
                     rotation = {axis: variant[axis] for axis in ("x", "y") if axis in variant}
                     state(jar, key, meta, model, rotation)
 
+            # The eight surrounding cells of an assembled pad are saved as
+            # BlockMulti dummy blocks, not as landing_pad_full blocks.
+            variants = read_json(jar, "galacticraftcore:landing_pad_full", "blockstates")["variants"]
+            for meta, kind in ((2, "rocket"), (6, "buggy")):
+                model = read_json(jar, variants[f"type={kind}"]["model"], "models/block")
+                state(jar, "galacticraftcore:block_multi", meta, model, {})
+
         with ZipFile(MODS / "zettaindustries-1.3-1.12.2-166.jar") as jar:
             key = "zettaindustries:quarryfixer"
             data = read_json(jar, key, "blockstates")
