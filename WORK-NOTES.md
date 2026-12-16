@@ -134,3 +134,11 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 ## v0.1.9
 
 Baked 134 Chisel sandstone, stone brick, Nether brick and netherrack states. The merged ZIP contains 1,815 mappings. BlueMap verified 1,552 fixture placements, including the 24 slant states and all four quarry fronts, with no pink material. The local fixture is at http://localhost:8100/machines-v11/. Connected textures use static artwork. The backlog still lists 1,803 registry IDs without explicit mappings. Next, extend Chisel coverage and use the installed Forge runtime to inventory metadata variants across mods.
+
+## v0.1.10
+
+The Forge diagnostic exporter records every metadata input, the metadata it encodes back to, and the decoded state properties. It exported 36,576 rows for 2,286 registered IDs. The static pack builder converted 1,854 round-tripping states across 361 previously unmapped IDs using the installed blockstates and textures. The merged ZIP contains 3,673 mappings. The verifier checked 3,410 placements, their texture assignments, 24 slants, and four quarry facings. The local yard is at http://localhost:8100/machines-v12/. The registry backlog lists 1,441 IDs without explicit mappings.
+
+Added static renderings for the four BuildCraft engines and extended the original quarry frame lattice to all six faces of each frame block. This joins neighboring frames and leaves static struts on unused sides. The raised quarry at (16, 96, -56) in the existing local test world is powered by a Creative Engine. A Teleport Tether keeps the plot ticking with no players connected. BuildCraft built 92 frame blocks and mined 81 cobblestone into the chest on top. The 9 by 9 bedrock floor stayed intact. The live-world mesh check confirmed all 92 frames and their shared edges at http://localhost:8100/powered-quarry/#world:16:98:-50:32:-2.96:0.6:0:0:perspective. BlueMap 1.5.5 needed a render bound of -512 along Z to include the negative region containing the plot. The moving gantry and drill are still renderer gaps. Engine models use a fixed facing and piston position. Parked and flying Galacticraft rockets are entities and still need renderer support.
+
+Next, use Forestry and Extra Trees shared wood assets with their exported species and orientations. Existing work remains indexed by exact ID and metadata.

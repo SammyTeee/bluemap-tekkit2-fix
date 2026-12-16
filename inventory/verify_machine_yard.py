@@ -37,8 +37,6 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
         texture = textures[group["materialIndex"]]["id"]
         if texture == "assets/bluemap/textures/blocks/missing.png" and group["count"]:
             raise SystemExit(f"Pink fallback in {tile}")
-        if texture == "assets/minecraft/textures/blocks/stone.png":
-            continue
         for vertex in range(group["start"], group["start"] + group["count"], 3):
             i = 3 * vertex
             point = tuple(math.floor(offset[a] + (positions[i+a] + positions[i+3+a] + positions[i+6+a]) / 3
@@ -63,13 +61,29 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
 missing = set(placements) - materials.keys()
 if missing:
     raise SystemExit(f"No machine geometry at {[(point, placements[point]) for point in sorted(missing)]}")
+registry_pack = ROOT / "inventory/tekkit2-registry-statics-1.2.6.zip"
+registry_states = {}
+if registry_pack.exists():
+    with ZipFile(registry_pack) as pack:
+        base = "assets/tekkit2_registry_statics"
+        registry_states = json.loads(pack.read(f"{base}/bluemap/blockIds.json"))
+        for point, key in placements.items():
+            if key not in registry_states:
+                continue
+            name = registry_states[key].split(":", 1)[1].split("[", 1)[0]
+            model = json.loads(pack.read(f"{base}/models/block/{name}.json"))
+            expected = {f"assets/{namespace}/textures/{path}.png"
+                        for namespace, path in ((value if ":" in value else f"minecraft:{value}").split(":", 1)
+                                                for value in model["textures"].values())}
+            if not materials[point] <= expected:
+                raise SystemExit(f"Incorrect registry model textures for {key}: {materials[point] - expected}")
 for meta, expected in enumerate(((0, 0, 1), (-1, 0, 0), (0, 0, -1), (1, 0, 0))):
     name = f"buildcraftbuilders:quarry:{meta}"
     if name in placements.values() and fronts[name] != {expected}:
         raise SystemExit(f"Quarry orientation incorrect for {name}: {fronts[name]}")
 for point, key in placements.items():
     namespace = key.split(":", 1)[0]
-    if namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
+    if key not in registry_states and namespace in {"railcraft", "industrialforegoing", "galacticraftcore"}:
         if not any(texture.startswith(f"assets/{namespace}/") for texture in materials[point]):
             raise SystemExit(f"No expected {namespace} material on {key} at {point}")
 
