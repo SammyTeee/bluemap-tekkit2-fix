@@ -1222,7 +1222,6 @@ railcraft:worldspike,0,"{enabled=true, variant=worldspike_admin}"
 railcraft:worldspike,1,"{enabled=true, variant=worldspike_passive}"
 railcraft:worldspike,2,"{enabled=true, variant=worldspike_personal}"
 railcraft:worldspike,3,"{enabled=true, variant=worldspike_standard}"
-reforged:caltrop,0,{}
 statues:statue,0,{main=true}
 statues:statue,1,{main=false}
 stevescarts:upgrade,0,"{connected=false, facing=down, type=0}"
@@ -1237,4 +1236,3 @@ stevescarts:upgrade,10,"{connected=true, facing=north, type=0}"
 stevescarts:upgrade,11,"{connected=true, facing=south, type=0}"
 stevescarts:upgrade,12,"{connected=true, facing=west, type=0}"
 stevescarts:upgrade,13,"{connected=true, facing=east, type=0}"
-translocators:craftinggrid,0,{}

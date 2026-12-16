@@ -33,6 +33,10 @@ table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
 forestry_fronts = defaultdict(set)
 detector_fronts = defaultdict(set)
 rail_slopes = set()
+caltrop_normals = set()
+grid_faces = set()
+grid_texture = "assets/translocators/textures/blocks/crafting_grid.png"
+caltrop_texture = "assets/tekkit2_fixtures/textures/blocks/caltrop.png"
 forestry_front_textures = {
     "apiary": "assets/forestry/textures/blocks/apiary.2.png",
     "bee_house": "assets/forestry/textures/blocks/beehouse.2.png",
@@ -53,13 +57,18 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
             raise SystemExit(f"Pink fallback in {tile}")
         for vertex in range(group["start"], group["start"] + group["count"], 3):
             i = 3 * vertex
+            inward = 0.0001 if texture == grid_texture else 0.01
             point = tuple(math.floor(offset[a] + (positions[i+a] + positions[i+3+a] + positions[i+6+a]) / 3
-                          - normals[i+a] / 100) for a in range(3))
+                          - normals[i+a] * inward) for a in range(3))
             if point in placements:
                 materials[point].add(texture)
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if key == "reforged:caltrop:0" and texture == caltrop_texture:
+                    caltrop_normals.add(tuple(round(n, 3) for n in normals[i:i+3]))
+                if key == "translocators:craftinggrid:0" and texture == grid_texture and normals[i+1] > 0.99:
+                    grid_faces.add(round(positions[i+1] - point[1], 4))
                 if key.startswith("blockcraftery:editable_") and "/tekkit2_slants/" in texture:
                     for v in range(3):
                         frame_vertices[key].add(tuple(round(
@@ -96,6 +105,13 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                     laser_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/quarry/normal/front.png"):
                     fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
+
+if "reforged:caltrop:0" in placements.values() and sum(
+    abs(x) > 0.1 and abs(z) > 0.1 for x, _, z in caltrop_normals
+) < 8:
+    raise SystemExit(f"Missing rotated caltrop faces: {sorted(caltrop_normals)}")
+if "translocators:craftinggrid:0" in placements.values() and grid_faces != {0.001}:
+    raise SystemExit(f"Incorrect Translocators crafting grid faces: {sorted(grid_faces)}")
 
 for point, key in placements.items():
     if not key.startswith("blockcraftery:editable_"):

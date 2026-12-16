@@ -1,6 +1,7 @@
 """Build static models for missing fixtures found in the downloaded world."""
 import json
 from io import BytesIO
+from math import degrees
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from PIL import Image
@@ -43,6 +44,37 @@ def crafting_table_elements():
         }
 
 
+def caltrop_elements():
+    # ModelCaltrop uses four ModelRenderer boxes on the same atlas origin.
+    # The tile renderer's 1.5 block Y translation cancels the -24 pixel pivot.
+    for (x, z), (width, height, depth), angle in (
+        ((0, 0), (3, 1, 1), 0),
+        ((-0.5, 0.4), (1, 1, 3), -0.5462881),
+        ((0.4, 0), (1, 1, 3), -2.5953045),
+        ((0.2, -0.3), (1, 4, 1), -0.8196066),
+    ):
+        u1, u2 = depth, depth + width
+        u3, u4 = u2 + depth, u2 + depth + width
+        uv = {
+            "west": (0, depth, u1, depth + height),
+            "north": (u1, depth, u2, depth + height),
+            "east": (u2, depth, u3, depth + height),
+            "south": (u3, depth, u4, depth + height),
+            "up": (u1, 0, u2, depth),
+            "down": (u2, 0, u2 + width, depth),
+        }
+        x, z = x + 8, z + 8
+        element = {
+            "from": [x, 0, z],
+            "to": [x + width, height, z + depth],
+            "faces": {face: {"texture": "#atlas", "uv": [edge / 4 for edge in rect]}
+                      for face, rect in uv.items()},
+        }
+        if angle:
+            element["rotation"] = {"origin": [x, 0, z], "axis": "y", "angle": degrees(angle)}
+        yield element
+
+
 def main():
     mappings = {}
     properties = {}
@@ -75,6 +107,30 @@ def main():
             }
             for meta, rotation in enumerate((180, 180, 90, 270, 0, 180)):
                 add("craftingtableiv:craftingtableiv", (meta,), f"crafting_table_iv_{meta}", model, {"y": rotation})
+
+        with ZipFile(MODS / "Reforged-0.7.9-1.12+.jar") as jar:
+            with Image.open(BytesIO(jar.read("assets/reforged/textures/entity/caltrop.png"))) as image:
+                if image.size != (64, 32):
+                    raise ValueError("Unexpected Reforged caltrop atlas size")
+                atlas = Image.new("RGBA", (64, 64))
+                atlas.paste(image.convert("RGBA"))
+            data = BytesIO()
+            atlas.save(data, format="PNG")
+            pack.writestr(f"{BASE}/textures/blocks/caltrop.png", data.getvalue())
+        add("reforged:caltrop", (0,), "caltrop", {
+            "textures": {"atlas": f"{NS}:blocks/caltrop"},
+            "elements": list(caltrop_elements()),
+        })
+
+        with ZipFile(MODS / "Translocators-1.12.2-2.5.2.81-universal.jar") as jar:
+            texture = "assets/translocators/textures/blocks/crafting_grid.png"
+            pack.writestr(texture, jar.read(texture))
+        add("translocators:craftinggrid", (0,), "crafting_grid", {
+            "textures": {"grid": "translocators:blocks/crafting_grid"},
+            "elements": [{"from": [0, 0.016, 0], "to": [16, 0.016, 16], "faces": {
+                "up": {"texture": "#grid", "rotation": 90},
+            }}],
+        })
 
         with ZipFile(MODS / "logisticspipes-0.10.4.49.jar") as jar:
             elements = solid_elements(jar.read("logisticspipes/models/BlockModel_result.obj").decode())

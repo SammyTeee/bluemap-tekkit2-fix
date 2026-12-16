@@ -8,17 +8,17 @@ This resource pack targets Tekkit 2 1.2.6 (Minecraft 1.12.2) and BlueMap 1.5.5. 
 
 ## Supported mods
 
-The pack contains 15,585 mappings. Coverage varies by mod and block state. The [mapping index](inventory/processed-mappings.csv) lists every packaged ID and metadata value.
+The pack contains 15,587 mappings. Coverage varies by mod and block state. The [mapping index](inventory/processed-mappings.csv) lists every packaged ID and metadata value.
 
 - BuildCraft, Additional Pipes, Logistics Pipes, Zetta Industries, Railcraft, Industrial Foregoing, IC2 Classic, Advanced Solar Panels, Classic Fabricators, Energy Control, Modular Force Field System, Iron Chests, and Iron Tanks.
 - Forestry, Binnie Core, Botany, Extra Bees, Extra Trees, Genetics, Debark, Netherending Ores, Quark, Chisel, Chisels & Bits, Blockcraftery, HammerLib, and MCMultiPart.
-- Galacticraft Core and Planets, CC: Tweaked, Computronics, CraftingTable IV, Plethora, Player Plates, ProjectE, ProjectRed Exploration, Steve’s Carts, and iChunUtil.
+- Galacticraft Core and Planets, CC: Tweaked, Computronics, CraftingTable IV, Plethora, Player Plates, ProjectE, ProjectRed Exploration, Reforged, Steve’s Carts, Translocators, and iChunUtil.
 
 The live test quarry mined a 9×9 plot. BlueMap renders its body and the 92-block border BuildCraft placed.
 
 ## Pending
 
-- [149 block IDs without explicit mappings](inventory/remaining-blocks.md) and [1,239 unmapped metadata states reported by Forge](inventory/remaining-states.csv).
+- [147 block IDs without explicit mappings](inventory/remaining-blocks.md) and [1,237 unmapped metadata states reported by Forge](inventory/remaining-states.csv).
 - The quarry’s moving gantry and drill, parked and flying Galacticraft rockets, and other entity models require renderer support. BlueMap renders the assembled launch pads.
 - Some appearances depend on neighboring blocks, tile-entity data, or animation. Examples include Blockcraftery camouflage, Chisels & Bits designs, connected textures, machine activity, and tank contents.
 
