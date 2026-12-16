@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-204 registered block IDs across 31 namespaces have no explicit mapping in the pack.
+180 registered block IDs across 31 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,500 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,333 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -44,60 +44,36 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 
 ## Namespaces with partial mappings
 
-- **forestry** (53)
-  - `forestry:alveary.fan`
-  - `forestry:alveary.heater`
-  - `forestry:alveary.hygro`
-  - `forestry:alveary.plain`
-  - `forestry:alveary.sieve`
-  - `forestry:alveary.stabiliser`
-  - `forestry:alveary.swarmer`
+- **forestry** (29)
   - `forestry:analyzer`
-  - `forestry:apiary`
-  - `forestry:ash_block_0`
-  - `forestry:ash_block_1`
-  - `forestry:ash_block_2`
-  - `forestry:ash_block_3`
   - `forestry:bee_chest`
   - `forestry:bee_combs_0`
   - `forestry:bee_combs_1`
-  - `forestry:bee_house`
   - `forestry:bottler`
   - `forestry:butterfly_chest`
   - `forestry:carpenter`
   - `forestry:centrifuge`
   - `forestry:cocoon`
   - `forestry:cocoon.solid`
-  - `forestry:database`
   - `forestry:engine_biogas`
   - `forestry:engine_clockwork`
   - `forestry:engine_electrical`
   - `forestry:engine_generator`
   - `forestry:engine_peat`
   - `forestry:escritoire`
-  - `forestry:fabricator`
   - `forestry:fermenter`
   - `forestry:ffarm`
-  - `forestry:habitat_former`
-  - `forestry:mailbox`
   - `forestry:moistener`
   - `forestry:pods.banana`
-  - `forestry:pods.cocoa`
   - `forestry:pods.coconut`
-  - `forestry:pods.dates`
-  - `forestry:pods.papaya`
   - `forestry:pods.plantain`
   - `forestry:pods.red_banana`
   - `forestry:rainmaker`
-  - `forestry:raintank`
   - `forestry:sapling_ge`
   - `forestry:squeezer`
-  - `forestry:stamp_collector`
   - `forestry:still`
   - `forestry:stump`
-  - `forestry:trade_station`
   - `forestry:tree_chest`
-  - `forestry:worktable`
 - **ic2** (25)
   - `ic2:advcomparator`
   - `ic2:blockbarrel`

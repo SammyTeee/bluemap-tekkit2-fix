@@ -15,6 +15,11 @@ from registry_wood import wood_variant
 OUT = ROOT / "inventory"
 PACK = OUT / "tekkit2-registry-statics-1.2.6.zip"
 BASE = "assets/tekkit2_registry_statics"
+FORESTRY_ALVEARIES = {"fan", "heater", "hygro", "plain", "sieve", "stabiliser", "swarmer"}
+FORESTRY_HORIZONTAL = {
+    "apiary", "bee_house", "database", "fabricator", "habitat_former",
+    "mailbox", "raintank", "stamp_collector", "trade_station", "worktable",
+}
 
 
 def resource(value, group, extension="json"):
@@ -157,9 +162,23 @@ def block_variants(source, block, state, assets):
                  "textures": {key: value.lower() for key, value in model["textures"].items()}}]
     if block == "quark:crystal_pane":
         source = resource(f"quark:{state['variant']}_pane", "blockstates")
+    if block.startswith("forestry:"):
+        name = block.split(":", 1)[1]
+        if name in {f"alveary.{part}" for part in FORESTRY_ALVEARIES}:
+            source = resource("forestry:apiculture/" + name.replace(".", "_"), "blockstates")
+        elif name in {f"ash_block_{index}" for index in range(4)}:
+            source = resource("forestry:ash_block", "blockstates")
+        elif name in {"pods.cocoa", "pods.dates", "pods.papaya"}:
+            source = resource("forestry:" + name.replace(".", "/"), "blockstates")
     data = json.loads(assets[source].read(source))
     if "multipart" not in data:
-        return [select_variant(data, state)]
+        try:
+            return [select_variant(data, state)]
+        except ValueError:
+            if block.startswith("forestry:") and block.split(":", 1)[1] in FORESTRY_HORIZONTAL:
+                if state.get("facing") in {"up", "down"}:
+                    return [select_variant(data, state | {"facing": "north"})]
+            raise
     if block.endswith("_wall") and not any(state.get(side) == "true"
                                              for side in ("north", "east", "south", "west")):
         state["up"] = "true"

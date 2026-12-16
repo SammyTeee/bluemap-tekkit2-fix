@@ -28,6 +28,12 @@ corners = defaultdict(set)
 table_doors = defaultdict(set)
 logistics_faces = defaultdict(set)
 table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
+forestry_fronts = defaultdict(set)
+forestry_front_textures = {
+    "apiary": "assets/forestry/textures/blocks/apiary.2.png",
+    "bee_house": "assets/forestry/textures/blocks/beehouse.2.png",
+    "fabricator": "assets/forestry/textures/blocks/fabricator.3.png",
+}
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
     match = re.fullmatch(r"x(-?\d(?:/\d)*)/z(-?\d(?:/\d)*)\.json\.gz", tile.relative_to(data / "machines/hires").as_posix())
@@ -50,6 +56,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if key.startswith("forestry:") and texture == forestry_front_textures.get(key.split(":")[1]):
+                    forestry_fronts[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if key.startswith("logisticspipes:"):
                     logistics_faces[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if texture == table_atlas and key.startswith("craftingtableiv:") and abs(normals[i + 1]) < 0.1:
@@ -111,6 +119,11 @@ for point, key in placements.items():
     if point in invisible:
         continue
     namespace = key.split(":", 1)[0]
+    if namespace == "forestry" and key.split(":")[1] in forestry_front_textures:
+        metadata = int(key.rsplit(":", 1)[1])
+        front = ((0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (-1, 0, 0), (1, 0, 0))[metadata]
+        if forestry_fronts[key] != {front}:
+            raise SystemExit(f"Incorrect Forestry front orientation for {key}: {forestry_fronts[key]}")
     if namespace == "logisticspipes":
         block = key.split(":")[1]
         expected = {f"assets/tekkit2_fixtures/textures/blocks/logistics_{block}.png"}

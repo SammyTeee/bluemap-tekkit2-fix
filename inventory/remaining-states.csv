@@ -514,89 +514,12 @@ extratrees:stainedglass,0,{}
 fluxcables:cable_hv,0,{}
 fluxcables:cable_lv,0,{}
 fluxcables:cable_mv,0,{}
-forestry:alveary.fan,0,{state=off}
-forestry:alveary.heater,0,{state=off}
-forestry:alveary.hygro,0,{}
-forestry:alveary.plain,0,{type=normal}
-forestry:alveary.sieve,0,{}
-forestry:alveary.stabiliser,0,{}
-forestry:alveary.swarmer,0,{state=off}
 forestry:analyzer,0,{facing=down}
 forestry:analyzer,1,{facing=up}
 forestry:analyzer,2,{facing=north}
 forestry:analyzer,3,{facing=south}
 forestry:analyzer,4,{facing=west}
 forestry:analyzer,5,{facing=east}
-forestry:apiary,0,{facing=down}
-forestry:apiary,1,{facing=up}
-forestry:apiary,2,{facing=north}
-forestry:apiary,3,{facing=south}
-forestry:apiary,4,{facing=west}
-forestry:apiary,5,{facing=east}
-forestry:ash_block_0,0,{amount=0}
-forestry:ash_block_0,1,{amount=1}
-forestry:ash_block_0,2,{amount=2}
-forestry:ash_block_0,3,{amount=3}
-forestry:ash_block_0,4,{amount=4}
-forestry:ash_block_0,5,{amount=5}
-forestry:ash_block_0,6,{amount=6}
-forestry:ash_block_0,7,{amount=7}
-forestry:ash_block_0,8,{amount=8}
-forestry:ash_block_0,9,{amount=9}
-forestry:ash_block_0,10,{amount=10}
-forestry:ash_block_0,11,{amount=11}
-forestry:ash_block_0,12,{amount=12}
-forestry:ash_block_0,13,{amount=13}
-forestry:ash_block_0,14,{amount=14}
-forestry:ash_block_0,15,{amount=15}
-forestry:ash_block_1,0,{amount=0}
-forestry:ash_block_1,1,{amount=1}
-forestry:ash_block_1,2,{amount=2}
-forestry:ash_block_1,3,{amount=3}
-forestry:ash_block_1,4,{amount=4}
-forestry:ash_block_1,5,{amount=5}
-forestry:ash_block_1,6,{amount=6}
-forestry:ash_block_1,7,{amount=7}
-forestry:ash_block_1,8,{amount=8}
-forestry:ash_block_1,9,{amount=9}
-forestry:ash_block_1,10,{amount=10}
-forestry:ash_block_1,11,{amount=11}
-forestry:ash_block_1,12,{amount=12}
-forestry:ash_block_1,13,{amount=13}
-forestry:ash_block_1,14,{amount=14}
-forestry:ash_block_1,15,{amount=15}
-forestry:ash_block_2,0,{amount=0}
-forestry:ash_block_2,1,{amount=1}
-forestry:ash_block_2,2,{amount=2}
-forestry:ash_block_2,3,{amount=3}
-forestry:ash_block_2,4,{amount=4}
-forestry:ash_block_2,5,{amount=5}
-forestry:ash_block_2,6,{amount=6}
-forestry:ash_block_2,7,{amount=7}
-forestry:ash_block_2,8,{amount=8}
-forestry:ash_block_2,9,{amount=9}
-forestry:ash_block_2,10,{amount=10}
-forestry:ash_block_2,11,{amount=11}
-forestry:ash_block_2,12,{amount=12}
-forestry:ash_block_2,13,{amount=13}
-forestry:ash_block_2,14,{amount=14}
-forestry:ash_block_2,15,{amount=15}
-forestry:ash_block_3,0,{amount=0}
-forestry:ash_block_3,1,{amount=1}
-forestry:ash_block_3,2,{amount=2}
-forestry:ash_block_3,3,{amount=3}
-forestry:ash_block_3,4,{amount=4}
-forestry:ash_block_3,5,{amount=5}
-forestry:ash_block_3,6,{amount=6}
-forestry:ash_block_3,7,{amount=7}
-forestry:ash_block_3,8,{amount=8}
-forestry:ash_block_3,9,{amount=9}
-forestry:ash_block_3,10,{amount=10}
-forestry:ash_block_3,11,{amount=11}
-forestry:ash_block_3,12,{amount=12}
-forestry:ash_block_3,13,{amount=13}
-forestry:ash_block_3,14,{amount=14}
-forestry:ash_block_3,15,{amount=15}
 forestry:bee_chest,0,{facing=down}
 forestry:bee_chest,1,{facing=up}
 forestry:bee_chest,2,{facing=north}
@@ -620,12 +543,6 @@ forestry:bee_combs_0,13,{type=omega}
 forestry:bee_combs_0,14,{type=wheaten}
 forestry:bee_combs_0,15,{type=mossy}
 forestry:bee_combs_1,0,{type=mellow}
-forestry:bee_house,0,{facing=down}
-forestry:bee_house,1,{facing=up}
-forestry:bee_house,2,{facing=north}
-forestry:bee_house,3,{facing=south}
-forestry:bee_house,4,{facing=west}
-forestry:bee_house,5,{facing=east}
 forestry:bottler,0,{facing=down}
 forestry:bottler,1,{facing=up}
 forestry:bottler,2,{facing=north}
@@ -652,12 +569,6 @@ forestry:centrifuge,4,{facing=west}
 forestry:centrifuge,5,{facing=east}
 forestry:cocoon,0,"{age=0, cocoon=default}"
 forestry:cocoon.solid,0,"{age=0, cocoon=default}"
-forestry:database,0,{facing=down}
-forestry:database,1,{facing=up}
-forestry:database,2,{facing=north}
-forestry:database,3,{facing=south}
-forestry:database,4,{facing=west}
-forestry:database,5,{facing=east}
 forestry:engine_biogas,0,{facing=down}
 forestry:engine_biogas,1,{facing=up}
 forestry:engine_biogas,2,{facing=north}
@@ -694,12 +605,6 @@ forestry:escritoire,2,{facing=north}
 forestry:escritoire,3,{facing=south}
 forestry:escritoire,4,{facing=west}
 forestry:escritoire,5,{facing=east}
-forestry:fabricator,0,{facing=down}
-forestry:fabricator,1,{facing=up}
-forestry:fabricator,2,{facing=north}
-forestry:fabricator,3,{facing=south}
-forestry:fabricator,4,{facing=west}
-forestry:fabricator,5,{facing=east}
 forestry:fermenter,0,{facing=down}
 forestry:fermenter,1,{facing=up}
 forestry:fermenter,2,{facing=north}
@@ -712,18 +617,6 @@ forestry:ffarm,2,{meta=gearbox}
 forestry:ffarm,3,{meta=hatch}
 forestry:ffarm,4,{meta=valve}
 forestry:ffarm,5,{meta=control}
-forestry:habitat_former,0,{facing=down}
-forestry:habitat_former,1,{facing=up}
-forestry:habitat_former,2,{facing=north}
-forestry:habitat_former,3,{facing=south}
-forestry:habitat_former,4,{facing=west}
-forestry:habitat_former,5,{facing=east}
-forestry:mailbox,0,{facing=down}
-forestry:mailbox,1,{facing=up}
-forestry:mailbox,2,{facing=north}
-forestry:mailbox,3,{facing=south}
-forestry:mailbox,4,{facing=west}
-forestry:mailbox,5,{facing=east}
 forestry:moistener,0,{facing=down}
 forestry:moistener,1,{facing=up}
 forestry:moistener,2,{facing=north}
@@ -742,18 +635,6 @@ forestry:pods.banana,8,"{age=2, facing=south}"
 forestry:pods.banana,9,"{age=2, facing=west}"
 forestry:pods.banana,10,"{age=2, facing=north}"
 forestry:pods.banana,11,"{age=2, facing=east}"
-forestry:pods.cocoa,0,"{age=0, facing=south}"
-forestry:pods.cocoa,1,"{age=0, facing=west}"
-forestry:pods.cocoa,2,"{age=0, facing=north}"
-forestry:pods.cocoa,3,"{age=0, facing=east}"
-forestry:pods.cocoa,4,"{age=1, facing=south}"
-forestry:pods.cocoa,5,"{age=1, facing=west}"
-forestry:pods.cocoa,6,"{age=1, facing=north}"
-forestry:pods.cocoa,7,"{age=1, facing=east}"
-forestry:pods.cocoa,8,"{age=2, facing=south}"
-forestry:pods.cocoa,9,"{age=2, facing=west}"
-forestry:pods.cocoa,10,"{age=2, facing=north}"
-forestry:pods.cocoa,11,"{age=2, facing=east}"
 forestry:pods.coconut,0,"{age=0, facing=south}"
 forestry:pods.coconut,1,"{age=0, facing=west}"
 forestry:pods.coconut,2,"{age=0, facing=north}"
@@ -766,30 +647,6 @@ forestry:pods.coconut,8,"{age=2, facing=south}"
 forestry:pods.coconut,9,"{age=2, facing=west}"
 forestry:pods.coconut,10,"{age=2, facing=north}"
 forestry:pods.coconut,11,"{age=2, facing=east}"
-forestry:pods.dates,0,"{age=0, facing=south}"
-forestry:pods.dates,1,"{age=0, facing=west}"
-forestry:pods.dates,2,"{age=0, facing=north}"
-forestry:pods.dates,3,"{age=0, facing=east}"
-forestry:pods.dates,4,"{age=1, facing=south}"
-forestry:pods.dates,5,"{age=1, facing=west}"
-forestry:pods.dates,6,"{age=1, facing=north}"
-forestry:pods.dates,7,"{age=1, facing=east}"
-forestry:pods.dates,8,"{age=2, facing=south}"
-forestry:pods.dates,9,"{age=2, facing=west}"
-forestry:pods.dates,10,"{age=2, facing=north}"
-forestry:pods.dates,11,"{age=2, facing=east}"
-forestry:pods.papaya,0,"{age=0, facing=south}"
-forestry:pods.papaya,1,"{age=0, facing=west}"
-forestry:pods.papaya,2,"{age=0, facing=north}"
-forestry:pods.papaya,3,"{age=0, facing=east}"
-forestry:pods.papaya,4,"{age=1, facing=south}"
-forestry:pods.papaya,5,"{age=1, facing=west}"
-forestry:pods.papaya,6,"{age=1, facing=north}"
-forestry:pods.papaya,7,"{age=1, facing=east}"
-forestry:pods.papaya,8,"{age=2, facing=south}"
-forestry:pods.papaya,9,"{age=2, facing=west}"
-forestry:pods.papaya,10,"{age=2, facing=north}"
-forestry:pods.papaya,11,"{age=2, facing=east}"
 forestry:pods.plantain,0,"{age=0, facing=south}"
 forestry:pods.plantain,1,"{age=0, facing=west}"
 forestry:pods.plantain,2,"{age=0, facing=north}"
@@ -820,12 +677,6 @@ forestry:rainmaker,2,{facing=north}
 forestry:rainmaker,3,{facing=south}
 forestry:rainmaker,4,{facing=west}
 forestry:rainmaker,5,{facing=east}
-forestry:raintank,0,{facing=down}
-forestry:raintank,1,{facing=up}
-forestry:raintank,2,{facing=north}
-forestry:raintank,3,{facing=south}
-forestry:raintank,4,{facing=west}
-forestry:raintank,5,{facing=east}
 forestry:sapling_ge,0,{tree=oak}
 forestry:squeezer,0,{facing=down}
 forestry:squeezer,1,{facing=up}
@@ -833,12 +684,6 @@ forestry:squeezer,2,{facing=north}
 forestry:squeezer,3,{facing=south}
 forestry:squeezer,4,{facing=west}
 forestry:squeezer,5,{facing=east}
-forestry:stamp_collector,0,{facing=down}
-forestry:stamp_collector,1,{facing=up}
-forestry:stamp_collector,2,{facing=north}
-forestry:stamp_collector,3,{facing=south}
-forestry:stamp_collector,4,{facing=west}
-forestry:stamp_collector,5,{facing=east}
 forestry:still,0,{facing=down}
 forestry:still,1,{facing=up}
 forestry:still,2,{facing=north}
@@ -850,24 +695,12 @@ forestry:stump,2,{facing=west}
 forestry:stump,3,{facing=south}
 forestry:stump,4,{facing=north}
 forestry:stump,5,{facing=up}
-forestry:trade_station,0,{facing=down}
-forestry:trade_station,1,{facing=up}
-forestry:trade_station,2,{facing=north}
-forestry:trade_station,3,{facing=south}
-forestry:trade_station,4,{facing=west}
-forestry:trade_station,5,{facing=east}
 forestry:tree_chest,0,{facing=down}
 forestry:tree_chest,1,{facing=up}
 forestry:tree_chest,2,{facing=north}
 forestry:tree_chest,3,{facing=south}
 forestry:tree_chest,4,{facing=west}
 forestry:tree_chest,5,{facing=east}
-forestry:worktable,0,{facing=down}
-forestry:worktable,1,{facing=up}
-forestry:worktable,2,{facing=north}
-forestry:worktable,3,{facing=south}
-forestry:worktable,4,{facing=west}
-forestry:worktable,5,{facing=east}
 forgemultipartcbe:multipart_block,0,{}
 galacticraftcore:basic_block_core,3,{basictype=deco_block_0}
 galacticraftcore:block_multi,0,"{rendertype=0, type=solar}"
