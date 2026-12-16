@@ -11,7 +11,7 @@ $render = New-Item -ItemType Directory -Path $RenderDirectory
 $env:PYTHONPATH = (Resolve-Path inventory/.deps).Path
 $packs = @(
     'buildcraft-machines', 'storage', 'slants', 'industry', 'galacticraft-machines',
-    'ic2-machines', 'chisel', 'launch-equipment', 'terrain', 'registry-statics', 'generated-assets', 'chisel-registry'
+    'ic2-machines', 'chisel', 'launch-equipment', 'terrain', 'fixtures', 'registry-statics', 'generated-assets', 'chisel-registry'
 ) | ForEach-Object { "tekkit2-$_-1.2.6.zip" }
 python inventory/build_machine_yard.py --yard "$($render.FullName)/fixture" @packs
 if ($LASTEXITCODE) { throw 'Fixture generation failed' }

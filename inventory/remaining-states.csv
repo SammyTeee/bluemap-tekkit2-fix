@@ -47,8 +47,6 @@ advancedsolars:ultimatesolarpanel,12,"{active=false, facing=north, metadata=12}"
 advancedsolars:ultimatesolarpanel,13,"{active=false, facing=north, metadata=13}"
 advancedsolars:ultimatesolarpanel,14,"{active=false, facing=north, metadata=14}"
 advancedsolars:ultimatesolarpanel,15,"{active=false, facing=north, metadata=15}"
-aquaacrobatics:bubble_column,0,"{drag=false, level=0}"
-aquaacrobatics:bubble_column,1,"{drag=true, level=0}"
 blockcraftery:editable_block,0,"{fullcube=true, light=false, opaquecube=false}"
 blockcraftery:editable_block_reinforced,0,"{fullcube=true, light=false, opaquecube=false}"
 blockcraftery:editable_door,0,"{facing=east, half=lower, hinge=left, light=false, open=false, powered=true}"
@@ -738,18 +736,6 @@ extratrees:machine,15,{machine_type=15}
 extratrees:multifence,0,"{east=false, north=false, south=false, west=false}"
 extratrees:shrub_log,1,"{east=false, fireproof=true, north=false, south=false, west=false}"
 extratrees:stainedglass,0,{}
-fairylights:fastener,0,"{facing=down, triggered=false}"
-fairylights:fastener,1,"{facing=up, triggered=false}"
-fairylights:fastener,2,"{facing=north, triggered=false}"
-fairylights:fastener,3,"{facing=south, triggered=false}"
-fairylights:fastener,4,"{facing=west, triggered=false}"
-fairylights:fastener,5,"{facing=east, triggered=false}"
-fairylights:fastener,8,"{facing=down, triggered=true}"
-fairylights:fastener,9,"{facing=up, triggered=true}"
-fairylights:fastener,10,"{facing=north, triggered=true}"
-fairylights:fastener,11,"{facing=south, triggered=true}"
-fairylights:fastener,12,"{facing=west, triggered=true}"
-fairylights:fastener,13,"{facing=east, triggered=true}"
 fluxcables:cable_hv,0,{}
 fluxcables:cable_lv,0,{}
 fluxcables:cable_mv,0,{}
@@ -1532,7 +1518,6 @@ projectred-fabrication:ic_machine,12,{tile_idx=12}
 projectred-fabrication:ic_machine,13,{tile_idx=13}
 projectred-fabrication:ic_machine,14,{tile_idx=14}
 projectred-fabrication:ic_machine,15,{tile_idx=15}
-projectred-illumination:lamp,0,{tile_idx=0}
 projectred-illumination:lamp,1,{tile_idx=1}
 projectred-illumination:lamp,2,{tile_idx=2}
 projectred-illumination:lamp,3,{tile_idx=3}
@@ -1565,10 +1550,6 @@ projectred-relocation:blockmovingrow,13,{tile_idx=13}
 projectred-relocation:blockmovingrow,14,{tile_idx=14}
 projectred-relocation:blockmovingrow,15,{tile_idx=15}
 projectred-relocation:frame,0,{}
-quark:custom_chest,2,{facing=north}
-quark:custom_chest,3,{facing=south}
-quark:custom_chest,4,{facing=west}
-quark:custom_chest,5,{facing=east}
 quark:custom_chest_trap,2,{facing=north}
 quark:custom_chest_trap,3,{facing=south}
 quark:custom_chest_trap,4,{facing=west}

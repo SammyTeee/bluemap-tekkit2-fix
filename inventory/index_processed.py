@@ -6,6 +6,7 @@ from zipfile import ZipFile
 
 OUT = Path(__file__).resolve().parent
 PACKS = {
+    "tekkit2-fixtures-1.2.6.zip": "static mounts, birch chest approximation and bubble water",
     "tekkit2-chisel-registry-1.2.6.zip": "static Chisel variants selected from the Forge registry",
     "tekkit2-generated-assets-1.2.6.zip": "static Debark logs and fluids from Forge registry data",
     "tekkit2-registry-statics-1.2.6.zip": "static models selected from Forge metadata and installed JSON assets",

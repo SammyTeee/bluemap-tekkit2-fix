@@ -1,0 +1,85 @@
+"""Build static models for missing fixtures found in the downloaded world."""
+import json
+from zipfile import ZIP_DEFLATED, ZipFile
+
+from build_ore_pack import MODS, ROOT, write_json
+
+NS = "tekkit2_fixtures"
+BASE = f"assets/{NS}"
+FACES = ("down", "up", "north", "south", "west", "east")
+
+
+def main():
+    mappings = {}
+    properties = {}
+    colors = {}
+    with ZipFile(ROOT / "inventory/tekkit2-fixtures-1.2.6.zip", "w", ZIP_DEFLATED) as pack:
+        def add(block, metas, name, model, rotation=None):
+            state = f"{NS}:{name}"
+            write_json(pack, f"{BASE}/models/block/{name}.json", model)
+            write_json(pack, f"{BASE}/blockstates/{name}.json", {
+                "variants": {"render=static": {"model": state, **(rotation or {})}},
+            })
+            properties[state] = {"culling": False, "occluding": False}
+            for meta in metas:
+                mappings[f"{block}:{meta}"] = state + "[render=static]"
+            return state
+
+        with ZipFile(MODS / "fairylights-2.2.0-1.12.2.jar") as jar:
+            base = "assets/fairylights"
+            model = json.loads(jar.read(f"{base}/models/block/fastener.json"))
+            texture = f"{base}/textures/blocks/fastener.png"
+            pack.writestr(texture, jar.read(texture))
+            variants = json.loads(jar.read(f"{base}/blockstates/fastener.json"))["variants"]
+            for meta, facing in enumerate(FACES):
+                rotation = {k: v for k, v in variants[f"facing={facing}"].items() if k != "model"}
+                add("fairylights:fastener", (meta, meta + 8), f"fastener_{facing}", model, rotation)
+
+        with ZipFile(MODS / "Quark-r1.6-185-technic.jar") as jar:
+            texture = "assets/quark/textures/blocks/chests/birch.png"
+            pack.writestr(texture, jar.read(texture))
+        elements = []
+        for low, high, top, bottom, row in (
+            ([1, 0, 1], [15, 10, 15], 19, 19, 33),
+            ([1, 10, 1], [15, 14, 15], 0, 0, 14),
+        ):
+            uv = {
+                "up": [14, top, 28, top + 14],
+                "down": [28, bottom, 42, bottom + 14],
+                "north": [14, row, 28, row + high[1] - low[1]],
+                "east": [28, row, 42, row + high[1] - low[1]],
+                "south": [42, row, 56, row + high[1] - low[1]],
+                "west": [0, row, 14, row + high[1] - low[1]],
+            }
+            elements.append({"from": low, "to": high, "faces": {
+                face: {"texture": "#chest", "uv": [v / 4 for v in coords]}
+                for face, coords in uv.items()}})
+        elements.append({"from": [7, 8, 0], "to": [9, 12, 1], "faces": {
+            face: {"texture": "#chest", "uv": [0.25, 0.25, 0.75, 1.25]} for face in FACES}})
+        for meta, angle in ((2, 0), (3, 180), (4, 270), (5, 90)):
+            add("quark:custom_chest", (meta,), f"birch_chest_{meta}",
+                {"textures": {"chest": "quark:blocks/chests/birch"}, "elements": elements}, {"y": angle})
+
+        state = add("aquaacrobatics:bubble_column", (0, 1), "bubble_water", {
+            "textures": {"water": "minecraft:blocks/water_still"},
+            "elements": [{"from": [0, 0, 0], "to": [16, 16, 16], "faces": {
+                side: {"texture": "#water", "tintindex": 0, "cullface": side} for side in FACES}}],
+        })
+        colors[state] = "@water"
+        # The observed lamp stores its color and power in its tile entity.
+        # Use its lit black texture as the static fallback for this metadata.
+        with ZipFile(MODS / "ProjectRed-1.12.2-4.9.4.120-lighting.jar") as jar:
+            texture = "assets/projectred/textures/blocks/lighting/lampon/15.png"
+            pack.writestr(texture, jar.read(texture))
+        add("projectred-illumination:lamp", (0,), "lamp", {
+            "parent": "minecraft:block/cube_all",
+            "textures": {"all": "projectred:blocks/lighting/lampon/15"},
+        })
+        write_json(pack, "pack.mcmeta", {"pack": {"pack_format": 3, "description": "Static Tekkit 2 fixtures"}})
+        write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
+        write_json(pack, f"{BASE}/bluemap/blockProperties.json", properties)
+        write_json(pack, f"{BASE}/bluemap/blockColors.json", colors)
+
+
+if __name__ == "__main__":
+    main()

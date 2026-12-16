@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-249 registered block IDs across 37 namespaces have no explicit mapping in the pack.
+245 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,806 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,787 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -58,20 +58,14 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 - **projectred-relocation** (2)
   - `projectred-relocation:blockmovingrow`
   - `projectred-relocation:frame`
-- **aquaacrobatics** (1)
-  - `aquaacrobatics:bubble_column`
 - **craftingtableiv** (1)
   - `craftingtableiv:craftingtableiv`
 - **enderstorage** (1)
   - `enderstorage:ender_storage`
-- **fairylights** (1)
-  - `fairylights:fastener`
 - **forgemultipartcbe** (1)
   - `forgemultipartcbe:multipart_block`
 - **projectred-fabrication** (1)
   - `projectred-fabrication:ic_machine`
-- **projectred-illumination** (1)
-  - `projectred-illumination:lamp`
 - **reforged** (1)
   - `reforged:caltrop`
 - **statues** (1)
@@ -288,14 +282,13 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
 - **projectred-exploration** (2)
   - `projectred-exploration:barrel`
   - `projectred-exploration:stone_wall`
-- **quark** (2)
-  - `quark:custom_chest`
-  - `quark:custom_chest_trap`
 - **buildcrafttransport** (1)
   - `buildcrafttransport:pipe_holder`
 - **chisel** (1)
   - `chisel:auto_chisel`
 - **extrabees** (1)
   - `extrabees:alveary`
+- **quark** (1)
+  - `quark:custom_chest_trap`
 - **stevescarts** (1)
   - `stevescarts:upgrade`
