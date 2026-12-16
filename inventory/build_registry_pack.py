@@ -32,18 +32,31 @@ def resource(value, group, extension="json"):
 def texture_asset(path, assets):
     if path in assets:
         return assets[path].read(path)
-    match = re.fullmatch(r"(assets/railcraft/textures/blocks/brick_[a-z_]+)_([0-5])\.png", path)
+    match = re.fullmatch(r"assets/railcraft/textures/blocks/([a-z0-9_]+)_(\d+)\.png", path)
     if not match:
         raise KeyError(path)
-    prefix, slot = match.groups()
-    sheet_path = f"{prefix}.png"
+    name, slot = match.groups()
+    if name.startswith("brick_"):
+        columns, rows = 6, 1
+    elif name.startswith(("boiler_firebox_", "worldspike_")):
+        columns, rows = 3, 1
+    elif name.startswith(("boiler_tank_pressure_", "charge_feeder_", "detector_")):
+        columns, rows = 2, 1
+    elif name == "steam_turbine":
+        columns, rows = 3, 3
+    else:
+        raise KeyError(path)
+    index = int(slot)
+    if index >= columns * rows:
+        raise ValueError(f"Railcraft sprite index outside sheet: {path}")
+    sheet_path = f"assets/railcraft/textures/blocks/{name}.png"
     with Image.open(BytesIO(assets[sheet_path].read(sheet_path))) as sheet:
-        height = sheet.height
-        if sheet.width != 6 * height:
-            raise ValueError(f"Unexpected Railcraft brick sheet dimensions: {sheet_path}")
-        x = int(slot) * height
+        cell, remainder = divmod(sheet.height, rows)
+        if not cell or remainder or sheet.width != columns * cell:
+            raise ValueError(f"Unexpected Railcraft sheet dimensions: {sheet_path}")
+        x, y = index % columns * cell, index // columns * cell
         tile = BytesIO()
-        sheet.crop((x, 0, x + height, height)).save(tile, "PNG")
+        sheet.crop((x, y, x + cell, y + cell)).save(tile, "PNG")
         return tile.getvalue()
 
 
@@ -171,6 +184,16 @@ def block_variants(source, block, state, assets):
         elif name in {"pods.cocoa", "pods.dates", "pods.papaya"}:
             source = resource("forestry:" + name.replace(".", "/"), "blockstates")
     data = json.loads(assets[source].read(source))
+    if block == "railcraft:track_flex_abandoned":
+        variants = data["variants"]
+        shape = state["shape"]
+        options = variants["shape"][shape]
+        texture = variants.get(f"grass={state['grass']},shape={shape}", {})
+        return [merge_variant(data["defaults"], options, texture)]
+    if block == "railcraft:wire" and state.get("addon") == "frame":
+        inner = select_variant(data, state | {"addon": "none"})
+        frame = data["variants"]["addon"]["frame"]["submodel"]["frame"]
+        return [inner, frame]
     if "multipart" not in data:
         try:
             return [select_variant(data, state)]

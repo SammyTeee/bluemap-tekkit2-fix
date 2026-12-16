@@ -1111,14 +1111,6 @@ railcraft:actuator,0,"{facing=north, red_flag=north_south, thrown=false, variant
 railcraft:actuator,1,"{facing=north, red_flag=north_south, thrown=false, variant=actuator_motor, white_flag=east_west}"
 railcraft:actuator,2,"{facing=north, red_flag=north_south, thrown=false, variant=actuator_routing, white_flag=east_west}"
 railcraft:admin_steam_producer,0,{powered=false}
-railcraft:boiler_firebox_fluid,0,{burning=false}
-railcraft:boiler_firebox_solid,0,{burning=false}
-railcraft:boiler_tank_pressure_high,0,"{east=false, north=false, south=false, west=false}"
-railcraft:boiler_tank_pressure_low,0,"{east=false, north=false, south=false, west=false}"
-railcraft:charge_feeder,0,"{redstone=false, variant=ic2}"
-railcraft:charge_feeder,1,"{redstone=false, variant=admin}"
-railcraft:charge_feeder,8,"{redstone=true, variant=ic2}"
-railcraft:charge_feeder,9,"{redstone=true, variant=admin}"
 railcraft:chest_metals,0,{facing=south}
 railcraft:chest_metals,1,{facing=west}
 railcraft:chest_metals,2,{facing=north}
@@ -1127,12 +1119,6 @@ railcraft:chest_void,0,{facing=south}
 railcraft:chest_void,1,{facing=west}
 railcraft:chest_void,2,{facing=north}
 railcraft:chest_void,3,{facing=east}
-railcraft:detector,0,"{front=down, powered=false, variant=any}"
-railcraft:detector,1,"{front=up, powered=false, variant=any}"
-railcraft:detector,2,"{front=north, powered=false, variant=any}"
-railcraft:detector,3,"{front=south, powered=false, variant=any}"
-railcraft:detector,4,"{front=west, powered=false, variant=any}"
-railcraft:detector,5,"{front=east, powered=false, variant=any}"
 railcraft:engine_steam_high,0,{facing=down}
 railcraft:engine_steam_high,1,{facing=up}
 railcraft:engine_steam_high,2,{facing=north}
@@ -1184,7 +1170,6 @@ railcraft:ritual,1,{cracked=true}
 railcraft:signal,0,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=block}"
 railcraft:signal,1,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=distant}"
 railcraft:signal,2,"{connection_down=true, connection_east=false, connection_north=false, connection_south=false, connection_west=false, front=north, variant=token}"
-railcraft:steam_turbine,0,"{long_axis=x, texture=none, window=false}"
 railcraft:tank_iron_gauge,1,"{color=orange, position=single}"
 railcraft:tank_iron_gauge,2,"{color=magenta, position=single}"
 railcraft:tank_iron_gauge,3,"{color=light_blue, position=single}"
@@ -1275,16 +1260,6 @@ railcraft:tank_steel_wall,12,{variant=brown}
 railcraft:tank_steel_wall,13,{variant=green}
 railcraft:tank_steel_wall,14,{variant=red}
 railcraft:tank_steel_wall,15,{variant=black}
-railcraft:track_flex_abandoned,0,"{grass=false, shape=north_south}"
-railcraft:track_flex_abandoned,1,"{grass=false, shape=east_west}"
-railcraft:track_flex_abandoned,2,"{grass=false, shape=ascending_east}"
-railcraft:track_flex_abandoned,3,"{grass=false, shape=ascending_west}"
-railcraft:track_flex_abandoned,4,"{grass=false, shape=ascending_north}"
-railcraft:track_flex_abandoned,5,"{grass=false, shape=ascending_south}"
-railcraft:track_flex_abandoned,6,"{grass=false, shape=south_east}"
-railcraft:track_flex_abandoned,7,"{grass=false, shape=south_west}"
-railcraft:track_flex_abandoned,8,"{grass=false, shape=north_west}"
-railcraft:track_flex_abandoned,9,"{grass=false, shape=north_east}"
 railcraft:track_outfitted,0,"{shape=north_south, ticking=false}"
 railcraft:track_outfitted,1,"{shape=east_west, ticking=false}"
 railcraft:track_outfitted,2,"{shape=ascending_east, ticking=false}"
@@ -1301,8 +1276,6 @@ railcraft:trade_station,0,{facing=south}
 railcraft:trade_station,1,{facing=west}
 railcraft:trade_station,2,{facing=north}
 railcraft:trade_station,3,{facing=east}
-railcraft:wire,0,"{addon=none, down=none, east=none, north=none, south=none, up=none, west=none}"
-railcraft:wire,1,"{addon=frame, down=none, east=none, north=none, south=none, up=none, west=none}"
 railcraft:worldspike,0,"{enabled=true, variant=worldspike_admin}"
 railcraft:worldspike,1,"{enabled=true, variant=worldspike_passive}"
 railcraft:worldspike,2,"{enabled=true, variant=worldspike_personal}"

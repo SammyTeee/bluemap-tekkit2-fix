@@ -30,6 +30,8 @@ table_doors = defaultdict(set)
 logistics_faces = defaultdict(set)
 table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
 forestry_fronts = defaultdict(set)
+detector_fronts = defaultdict(set)
+rail_slopes = set()
 forestry_front_textures = {
     "apiary": "assets/forestry/textures/blocks/apiary.2.png",
     "bee_house": "assets/forestry/textures/blocks/beehouse.2.png",
@@ -57,6 +59,11 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if texture == "assets/railcraft/textures/blocks/detector_any_1.png":
+                    detector_fronts[key].add(tuple(round(n) for n in normals[i:i + 3]))
+                if key.startswith("railcraft:track_flex_abandoned:") and texture.endswith("/abandoned_flat_0.png"):
+                    if sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
+                        rail_slopes.add(key)
                 if key.startswith("forestry:") and texture == forestry_front_textures.get(key.split(":")[1]):
                     forestry_fronts[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if key.startswith("logisticspipes:"):
@@ -122,6 +129,16 @@ for point, key in placements.items():
     if point in invisible:
         continue
     namespace = key.split(":", 1)[0]
+    if key.startswith("railcraft:detector:"):
+        metadata = int(key.rsplit(":", 1)[1])
+        front = ((0, -1, 0), (0, 1, 0), (0, 0, -1), (0, 0, 1), (-1, 0, 0), (1, 0, 0))[metadata]
+        # The downward detector face can be hidden by the yard's floor.
+        if metadata and detector_fronts[key] != {front}:
+            raise SystemExit(f"Incorrect Railcraft detector front for {key}")
+    if key.startswith("railcraft:track_flex_abandoned:"):
+        metadata = int(key.rsplit(":", 1)[1])
+        if (key in rail_slopes) != (2 <= metadata <= 5):
+            raise SystemExit(f"Incorrect Railcraft slope geometry for {key}")
     if namespace == "forestry" and key.split(":")[1] in forestry_front_textures:
         metadata = int(key.rsplit(":", 1)[1])
         front = ((0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (-1, 0, 0), (1, 0, 0))[metadata]

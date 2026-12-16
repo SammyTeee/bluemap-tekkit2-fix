@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-178 registered block IDs across 31 namespaces have no explicit mapping in the pack.
+169 registered block IDs across 31 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,324 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,297 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -98,30 +98,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `ic2:blockwall`
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
-- **railcraft** (23)
-  - `railcraft:actuator`
-  - `railcraft:admin_steam_producer`
-  - `railcraft:boiler_firebox_fluid`
-  - `railcraft:boiler_firebox_solid`
-  - `railcraft:boiler_tank_pressure_high`
-  - `railcraft:boiler_tank_pressure_low`
-  - `railcraft:charge_feeder`
-  - `railcraft:chest_metals`
-  - `railcraft:chest_void`
-  - `railcraft:detector`
-  - `railcraft:engine_steam_high`
-  - `railcraft:engine_steam_hobby`
-  - `railcraft:engine_steam_low`
-  - `railcraft:glass`
-  - `railcraft:manipulator`
-  - `railcraft:ritual`
-  - `railcraft:signal`
-  - `railcraft:steam_turbine`
-  - `railcraft:track_flex_abandoned`
-  - `railcraft:track_outfitted`
-  - `railcraft:trade_station`
-  - `railcraft:wire`
-  - `railcraft:worldspike`
 - **blockcraftery** (22)
   - `blockcraftery:editable_block`
   - `blockcraftery:editable_block_reinforced`
@@ -160,6 +136,21 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `chiselsandbits:chiseled_sand`
   - `chiselsandbits:chiseled_snow`
   - `chiselsandbits:chiseled_wood`
+- **railcraft** (14)
+  - `railcraft:actuator`
+  - `railcraft:admin_steam_producer`
+  - `railcraft:chest_metals`
+  - `railcraft:chest_void`
+  - `railcraft:engine_steam_high`
+  - `railcraft:engine_steam_hobby`
+  - `railcraft:engine_steam_low`
+  - `railcraft:glass`
+  - `railcraft:manipulator`
+  - `railcraft:ritual`
+  - `railcraft:signal`
+  - `railcraft:track_outfitted`
+  - `railcraft:trade_station`
+  - `railcraft:worldspike`
 - **galacticraftcore** (9)
   - `galacticraftcore:boss_spawner`
   - `galacticraftcore:compact_workbench`
