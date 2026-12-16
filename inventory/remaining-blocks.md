@@ -1,6 +1,6 @@
 # Remaining Tekkit 2 block IDs
 
-1831 registered block IDs across 56 namespaces have no explicit mapping in the pack.
+1814 registered block IDs across 56 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
@@ -1380,10 +1380,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:wood_pile`
   - `forestry:wood_pile_decorative`
   - `forestry:worktable`
-- **chisel** (186)
-  - `chisel:andesite`
-  - `chisel:andesite1`
-  - `chisel:andesite2`
+- **chisel** (169)
   - `chisel:antiblock`
   - `chisel:auto_chisel`
   - `chisel:block_charcoal`
@@ -1437,18 +1434,9 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:carpet_white`
   - `chisel:carpet_yellow`
   - `chisel:cloud`
-  - `chisel:cobblestonemossy`
-  - `chisel:cobblestonemossy1`
-  - `chisel:cobblestonemossy2`
   - `chisel:diamond`
-  - `chisel:diorite`
-  - `chisel:diorite1`
-  - `chisel:diorite2`
   - `chisel:dirt`
   - `chisel:emerald`
-  - `chisel:endstone`
-  - `chisel:endstone1`
-  - `chisel:endstone2`
   - `chisel:energizedvoidstone`
   - `chisel:futura`
   - `chisel:glass`
@@ -1491,9 +1479,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:glowstone1`
   - `chisel:glowstone2`
   - `chisel:gold`
-  - `chisel:granite`
-  - `chisel:granite1`
-  - `chisel:granite2`
   - `chisel:hardenedclay`
   - `chisel:hardenedclay1`
   - `chisel:hardenedclay2`
@@ -1524,8 +1509,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:purpur`
   - `chisel:purpur1`
   - `chisel:purpur2`
-  - `chisel:quartz`
-  - `chisel:quartz1`
   - `chisel:redstone`
   - `chisel:redstone1`
   - `chisel:sandstone-scribbles`

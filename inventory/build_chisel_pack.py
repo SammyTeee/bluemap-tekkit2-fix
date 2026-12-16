@@ -40,11 +40,34 @@ COLORS = (
     "black", "blue", "brown", "cyan", "gray", "green", "lightblue", "lightgray",
     "lime", "magenta", "orange", "pink", "purple", "red", "white", "yellow",
 )
+QUARTZ = CONCRETE[:29] + CONCRETE[30:]
 FAMILIES = (
     ("marble", STONE), ("limestone", STONE), ("basalt", STONE), ("marblepillar", PILLARS),
     ("cobblestone", COBBLESTONE), ("factory", FACTORY),
+    ("cobblestonemossy", CONCRETE), ("andesite", CONCRETE), ("diorite", CONCRETE),
+    ("granite", CONCRETE), ("endstone", STONE[:-1]), ("quartz", QUARTZ),
     *((f"concrete_{color}", CONCRETE) for color in COLORS),
 )
+
+
+def mossy_model(jar, pack, pattern, textures):
+    """Bake one original CTM moss tile into each face's original base art."""
+    overlay_path = "assets/chisel/textures/blocks/cobblestonemossy/mossy.png"
+    with Image.open(BytesIO(jar.read(overlay_path))) as sheet:
+        overlay = sheet.crop((0, 0, 16, 16)).convert("RGBA")
+    sources = {"all": textures["bot"]} if "bot" in textures else textures
+    baked = {}
+    for face, resource in sources.items():
+        namespace, asset = resource.split(":", 1)
+        with Image.open(BytesIO(jar.read(f"assets/{namespace}/textures/{asset}.png"))) as image:
+            base = image.convert("RGBA")
+        top = overlay.resize(base.size, Image.Resampling.NEAREST)
+        sprite = BytesIO()
+        Image.alpha_composite(base, top).save(sprite, "PNG")
+        path = f"blocks/cobblestonemossy/{pattern}_{face}"
+        pack.writestr(f"{BASE}/textures/{path}.png", sprite.getvalue())
+        baked[face] = f"{NS}:{path}"
+    return ("cube_all" if "all" in baked else "cube_column"), baked
 
 
 def main():
@@ -63,6 +86,8 @@ def main():
                 variant, = data["variants"][pattern]
                 shape = variant.get("model", data["defaults"]["model"])
                 textures = dict(variant["textures"])
+                if family == "cobblestonemossy":
+                    shape, textures = mossy_model(jar, pack, pattern, textures)
                 if shape == "chisel:cube_ctm":
                     shape = "cube_all"
                     textures = {"all": textures["all"]}

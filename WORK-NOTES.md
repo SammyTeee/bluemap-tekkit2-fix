@@ -123,3 +123,10 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Tested the merged v0.1.7 ZIP with 1,484 mappings against 1,221 placements. The verifier matched the expected textures of all 703 Chisel placements and passed the existing equipment checks. The new yard is http://localhost:8100/machines-v9/.
 - The yard builder now writes chunk records grouped by Anvil region so later batches can extend across region boundaries. The current yard fits within its first region.
 - Updated the backlog. Mossy cobblestone has a separate layered model and remains open, along with other Chisel families.
+
+## Chisel mossy cobblestone and additional stone
+
+- Added 197 states across mossy cobblestone, andesite, diorite, granite, end stone and quartz. Preserved the installed Chisel registration order including end stone's reserved slots and quartz's missing twisted pattern.
+- Mossy textures composite the original base art with one 16-by-16 tile of the original randomized moss overlay. Connected textures remain static, and the baked surface avoids coplanar overlay artifacts.
+- The merged v0.1.8 ZIP passed all 1,418 yard placements, including exact texture assignments for all 900 Chisel states. The expanded yard spans two Anvil region files and is available at http://localhost:8100/machines-v10/.
+- Regenerated the full pending block checklist. Other Chisel families, including sandstone, stone brick and Nether variants, still need work. Production has not been changed.
