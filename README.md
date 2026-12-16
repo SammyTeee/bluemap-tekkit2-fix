@@ -2,11 +2,13 @@
 
 a resource pack for Tekkit 2 **1.2.6**, Minecraft **1.12.2**, and BlueMap **1.5.5**. it adds block models for machines, pipes, cables, and more.
 
+[**download the drop-in ZIP**](https://github.com/SammyTeee/bluemap-tekkit2-fix/releases/download/v0.1.32/tekkit2-bluemap-1.2.6-v0.1.32.zip) · [all releases](https://github.com/SammyTeee/bluemap-tekkit2-fix/releases)
+
 ![aerial view of the downloaded Tekkit 2 world with its forest, lakes, and buildings](docs/images/world-overview.webp)
 
 ## install
 
-1. grab the ZIP from [releases](https://github.com/SammyTeee/bluemap-tekkit2-fix/releases) and drop it into BlueMap's `resourcepacks` folder beside `core.conf`.
+1. drop the ZIP into BlueMap's `resourcepacks` folder beside `core.conf`. leave it zipped.
 2. remove any old versions of the fix, then restart BlueMap.
 3. render to a fresh output directory and URL so the tiles and textures stay in sync.
 
