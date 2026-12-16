@@ -1,29 +1,15 @@
 # Remaining Tekkit 2 block IDs
 
-214 registered block IDs across 31 namespaces have no explicit mapping in the pack.
+204 registered block IDs across 31 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,510 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,500 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
 
-- **logisticspipes** (13)
-  - `logisticspipes:crafting_table`
-  - `logisticspipes:crafting_table_fuzzy`
-  - `logisticspipes:frame`
-  - `logisticspipes:pipe`
-  - `logisticspipes:power_junction`
-  - `logisticspipes:power_provider_eu`
-  - `logisticspipes:power_provider_mj`
-  - `logisticspipes:power_provider_rf`
-  - `logisticspipes:program_compiler`
-  - `logisticspipes:security_station`
-  - `logisticspipes:solid_block`
-  - `logisticspipes:statistics_table`
-  - `logisticspipes:sub_multiblock`
 - **charset** (4)
   - `charset:barrel`
   - `charset:compression_crafter`
@@ -237,6 +223,10 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `botany:ceramicbrick`
   - `botany:ceramicpattern`
   - `botany:machine`
+- **logisticspipes** (3)
+  - `logisticspipes:pipe`
+  - `logisticspipes:solid_block`
+  - `logisticspipes:sub_multiblock`
 - **buildcraftfactory** (2)
   - `buildcraftfactory:heat_exchange`
   - `buildcraftfactory:tube`

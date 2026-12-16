@@ -1166,16 +1166,7 @@ ironchest:iron_shulker_box_red,7,{variant=vanilla}
 ironchest:iron_shulker_box_silver,7,{variant=vanilla}
 ironchest:iron_shulker_box_white,7,{variant=vanilla}
 ironchest:iron_shulker_box_yellow,7,{variant=vanilla}
-logisticspipes:crafting_table,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:crafting_table_fuzzy,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:frame,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
 logisticspipes:pipe,0,"{connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, model_type=none, rotation=0}"
-logisticspipes:power_junction,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:power_provider_eu,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:power_provider_mj,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:power_provider_rf,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:program_compiler,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
-logisticspipes:security_station,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
 logisticspipes:solid_block,0,{block_sub_type=0}
 logisticspipes:solid_block,1,{block_sub_type=1}
 logisticspipes:solid_block,2,{block_sub_type=2}
@@ -1188,7 +1179,6 @@ logisticspipes:solid_block,8,{block_sub_type=8}
 logisticspipes:solid_block,9,{block_sub_type=9}
 logisticspipes:solid_block,10,{block_sub_type=10}
 logisticspipes:solid_block,11,{block_sub_type=11}
-logisticspipes:statistics_table,0,"{active=true, connection_0=true, connection_1=true, connection_2=true, connection_3=true, connection_4=true, connection_5=true, rotation=0}"
 logisticspipes:sub_multiblock,0,{}
 modularforcefieldsystem:monazit_ore,0,{}
 projecte:nova_cataclysm,1,{explode=true}

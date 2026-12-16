@@ -6,6 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from PIL import Image
 
 from build_ore_pack import MODS, ROOT, write_json
+from logistics_solid_model import solid_elements
 
 NS = "tekkit2_fixtures"
 BASE = f"assets/{NS}"
@@ -74,6 +75,21 @@ def main():
             }
             for meta, rotation in enumerate((180, 180, 90, 270, 0, 180)):
                 add("craftingtableiv:craftingtableiv", (meta,), f"crafting_table_iv_{meta}", model, {"y": rotation})
+
+        with ZipFile(MODS / "logisticspipes-0.10.4.49.jar") as jar:
+            elements = solid_elements(jar.read("logisticspipes/models/BlockModel_result.obj").decode())
+            for block in (
+                "crafting_table", "crafting_table_fuzzy", "frame", "power_junction",
+                "power_provider_eu", "power_provider_mj", "power_provider_rf",
+                "program_compiler", "security_station", "statistics_table",
+            ):
+                name = f"logistics_{block}"
+                pack.writestr(f"{BASE}/textures/blocks/{name}.png",
+                              jar.read(f"assets/logisticspipes/textures/solid_block/{block}.png"))
+                add(f"logisticspipes:{block}", (0,), name, {
+                    "textures": {"atlas": f"{NS}:blocks/{name}"},
+                    "elements": elements,
+                })
 
         with ZipFile(MODS / "fairylights-2.2.0-1.12.2.jar") as jar:
             base = "assets/fairylights"

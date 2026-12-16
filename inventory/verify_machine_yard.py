@@ -26,6 +26,7 @@ launch_faces = defaultdict(set)
 slants = set()
 corners = defaultdict(set)
 table_doors = defaultdict(set)
+logistics_faces = defaultdict(set)
 table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
 
 for tile in data.glob("machines/hires/**/*.json.gz"):
@@ -49,6 +50,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if key.startswith("logisticspipes:"):
+                    logistics_faces[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if texture == table_atlas and key.startswith("craftingtableiv:") and abs(normals[i + 1]) < 0.1:
                     spans = [round((max(positions[i + 3*v + axis] for v in range(3)) -
                                     min(positions[i + 3*v + axis] for v in range(3))) * 16)
@@ -108,6 +111,14 @@ for point, key in placements.items():
     if point in invisible:
         continue
     namespace = key.split(":", 1)[0]
+    if namespace == "logisticspipes":
+        block = key.split(":")[1]
+        expected = {f"assets/tekkit2_fixtures/textures/blocks/logistics_{block}.png"}
+        sides = {(sign, 0, 0) for sign in (-1, 1)}
+        sides.update((0, sign, 0) for sign in (-1, 1))
+        sides.update((0, 0, sign) for sign in (-1, 1))
+        if materials[point] != expected or not sides <= logistics_faces[key]:
+            raise SystemExit(f"Incorrect Logistics Pipes atlas or missing side for {key}")
     if namespace == "craftingtableiv":
         metadata = int(key.rsplit(":", 1)[1])
         door = ((1, 0, 0), (1, 0, 0), (0, 0, -1), (0, 0, 1), (-1, 0, 0), (1, 0, 0))[metadata]
