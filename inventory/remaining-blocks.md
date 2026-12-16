@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-245 registered block IDs across 34 namespaces have no explicit mapping in the pack.
+232 registered block IDs across 34 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,787 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,605 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -130,33 +130,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:trade_station`
   - `forestry:tree_chest`
   - `forestry:worktable`
-- **blockcraftery** (26)
-  - `blockcraftery:editable_block`
-  - `blockcraftery:editable_block_reinforced`
-  - `blockcraftery:editable_door`
-  - `blockcraftery:editable_door_reinforced`
-  - `blockcraftery:editable_double_slab`
-  - `blockcraftery:editable_double_slab_reinforced`
-  - `blockcraftery:editable_fence`
-  - `blockcraftery:editable_fence_reinforced`
-  - `blockcraftery:editable_inner_corner`
-  - `blockcraftery:editable_inner_corner_reinforced`
-  - `blockcraftery:editable_pressure_plate_all`
-  - `blockcraftery:editable_pressure_plate_all_reinforced`
-  - `blockcraftery:editable_pressure_plate_items`
-  - `blockcraftery:editable_pressure_plate_items_reinforced`
-  - `blockcraftery:editable_pressure_plate_mobs`
-  - `blockcraftery:editable_pressure_plate_mobs_reinforced`
-  - `blockcraftery:editable_pressure_plate_player`
-  - `blockcraftery:editable_pressure_plate_player_reinforced`
-  - `blockcraftery:editable_slab`
-  - `blockcraftery:editable_slab_reinforced`
-  - `blockcraftery:editable_stairs`
-  - `blockcraftery:editable_stairs_reinforced`
-  - `blockcraftery:editable_trap_door`
-  - `blockcraftery:editable_trap_door_reinforced`
-  - `blockcraftery:editable_wall`
-  - `blockcraftery:editable_wall_reinforced`
 - **ic2** (26)
   - `ic2:advcomparator`
   - `ic2:blockbarrel`
@@ -184,6 +157,31 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
   - `ic2:chargepad`
+- **blockcraftery** (24)
+  - `blockcraftery:editable_block`
+  - `blockcraftery:editable_block_reinforced`
+  - `blockcraftery:editable_door`
+  - `blockcraftery:editable_door_reinforced`
+  - `blockcraftery:editable_double_slab`
+  - `blockcraftery:editable_double_slab_reinforced`
+  - `blockcraftery:editable_fence`
+  - `blockcraftery:editable_fence_reinforced`
+  - `blockcraftery:editable_pressure_plate_all`
+  - `blockcraftery:editable_pressure_plate_all_reinforced`
+  - `blockcraftery:editable_pressure_plate_items`
+  - `blockcraftery:editable_pressure_plate_items_reinforced`
+  - `blockcraftery:editable_pressure_plate_mobs`
+  - `blockcraftery:editable_pressure_plate_mobs_reinforced`
+  - `blockcraftery:editable_pressure_plate_player`
+  - `blockcraftery:editable_pressure_plate_player_reinforced`
+  - `blockcraftery:editable_slab`
+  - `blockcraftery:editable_slab_reinforced`
+  - `blockcraftery:editable_stairs`
+  - `blockcraftery:editable_stairs_reinforced`
+  - `blockcraftery:editable_trap_door`
+  - `blockcraftery:editable_trap_door_reinforced`
+  - `blockcraftery:editable_wall`
+  - `blockcraftery:editable_wall_reinforced`
 - **railcraft** (24)
   - `railcraft:actuator`
   - `railcraft:admin_steam_producer`
@@ -209,23 +207,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `railcraft:trade_station`
   - `railcraft:wire`
   - `railcraft:worldspike`
-- **extratrees** (16)
-  - `extratrees:carpentry`
-  - `extratrees:carpentrypanel`
-  - `extratrees:leaves.default.fruit.0`
-  - `extratrees:leaves.default.fruit.1`
-  - `extratrees:leaves.default.fruit.13`
-  - `extratrees:leaves.default.fruit.14`
-  - `extratrees:leaves.default.fruit.3`
-  - `extratrees:leaves.default.fruit.4`
-  - `extratrees:leaves.default.fruit.5`
-  - `extratrees:leaves.default.fruit.6`
-  - `extratrees:leaves.default.fruit.7`
-  - `extratrees:leaves.default.fruit.8`
-  - `extratrees:leaves.default.fruit.9`
-  - `extratrees:machine`
-  - `extratrees:multifence`
-  - `extratrees:stainedglass`
 - **chiselsandbits** (14)
   - `chiselsandbits:chiseled_clay`
   - `chiselsandbits:chiseled_cloth`
@@ -269,6 +250,12 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `galacticraftplanets:miner_base_full`
   - `galacticraftplanets:telepad_fake`
   - `galacticraftplanets:telepad_short`
+- **extratrees** (5)
+  - `extratrees:carpentry`
+  - `extratrees:carpentrypanel`
+  - `extratrees:machine`
+  - `extratrees:multifence`
+  - `extratrees:stainedglass`
 - **botany** (3)
   - `botany:ceramicbrick`
   - `botany:ceramicpattern`

@@ -188,22 +188,24 @@ def main():
                 rotation = {key: variant[key] for key in ("x", "y", "uvlock") if key in variant}
                 write_state(key, block_name(key), geometry, **rotation)
 
-        # Forestry's fruit-leaf registry uses a different species grouping.
+        # Fruit-leaf registries use a different species grouping.
         # Reuse the exported normal foliage for the same species; fruit
         # overlays depend on tile data and are intentionally omitted.
         species_states = {}
         for row in table("tree-decorations.tsv"):
-            if row["kind"] != "leaf" or not row["block"].startswith("forestry:leaves.default."):
+            namespace, block_name_part = row["block"].split(":", 1)
+            if row["kind"] != "leaf" or not block_name_part.startswith("leaves.default."):
                 continue
             key = f"{row['block']}:{row['metadata']}"
             target = mappings.get(key) or other_states.get(key)
             if target:
-                species_states.setdefault(row["species"], target)
+                species_states.setdefault((namespace, row["species"]), target)
         for (block, metadata), row in rows.items():
-            if not block.startswith("forestry:leaves.default.fruit."):
+            namespace, block_name_part = block.split(":", 1)
+            if not block_name_part.startswith("leaves.default.fruit."):
                 continue
             key = f"{block}:{metadata}"
-            species = state_properties(row).get("variant")
+            species = (namespace, state_properties(row).get("variant"))
             if key not in covered and species in species_states:
                 mappings[key] = species_states[species]
 

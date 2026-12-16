@@ -190,3 +190,7 @@ The current local detailed map is http://localhost:8100/asdasd-detail-v4/; it us
 Added oriented Fairy Lights fasteners, a closed birch approximation for Quark custom chests, still water for Aqua Acrobatics bubble columns and a lit black fallback for ProjectRed lamp metadata 0. Light strings, bubble particles, and tile-specific lamp or chest variants remain open. The yard at http://localhost:8100/machines-v18/ passed 14,811 placements. Verified the two reported fasteners, chest, bubble column, and all three reported lamps in the live detail map at http://localhost:8100/asdasd-detail-v5/. This map uses v0.1.16 and the existing snapshot watcher and overlay. The prior detail renderer was stopped. There is one Minecraft server on 127.0.0.1:25566, one BlueMap renderer, and one web server on port 8100.
 
 Remaining reported positions include the Galacticraft NASA Workbench dummy at (-540, 66, 178), Blockcraftery inner corner at (-544, 69, 202), and Extra Trees orchard apple fruit leaves at (-566, 67, 236).
+
+## v0.1.17 inner corners and fruit foliage
+
+Added 16 regular and reinforced Blockcraftery inner corner models and 166 Extra Trees fruit foliage aliases using the exported species. The corner uses stepped frame geometry and the foliage uses the matching static canopy. Verified expected mesh textures at (-544, 69, 202) and (-566, 67, 236) at http://localhost:8100/asdasd-detail-v6/. The previous renderer was stopped. The latest full yard remains the v0.1.16 regression yard at http://localhost:8100/machines-v18/. The NASA Workbench multiblock remains open.

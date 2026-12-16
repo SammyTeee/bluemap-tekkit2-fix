@@ -43,16 +43,15 @@ def shape(kind):
     return elements
 
 
-def outer_corner(direction, upside_down):
-    # The mod's outer-corner model has its high vertex at these X/Z corners
-    # in metadata order. Two-pixel steps approximate its triangular faces.
+def corner_shape(direction, upside_down, inner):
+    # Both corner types use these high edges in metadata order.
     high_x, high_z = ((0, 0), (1, 0), (1, 1), (0, 1))[direction]
     elements = []
     for x in range(0, 16, 2):
         for z in range(0, 16, 2):
             hx = x + 2 if high_x else 16 - x
             hz = z + 2 if high_z else 16 - z
-            height = min(hx, hz)
+            height = max(hx, hz) if inner else min(hx, hz)
             low, high = (16 - height, 16) if upside_down else (0, height)
             uv = {
                 'up': [x, z, x + 2, z + 2], 'down': [x, z, x + 2, z + 2],
@@ -89,18 +88,19 @@ def main():
                     write_json(pack, f"{BASE}/blockstates/{state}.json", {
                         "variants": {"render=static": {"model": f"{NS}:{model}", "y": angle}},
                     })
-            block = 'editable_outer_corner' + suffix
-            for meta in range(8):
-                name = f'{block}_meta_{meta}'
-                resource = f'{NS}:{name}'
-                mappings[f'blockcraftery:{block}:{meta}'] = resource + '[render=static]'
-                write_json(pack, f'{BASE}/models/block/{name}.json', {
-                    'textures': {'frame': f'{NS}:blocks/{texture}', 'particle': '#frame'},
-                    'elements': outer_corner(meta % 4, meta >= 4),
-                })
-                write_json(pack, f'{BASE}/blockstates/{name}.json', {
-                    'variants': {'render=static': {'model': resource}},
-                })
+            for kind in ('outer', 'inner'):
+                block = f'editable_{kind}_corner{suffix}'
+                for meta in range(8):
+                    name = f'{block}_meta_{meta}'
+                    resource = f'{NS}:{name}'
+                    mappings[f'blockcraftery:{block}:{meta}'] = resource + '[render=static]'
+                    write_json(pack, f'{BASE}/models/block/{name}.json', {
+                        'textures': {'frame': f'{NS}:blocks/{texture}', 'particle': '#frame'},
+                        'elements': corner_shape(meta % 4, meta >= 4, kind == 'inner'),
+                    })
+                    write_json(pack, f'{BASE}/blockstates/{name}.json', {
+                        'variants': {'render=static': {'model': resource}},
+                    })
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
 
 
