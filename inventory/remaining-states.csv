@@ -875,15 +875,10 @@ ic2:blockmetal,14,"{metadata=14, ore=false}"
 ic2:blockmetal,15,"{metadata=15, ore=false}"
 ic2:blockminingpipe,0,{}
 ic2:blocknouse,0,{}
-ic2:blockpersonal,0,"{active=false, facing=north, metadata=0, submeta=0}"
-ic2:blockpersonal,1,"{active=false, facing=north, metadata=1, submeta=0}"
-ic2:blockpersonal,2,"{active=false, facing=north, metadata=2, submeta=0}"
 ic2:blockpersonal,3,"{active=false, facing=north, metadata=3, submeta=0}"
-ic2:blockpersonal,4,"{active=false, facing=north, metadata=4, submeta=0}"
 ic2:blockpersonal,5,"{active=false, facing=north, metadata=5, submeta=0}"
 ic2:blockpersonal,6,"{active=false, facing=north, metadata=6, submeta=0}"
 ic2:blockpersonal,7,"{active=false, facing=north, metadata=7, submeta=0}"
-ic2:blockpersonal,8,"{active=false, facing=north, metadata=8, submeta=0}"
 ic2:blockpersonal,9,"{active=false, facing=north, metadata=9, submeta=0}"
 ic2:blockpersonal,10,"{active=false, facing=north, metadata=10, submeta=0}"
 ic2:blockpersonal,11,"{active=false, facing=north, metadata=11, submeta=0}"
@@ -966,10 +961,6 @@ ic2:blockwool,12,{color=light_blue}
 ic2:blockwool,13,{color=magenta}
 ic2:blockwool,14,{color=orange}
 ic2:blockwool,15,{color=white}
-ic2:chargepad,0,"{active=false, metadata=0}"
-ic2:chargepad,1,"{active=false, metadata=1}"
-ic2:chargepad,2,"{active=false, metadata=2}"
-ic2:chargepad,3,"{active=false, metadata=3}"
 ic2:chargepad,4,"{active=false, metadata=4}"
 ic2:chargepad,5,"{active=false, metadata=5}"
 ic2:chargepad,6,"{active=false, metadata=6}"

@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-180 registered block IDs across 31 namespaces have no explicit mapping in the pack.
+178 registered block IDs across 31 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,333 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,324 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -74,7 +74,7 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `forestry:still`
   - `forestry:stump`
   - `forestry:tree_chest`
-- **ic2** (25)
+- **ic2** (23)
   - `ic2:advcomparator`
   - `ic2:blockbarrel`
   - `ic2:blockcable`
@@ -90,7 +90,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `ic2:blockluminatormultipart`
   - `ic2:blockminingpipe`
   - `ic2:blocknouse`
-  - `ic2:blockpersonal`
   - `ic2:blockpixelfoam`
   - `ic2:blockrubber`
   - `ic2:blockrubsapling`
@@ -99,7 +98,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `ic2:blockwall`
   - `ic2:blockwalltextured`
   - `ic2:blockwool`
-  - `ic2:chargepad`
 - **railcraft** (23)
   - `railcraft:actuator`
   - `railcraft:admin_steam_producer`

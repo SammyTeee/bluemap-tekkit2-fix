@@ -22,6 +22,7 @@ fronts = defaultdict(set)
 laser_fronts = defaultdict(set)
 refinery_fronts = defaultdict(set)
 ic2_faces = defaultdict(set)
+pad_heights = defaultdict(set)
 launch_faces = defaultdict(set)
 slants = set()
 corners = defaultdict(set)
@@ -74,6 +75,8 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                     launch_faces[key].add((texture.rsplit("/", 1)[-1], normal, positions[i+1]))
                 if texture.startswith("assets/tekkit2_ic2_machines/"):
                     ic2_faces[placements[point]].add((texture, tuple(round(v) for v in normals[i:i + 3])))
+                    if key.startswith("ic2:chargepad:") and normals[i + 1] > 0.9:
+                        pad_heights[key].add(round(positions[i + 1] - point[1], 6))
                 if texture.endswith("/refinery_front.png"):
                     refinery_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/laser_drill_front.png"):
@@ -161,8 +164,14 @@ for key, faces in ic2_faces.items():
 
 expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block")
                 and any(key.split(":")[1].startswith(group) for group in
-                        ("blockmachine", "blockgenerator", "blockcompactedgenerator", "blockelectric"))}
+                        ("blockmachine", "blockgenerator", "blockcompactedgenerator", "blockelectric",
+                         "blockpersonal"))}
 expected_ic2.update(key for key in placements.values() if key.startswith("advancedsolars:"))
+chargepads = {key for key in placements.values() if key.startswith("ic2:chargepad:")}
+expected_ic2.update(chargepads)
+for key in chargepads:
+    if pad_heights[key] != {0.25}:
+        raise SystemExit(f"Incorrect charge pad height for {key}: {pad_heights[key]}")
 if set(ic2_faces) != expected_ic2:
     raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
 

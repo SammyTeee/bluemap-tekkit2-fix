@@ -21,7 +21,13 @@ SHEETS = (
     ("blockmachinemv", "block_machine_mv", 16, 14),
     ("blockmachinehv", "block_machine_hv", 16, 7),
     ("blockelectric", "block_electric", 16, 14),
+    ("blockpersonal", "block_personal", 16, 9),
+    ("chargepad", "block_pads", 4, 4),
 )
+UNMAPPED_VARIANTS = {
+    "blockelectric": {6, 7},  # No machine type uses these columns.
+    "blockpersonal": {3, 5, 6, 7},  # Custom chest, energy subtypes, and unused columns.
+}
 
 
 def main():
@@ -42,8 +48,8 @@ def main():
                 if atlas.size != (columns * 16, 12 * 16):
                     raise ValueError(f"Unexpected sprite layout for {sheet}: {atlas.size}")
                 for meta in range(count):
-                    if block == "blockelectric" and meta in (6, 7):
-                        continue  # No registered machine type uses these atlas columns.
+                    if meta in UNMAPPED_VARIANTS.get(block, ()):
+                        continue
                     name = f"{block}_{meta}"
                     faces = {}
                     for face, row in FACES.items():
@@ -54,9 +60,22 @@ def main():
                         pack.writestr(f"{BASE}/textures/{path}.png", sprite.getvalue())
                         faces[face] = f"{NS}:{path}"
                     faces["particle"] = faces["north"]
-                    write_json(pack, f"{BASE}/models/block/{name}.json", {
+                    model = {
                         "parent": "minecraft:block/cube", "textures": faces,
-                    })
+                    }
+                    if block == "chargepad":
+                        model = {
+                            "textures": faces,
+                            "elements": [{
+                                "from": [0, 0, 0], "to": [16, 4, 16],
+                                "faces": {
+                                    face: {"texture": f"#{face}", "uv": [0, 12, 16, 16]
+                                           if face not in ("up", "down") else [0, 0, 16, 16]}
+                                    for face in FACES
+                                },
+                            }],
+                        }
+                    write_json(pack, f"{BASE}/models/block/{name}.json", model)
                     state = f"{NS}:{name}"
                     write_json(pack, f"{BASE}/blockstates/{name}.json", {
                         "variants": {"render=static": {"model": state}},
