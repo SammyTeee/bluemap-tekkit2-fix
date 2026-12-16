@@ -1,6 +1,6 @@
 # Remaining Tekkit 2 block IDs
 
-1814 registered block IDs across 56 namespaces have no explicit mapping in the pack.
+1803 registered block IDs across 56 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
@@ -1380,7 +1380,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `forestry:wood_pile`
   - `forestry:wood_pile_decorative`
   - `forestry:worktable`
-- **chisel** (169)
+- **chisel** (158)
   - `chisel:antiblock`
   - `chisel:auto_chisel`
   - `chisel:block_charcoal`
@@ -1493,8 +1493,6 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:lavastone`
   - `chisel:lavastone1`
   - `chisel:lavastone2`
-  - `chisel:netherbrick`
-  - `chisel:netherrack`
   - `chisel:obsidian`
   - `chisel:paper`
   - `chisel:planks-acacia`
@@ -1512,16 +1510,7 @@ Namespaces are the IDs used by Forge. A single mod may register several of them.
   - `chisel:redstone`
   - `chisel:redstone1`
   - `chisel:sandstone-scribbles`
-  - `chisel:sandstonered`
   - `chisel:sandstonered-scribbles`
-  - `chisel:sandstonered1`
-  - `chisel:sandstonered2`
-  - `chisel:sandstoneyellow`
-  - `chisel:sandstoneyellow1`
-  - `chisel:sandstoneyellow2`
-  - `chisel:stonebrick`
-  - `chisel:stonebrick1`
-  - `chisel:stonebrick2`
   - `chisel:technical`
   - `chisel:technical1`
   - `chisel:technicalnew`

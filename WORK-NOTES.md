@@ -130,3 +130,7 @@ Build and verify a BlueMap 1.5.5 compatibility pack against Tekkit 2 1.2.6, then
 - Mossy textures composite the original base art with one 16-by-16 tile of the original randomized moss overlay. Connected textures remain static, and the baked surface avoids coplanar overlay artifacts.
 - The merged v0.1.8 ZIP passed all 1,418 yard placements, including exact texture assignments for all 900 Chisel states. The expanded yard spans two Anvil region files and is available at http://localhost:8100/machines-v10/.
 - Regenerated the full pending block checklist. Other Chisel families, including sandstone, stone brick and Nether variants, still need work. Production has not been changed.
+
+## v0.1.9
+
+Baked 134 Chisel sandstone, stone brick, Nether brick and netherrack states. The merged ZIP contains 1,815 mappings. BlueMap verified 1,552 fixture placements, including the 24 slant states and all four quarry fronts, with no pink material. The local fixture is at http://localhost:8100/machines-v11/. Connected textures use static artwork. The backlog still lists 1,803 registry IDs without explicit mappings. Next, extend Chisel coverage and use the installed Forge runtime to inventory metadata variants across mods.

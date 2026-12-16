@@ -41,12 +41,29 @@ COLORS = (
     "lime", "magenta", "orange", "pink", "purple", "red", "white", "yellow",
 )
 QUARTZ = CONCRETE[:29] + CONCRETE[30:]
+SANDSTONE = STONE[:-1] + ("seamless",)
+STONEBRICK = STONE[:32] + (
+    "bricks-small", "tiles-medium", "pillar", "twisted", "prism", "largeornate",
+    "poison", "sunken", "doubleslab", "doubleslab-seamless",
+)
+NETHERBRICK = tuple("a1-netherbrick-" + name for name in (
+    "brinstar", "classicspatter", "guts", "gutsdark", "gutssmall",
+    "lavabrinstar", "lavabrown", "lavaobsidian", "lavastonedark", "meat",
+    "meatred", "meatredsmall", "meatsmall", "red", "redsmall",
+)) + ("netherfancybricks",)
+NETHERRACK = tuple("a1-netherrack-" + name for name in (
+    "bloodgravel", "bloodrock", "bloodrockgrey", "brinstar", "brinstarshale",
+    "classic", "classicspatter", "guts", "gutsdark", "meat", "meatred",
+    "meatrock", "red", "wells",
+))
 FAMILIES = (
     ("marble", STONE), ("limestone", STONE), ("basalt", STONE), ("marblepillar", PILLARS),
     ("cobblestone", COBBLESTONE), ("factory", FACTORY),
     ("cobblestonemossy", CONCRETE), ("andesite", CONCRETE), ("diorite", CONCRETE),
     ("granite", CONCRETE), ("endstone", STONE[:-1]), ("quartz", QUARTZ),
     *((f"concrete_{color}", CONCRETE) for color in COLORS),
+    ("sandstoneyellow", SANDSTONE), ("sandstonered", SANDSTONE), ("stonebrick", STONEBRICK),
+    ("netherbrick", NETHERBRICK), ("netherrack", NETHERRACK),
 )
 
 
@@ -76,8 +93,10 @@ def main():
         write_json(pack, "pack.mcmeta", {
             "pack": {"pack_format": 3, "description": "Static Chisel stone variants"},
         })
+        assets = {name.lower(): name for name in jar.namelist()}
         for family, order in FAMILIES:
-            data = read_json(jar, f"chisel:{family}", "blockstates")
+            model_family = "stone" if family == "stonebrick" else family
+            data = read_json(jar, f"chisel:{model_family}", "blockstates")
             for index, pattern in enumerate(order):
                 if not pattern:
                     continue
@@ -85,7 +104,8 @@ def main():
                 block = family + (str(group) if group else "")
                 variant, = data["variants"][pattern]
                 shape = variant.get("model", data["defaults"]["model"])
-                textures = dict(variant["textures"])
+                textures = {face: value.lower() if ":" in value else f"minecraft:{value.lower()}"
+                            for face, value in variant["textures"].items()}
                 if family == "cobblestonemossy":
                     shape, textures = mossy_model(jar, pack, pattern, textures)
                 if shape == "chisel:cube_ctm":
@@ -106,7 +126,7 @@ def main():
                         continue
                     asset = f"assets/{namespace}/textures/{name}.png"
                     if asset not in pack.NameToInfo:
-                        pack.writestr(asset, jar.read(asset))
+                        pack.writestr(asset, jar.read(assets[asset]))
                 name = f"{family}_{pattern}"
                 resource = f"{NS}:{name}"
                 write_json(pack, f"{BASE}/models/block/{name}.json", {
