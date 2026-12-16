@@ -6,6 +6,12 @@ This resource pack targets Tekkit 2 1.2.6 (Minecraft 1.12.2) and BlueMap 1.5.5. 
 2. Remove earlier experimental Tekkit BlueMap packs from that directory if you installed them. Restart or reload BlueMap.
 3. Render into a fresh web output directory. Keep the old render as a backup until the new one is working. If you serve the map through nginx or another proxy, publish the new render under a fresh URL prefix so browsers fetch the new tiles and texture atlas together.
 
+## Optional Sphax / PureBDcraft textures
+
+Put your Sphax Tekkit 2 ZIP in the same `resourcepacks` directory as the fix. BlueMap loads ZIPs alphabetically. If your base pack and mod patch are separate, name them `10-PureBDcraft-1.12.zip` and `20-Sphax-Tekkit-2.zip`. Prefix the Tekkit 2 fix ZIP with `90-` so its compatibility assets load last. For a combined Sphax ZIP, use the `20-` prefix.
+
+Restart BlueMap and render to a fresh output directory and URL. Blocks with matching texture paths pick up the Sphax art. Some blocks rendered using custom textures from the fix may keep their original look.
+
 ## Supported mods
 
 The pack contains 15,593 mappings. Coverage varies by mod and block state. The [mapping index](inventory/processed-mappings.csv) lists every packaged ID and metadata value.
