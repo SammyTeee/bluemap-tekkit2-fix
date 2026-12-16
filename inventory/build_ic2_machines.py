@@ -1,4 +1,5 @@
 """Extract the original inactive IC2 Classic machine textures by saved type."""
+from contextlib import ExitStack
 from io import BytesIO
 from zipfile import ZIP_DEFLATED, ZipFile
 
@@ -25,12 +26,18 @@ SHEETS = (
 
 def main():
     mappings = {}
-    with ZipFile(MODS / "IC2Classic-1.12.2-1.5.11.jar") as jar, ZipFile(PACK, "w", ZIP_DEFLATED) as pack:
+    with ExitStack() as stack:
+        ic2 = stack.enter_context(ZipFile(MODS / "IC2Classic-1.12.2-1.5.11.jar"))
+        solar = stack.enter_context(ZipFile(MODS / "advancedsolars-1.0.11.jar"))
+        pack = stack.enter_context(ZipFile(PACK, "w", ZIP_DEFLATED))
         write_json(pack, "pack.mcmeta", {
             "pack": {"pack_format": 3, "description": "Static IC2 Classic generators and machines"}
         })
-        for block, sheet, columns, count in SHEETS:
-            asset = f"assets/ic2/textures/sprites/{sheet}.png"
+        atlases = [("ic2", ic2, *entry) for entry in SHEETS]
+        atlases.extend(("advancedsolars", solar, panel, panel, 1, 1)
+                       for panel in ("advancedsolarpanel", "hybridsolarpanel", "ultimatesolarpanel"))
+        for namespace, jar, block, sheet, columns, count in atlases:
+            asset = f"assets/{namespace}/textures/sprites/{sheet}.png"
             with Image.open(BytesIO(jar.read(asset))) as atlas:
                 if atlas.size != (columns * 16, 12 * 16):
                     raise ValueError(f"Unexpected sprite layout for {sheet}: {atlas.size}")
@@ -54,7 +61,7 @@ def main():
                     write_json(pack, f"{BASE}/blockstates/{name}.json", {
                         "variants": {"render=static": {"model": state}},
                     })
-                    mappings[f"ic2:{block}:{meta}"] = state + "[render=static]"
+                    mappings[f"{namespace}:{block}:{meta}"] = state + "[render=static]"
         write_json(pack, f"{BASE}/bluemap/blockIds.json", mappings)
     print(f"{len(mappings)} static IC2 machine states")
 

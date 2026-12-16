@@ -1,11 +1,11 @@
 # Remaining Tekkit 2 block IDs
 
-218 registered block IDs across 33 namespaces have no explicit mapping in the pack.
+215 registered block IDs across 32 namespaces have no explicit mapping in the pack.
 
 Some may render from their original assets. IDs with at least one mapping can still have untested variants.
 Namespaces are the IDs used by Forge. A single mod may register several of them.
 
-The Forge export found 1,519 unmapped round-tripping states, including states under IDs with some coverage.
+The Forge export found 1,516 unmapped round-tripping states, including states under IDs with some coverage.
 See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metadata value can round-trip even if normal gameplay does not produce it.
 
 ## Namespaces without mappings
@@ -29,10 +29,6 @@ See [remaining-states.csv](remaining-states.csv) for the exact metadata. A metad
   - `charset:compression_crafter`
   - `charset:stacks_decorative`
   - `charset:wire`
-- **advancedsolars** (3)
-  - `advancedsolars:advancedsolarpanel`
-  - `advancedsolars:hybridsolarpanel`
-  - `advancedsolars:ultimatesolarpanel`
 - **cableflux** (3)
   - `cableflux:fec_1`
   - `cableflux:fec_2`

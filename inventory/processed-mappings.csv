@@ -1,5 +1,8 @@
 mapping_key,render_state,pack,verification
 additionalpipes:teleport_tether:0,tekkit2_registry_statics:additionalpipes_teleport_tether_0[render=static],tekkit2-registry-statics-1.2.6.zip,static models selected from Forge metadata and installed JSON assets
+advancedsolars:advancedsolarpanel:0,tekkit2_ic2_machines:advancedsolarpanel_0[render=static],tekkit2-ic2-machines-1.2.6.zip,all 69 inactive north-facing states verified in yard
+advancedsolars:hybridsolarpanel:0,tekkit2_ic2_machines:hybridsolarpanel_0[render=static],tekkit2-ic2-machines-1.2.6.zip,all 69 inactive north-facing states verified in yard
+advancedsolars:ultimatesolarpanel:0,tekkit2_ic2_machines:ultimatesolarpanel_0[render=static],tekkit2-ic2-machines-1.2.6.zip,all 69 inactive north-facing states verified in yard
 aquaacrobatics:bubble_column:0,tekkit2_fixtures:bubble_water[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
 aquaacrobatics:bubble_column:1,tekkit2_fixtures:bubble_water[render=static],tekkit2-fixtures-1.2.6.zip,"static mounts, birch chest approximation and bubble water"
 binniecore:storage:0,tekkit2_registry_statics:binniecore_storage_0[render=static],tekkit2-registry-statics-1.2.6.zip,static models selected from Forge metadata and installed JSON assets

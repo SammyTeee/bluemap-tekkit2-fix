@@ -221,3 +221,7 @@ Verified yard: http://localhost:8100/machines-v22/.
 ## v0.1.23 Classic Fabricators
 
 Added the lava and oil fabricators with the installed top, bottom, and side artwork. Their static models normalize the mixed-case texture references to the archive paths. Facing is absent from the saved block state. The fresh yard at http://localhost:8100/machines-v23/ passed 15,079 placements, including both fabricators, 24 diagonal slant states and four quarry fronts. There are 218 IDs and 1,519 metadata states without explicit mappings. The Advanced Solar Panels class reports metadata zero as the only valid item variant for each of its three installed panels. Each panel has a 16 by 192 pixel atlas and uses the IC2 Classic BlockMultiID face layout.
+
+## v0.1.24 Advanced Solar Panels
+
+Added the advanced, hybrid, and ultimate solar panels. The static models use the installed inactive atlas faces with a north-facing reference orientation. The block class registers variant zero for each panel. The other 45 round-tripping metadata values remain in the raw Forge backlog and have no corresponding registered variant. The fresh yard at http://localhost:8100/machines-v24/ passed 15,082 placements, including texture and face direction for the three panels, 24 diagonal slant states and four quarry fronts. There are 215 IDs and 1,516 metadata states without explicit mappings. CraftingTable IV has an installed cuboid model and a 128 by 64 texture atlas. The dedicated renderer applies rotation and door animation. Its six saved facings are candidates for a static closed model.

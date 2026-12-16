@@ -125,6 +125,7 @@ for key, faces in ic2_faces.items():
 expected_ic2 = {key for key in placements.values() if key.startswith("ic2:block")
                 and any(key.split(":")[1].startswith(group) for group in
                         ("blockmachine", "blockgenerator", "blockcompactedgenerator", "blockelectric"))}
+expected_ic2.update(key for key in placements.values() if key.startswith("advancedsolars:"))
 if set(ic2_faces) != expected_ic2:
     raise SystemExit(f"Missing IC2 machine models: {sorted(expected_ic2 - ic2_faces.keys())}")
 
