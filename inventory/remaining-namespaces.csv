@@ -19,7 +19,6 @@ buildcraftfactory,2
 classicfabs,2
 computronics,2
 projectred-expansion,2
-projectred-exploration,2
 projectred-relocation,2
 buildcrafttransport,1
 chisel,1
@@ -27,6 +26,7 @@ craftingtableiv,1
 enderstorage,1
 extrabees,1
 forgemultipartcbe,1
+projectred-exploration,1
 projectred-fabrication,1
 quark,1
 reforged,1

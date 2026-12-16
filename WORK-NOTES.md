@@ -194,3 +194,7 @@ Remaining reported positions include the Galacticraft NASA Workbench dummy at (-
 ## v0.1.17 inner corners and fruit foliage
 
 Added 16 regular and reinforced Blockcraftery inner corner models and 166 Extra Trees fruit foliage aliases using the exported species. The corner uses stepped frame geometry and the foliage uses the matching static canopy. Verified expected mesh textures at (-544, 69, 202) and (-566, 67, 236) at http://localhost:8100/asdasd-detail-v6/. The previous renderer was stopped. The latest full yard remains the v0.1.16 regression yard at http://localhost:8100/machines-v18/. The NASA Workbench multiblock remains open.
+
+## v0.1.18 ProjectRed stone walls
+
+Added twelve ProjectRed Exploration stone wall materials as static posts. Adjacent arms depend on neighbor state and are omitted. Verified the basalt cobblestone post mesh and texture at (-510, 71, 182) in http://localhost:8100/asdasd-detail-v7/. This map retains the snapshot overlay and runs with one renderer and one web server. The last full regression yard remains http://localhost:8100/machines-v18/. The NASA Workbench remains open.

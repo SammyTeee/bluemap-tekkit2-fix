@@ -57,6 +57,22 @@ def main():
         )):
             add("projectred-exploration:stone", (meta,), "projectred_" + name,
                 MODS / PROJECTRED, f"assets/projectred/textures/blocks/world/{name}.png")
+            # Wall connections are computed from neighbors in Minecraft.
+            # Render the post and reuse the matching stone artwork.
+            state = f"{NS}:projectred_wall_{name}"
+            mappings[f"projectred-exploration:stone_wall:{meta}"] = state + "[render=static]"
+            write_json(pack, f"{BASE}/blockstates/projectred_wall_{name}.json", {
+                "variants": {"render=static": {"model": state}},
+            })
+            write_json(pack, f"{BASE}/models/block/projectred_wall_{name}.json", {
+                "textures": {"wall": f"{NS}:blocks/projectred_{name}"},
+                "elements": [{
+                    "from": [4, 0, 4], "to": [12, 16, 12],
+                    "faces": {side: {"texture": "#wall"} for side in
+                              ("down", "up", "north", "south", "west", "east")},
+                }],
+            })
+            properties[state] = {"culling": False, "occluding": False}
 
         for meta, name in enumerate(("fire_stone", "icy_stone", "cobbed_stone")):
             add("quark:biome_cobblestone", (meta,), "quark_" + name,

@@ -1308,18 +1308,6 @@ projectred-exploration:barrel,12,{tile_idx=12}
 projectred-exploration:barrel,13,{tile_idx=13}
 projectred-exploration:barrel,14,{tile_idx=14}
 projectred-exploration:barrel,15,{tile_idx=15}
-projectred-exploration:stone_wall,0,"{east=true, north=true, south=true, type=marble, up=true, west=true}"
-projectred-exploration:stone_wall,1,"{east=true, north=true, south=true, type=marble_brick, up=true, west=true}"
-projectred-exploration:stone_wall,2,"{east=true, north=true, south=true, type=basalt_cobble, up=true, west=true}"
-projectred-exploration:stone_wall,3,"{east=true, north=true, south=true, type=basalt, up=true, west=true}"
-projectred-exploration:stone_wall,4,"{east=true, north=true, south=true, type=basalt_brick, up=true, west=true}"
-projectred-exploration:stone_wall,5,"{east=true, north=true, south=true, type=ruby_block, up=true, west=true}"
-projectred-exploration:stone_wall,6,"{east=true, north=true, south=true, type=sapphire_block, up=true, west=true}"
-projectred-exploration:stone_wall,7,"{east=true, north=true, south=true, type=peridot_block, up=true, west=true}"
-projectred-exploration:stone_wall,8,"{east=true, north=true, south=true, type=copper_block, up=true, west=true}"
-projectred-exploration:stone_wall,9,"{east=true, north=true, south=true, type=tin_block, up=true, west=true}"
-projectred-exploration:stone_wall,10,"{east=true, north=true, south=true, type=silver_block, up=true, west=true}"
-projectred-exploration:stone_wall,11,"{east=true, north=true, south=true, type=electrotine_block, up=true, west=true}"
 projectred-fabrication:ic_machine,0,{tile_idx=0}
 projectred-fabrication:ic_machine,1,{tile_idx=1}
 projectred-fabrication:ic_machine,2,{tile_idx=2}
