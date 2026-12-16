@@ -1,7 +1,6 @@
 namespace,block_ids_without_explicit_mapping
 forestry,29
 ic2,23
-blockcraftery,22
 chiselsandbits,14
 railcraft,14
 galacticraftcore,9
@@ -13,6 +12,7 @@ botany,3
 cableflux,3
 fluxcables,3
 logisticspipes,3
+blockcraftery,2
 buildcraftfactory,2
 computronics,2
 hammercore,2

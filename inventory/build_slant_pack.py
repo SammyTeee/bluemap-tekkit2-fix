@@ -13,6 +13,39 @@ def face():
     return {"texture": "#frame"}
 
 
+def frame_element(low, high, hidden=()):
+    return {"from": low, "to": high, "faces": {
+        side: face() for side in ("down", "up", "north", "south", "west", "east")
+        if side not in hidden
+    }}
+
+
+def frame_shapes():
+    cube = [frame_element([0, 0, 0], [16, 16, 16])]
+    yield "block", 0, cube
+    for meta in range(2):
+        yield "double_slab", meta, cube
+        yield "wall", meta, [frame_element([4, 0, 4], [12, 16, 12])]
+    yield "fence", 0, [frame_element([6, 0, 6], [10, 16, 10])]
+    for meta in range(3):
+        bottom = 0 if meta == 2 else 8
+        yield "slab", meta, [frame_element([0, bottom, 0], [16, bottom + 8, 16])]
+        for trigger in ("all", "items", "mobs", "player"):
+            height = 0.5 if meta == 2 else 1
+            yield f"pressure_plate_{trigger}", meta, [frame_element([1, 0, 1], [15, height, 15])]
+    for meta in range(8):
+        facing = meta % 4
+        top = meta >= 4
+        step_y, base_y = (0, 8) if top else (8, 0)
+        x0, z0, x1, z1 = ((8, 0, 16, 16), (0, 0, 8, 16),
+                          (0, 8, 16, 16), (0, 0, 16, 8))[facing]
+        yield "stairs", meta, [
+            frame_element([0, base_y, 0], [16, base_y + 8, 16]),
+            frame_element([x0, step_y, z0], [x1, step_y + 8, z1],
+                          hidden=("up" if top else "down",)),
+        ]
+
+
 def shape(kind):
     # A rotated face covers the diagonal. Thin slices approximate the triangular edges.
     run = 8 * math.sqrt(2)
@@ -73,6 +106,18 @@ def main():
             texture = "editable_block" + suffix
             path = f"textures/blocks/{texture}.png"
             pack.writestr(f"{BASE}/{path}", jar.read(f"assets/blockcraftery/{path}"))
+            for kind, meta, elements in frame_shapes():
+                block = f"editable_{kind}{suffix}"
+                name = f"{block}_meta_{meta}"
+                resource = f"{NS}:{name}"
+                mappings[f"blockcraftery:{block}:{meta}"] = resource + "[render=static]"
+                write_json(pack, f"{BASE}/models/block/{name}.json", {
+                    "textures": {"frame": f"{NS}:blocks/{texture}", "particle": "#frame"},
+                    "elements": elements,
+                })
+                write_json(pack, f"{BASE}/blockstates/{name}.json", {
+                    "variants": {"render=static": {"model": resource}},
+                })
             block = "editable_slant" + suffix
             for kind in range(3):
                 model = f"{block}_{kind}"

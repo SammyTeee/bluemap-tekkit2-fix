@@ -26,6 +26,7 @@ pad_heights = defaultdict(set)
 launch_faces = defaultdict(set)
 slants = set()
 corners = defaultdict(set)
+frame_vertices = defaultdict(set)
 table_doors = defaultdict(set)
 logistics_faces = defaultdict(set)
 table_atlas = "assets/tekkit2_fixtures/textures/blocks/crafting_table_iv.png"
@@ -59,6 +60,11 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                 if "/tekkit2_slants/" in texture and sum(abs(n) > 0.1 for n in normals[i:i + 3]) >= 2:
                     slants.add(placements[point])
                 key = placements[point]
+                if key.startswith("blockcraftery:editable_") and "/tekkit2_slants/" in texture:
+                    for v in range(3):
+                        frame_vertices[key].add(tuple(round(
+                            16 * (positions[i + 3*v + axis] + offset[axis] - point[axis]), 4
+                        ) for axis in range(3)))
                 if texture == "assets/railcraft/textures/blocks/detector_any_1.png":
                     detector_fronts[key].add(tuple(round(n) for n in normals[i:i + 3]))
                 if key.startswith("railcraft:track_flex_abandoned:") and texture.endswith("/abandoned_flat_0.png"):
@@ -90,6 +96,40 @@ for tile in data.glob("machines/hires/**/*.json.gz"):
                     laser_fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
                 if texture.endswith("/quarry/normal/front.png"):
                     fronts[placements[point]].add(tuple(round(v) for v in normals[i:i + 3]))
+
+for point, key in placements.items():
+    if not key.startswith("blockcraftery:editable_"):
+        continue
+    _, block, meta = key.split(":")
+    kind = block.removeprefix("editable_").removesuffix("_reinforced")
+    meta = int(meta)
+    bounds = {
+        "block": ((0, 0, 0), (16, 16, 16)),
+        "double_slab": ((0, 0, 0), (16, 16, 16)),
+        "fence": ((6, 0, 6), (10, 16, 10)),
+        "wall": ((4, 0, 4), (12, 16, 12)),
+        "slab": ((0, 0 if meta == 2 else 8, 0), (16, 8 if meta == 2 else 16, 16)),
+        "stairs": ((0, 0, 0), (16, 16, 16)),
+    }.get(kind)
+    if kind.startswith("pressure_plate_"):
+        bounds = ((1, 0, 1), (15, 0.5 if meta == 2 else 1, 15))
+    if bounds is None:
+        continue
+    reinforced = "_reinforced" if block.endswith("_reinforced") else ""
+    frame = f"assets/tekkit2_slants/textures/blocks/editable_block{reinforced}.png"
+    vertices = frame_vertices[key]
+    actual = tuple(tuple(extreme(axis) for axis in zip(*vertices)) for extreme in (min, max))
+    if any(len(face) != 3 for face in actual) or any(
+        abs(measured - expected) > 0.002
+        for measured_face, expected_face in zip(actual, bounds)
+        for measured, expected in zip(measured_face, expected_face)
+    ) or materials[point] != {frame}:
+        raise SystemExit(f"Incorrect frame geometry or texture for {key}: {actual}, {materials[point]}")
+    if kind == "stairs":
+        axis, low, high = ((0, 8, 16), (0, 0, 8), (2, 8, 16), (2, 0, 8))[meta % 4]
+        step = {vertex[axis] for vertex in vertices if vertex[1] == (0 if meta >= 4 else 16)}
+        if step != {low, high}:
+            raise SystemExit(f"Incorrect stair orientation for {key}: {step}")
 
 invisible = {point for point, key in placements.items() if key == "galacticraftcore:block_multi:3"}
 missing = set(placements) - materials.keys() - invisible

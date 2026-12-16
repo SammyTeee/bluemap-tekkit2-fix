@@ -15,7 +15,7 @@ PACKS = {
     "tekkit2-ic2-machines-1.2.6.zip": "all 69 inactive north-facing states verified in yard",
     "tekkit2-galacticraft-machines-1.2.6.zip": "static Galacticraft machine variants verified in yard",
     "tekkit2-industry-1.2.6.zip": "static Railcraft and Industrial Foregoing variants verified in yard",
-    "tekkit2-slants-1.2.6.zip": "24 diagonal slants and 16 stepped outer corners verified in yard; frame textures only",
+    "tekkit2-slants-1.2.6.zip": "static frame textures with yard checks for slants, corners and frame geometry",
     "tekkit2-buildcraft-machines-1.2.6.zip": "verified in machine yard",
     "tekkit2-storage-1.2.6.zip": "verified in machine yard; static orientation and contents where applicable",
     "tekkit2-ores-1.2.6.zip": "all variants verified in fixture",
