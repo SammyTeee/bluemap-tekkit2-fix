@@ -7,6 +7,21 @@ This is a BlueMap resource pack for Tekkit 2 **1.2.6**, Minecraft **1.12.2**, an
 - Read `WORK-NOTES.md`, the latest GitHub release, and `git status` before resuming. Check `inventory/processed-mappings.csv` to avoid duplicating verified work.
 - Use `inventory/remaining-blocks.md` for the per-namespace backlog. It lists registry IDs without explicit mappings. Existing assets may already render some of them, and mapped IDs can still have uncovered metadata variants.
 
+## Fresh checkout on another machine
+
+1. Clone `https://github.com/SammyTeee/bluemap-tekkit2-fix.git` and track `origin/main`. Read the most recent section of `WORK-NOTES.md` and the latest published release before choosing a batch.
+2. Extract the Tekkit 2 **1.2.6** server distribution into `server/` under the checkout. The builders need the installed JARs under `server/mods/` and a Forge-created `server/world/level.dat` with the pack's registry. You can generate a disposable local world with Forge `14.23.5.2860`. Use a dedicated local test world and port 25566 when reproducing the live exhibits.
+3. Install Python 3.10 or newer and its `nbtlib` and `Pillow` dependencies. The PowerShell helpers look in `inventory/.deps`, which can be prepared with `python -m pip install --target inventory/.deps nbtlib Pillow`. Set `PYTHONPATH` to that directory for manual commands. Install a Java 8 runtime for Forge, a JDK with `javac --release 8` and `jar` for the export mod, and a Java runtime for BlueMap. The Windows helpers expect a Java 8 runtime under `runtime/jdk8u514-b01-jre`; adjust the helper path to match your installed JRE if needed.
+4. Download `BlueMap-1.5.5-cli.jar` from the upstream v1.5.5 release into `map/`. Run it with `-v 1.12.2` and its configuration under `map/`. BlueMap generates `core.conf` and downloads its Minecraft assets after its download setting is configured. The builders expect `map/data/minecraft-client-1.12.0.jar`.
+5. Run `python inventory/scan.py` to reconstruct the installed registry inventory. Run `inventory/export_registry.ps1` to reconstruct the runtime TSVs. Generated files, the full modpack, cached assets, local server saves, testing tools under `registry-scan/`, and rendered tiles are ignored by Git. The release can be tested directly from its published ZIP if you only need to inspect the result.
+
+## Rebuild an existing release
+
+1. Check out its tag or use the build script's current version on `main`. Run the pack builders in `inventory/` against the exact Tekkit 2 1.2.6 mods. Build the hand-authored packs first. The generated builders read the processed index to avoid overriding the handcrafted mappings.
+2. The three registry-driven builders run in order as `build_registry_pack.py`, `build_generated_assets.py`, and `build_chisel_registry_pack.py`. The tracked `inventory/processed-mappings.csv` provides the baseline on a fresh checkout. After changes, run `index_processed.py`, `build_backlog.py`, and `build_release.py`. The index rejects duplicate mappings and the release builder rejects asset conflicts.
+3. Run `inventory/render_yard.ps1 -Version <release-tag> -RenderDirectory <fresh-local-directory>` to generate the fixture, render from the merged ZIP alone, and run the mesh verifier. Test the live quarry and rockets separately if the local Minecraft save contains them. Record the verifier results and unresolved visuals in `WORK-NOTES.md`.
+4. To publish from another machine, use authenticated GitHub release tooling and upload the single verified ZIP from `dist/`. Local scripts inside `dist/` are deliberately untracked. The repository itself contains no release credentials.
+
 ## Build and verify
 
 - Read the exact installed mod JARs in `server/mods`. Use the local Forge registry and mod metadata decoding to confirm valid inputs. Use namespaced `namespace:block:metadata` keys in the release because numeric IDs are world-specific.
