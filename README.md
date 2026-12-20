@@ -39,3 +39,7 @@ v0.1.32 has **15,593 block and metadata mappings**. the test yard verified **15,
 the models are mostly static. quarry gantry motion, rocket entities, cable connections, and Blockcraftery camouflage still have gaps. the release backlog includes 141 block IDs without explicit mappings.
 
 [full mapping list](inventory/processed-mappings.csv) · [remaining blocks](inventory/remaining-blocks.md) · [work notes](WORK-NOTES.md)
+
+### Optional player markers and sign text
+
+The [player and sign test add-on](player-sign-addon/tekkitmap-addon-test.zip) works alongside the Tekkit 2 resource pack. See the [installation and rollback guide](player-sign-addon/README.md) for the server-side Forge JAR, viewer setup and sign export.
